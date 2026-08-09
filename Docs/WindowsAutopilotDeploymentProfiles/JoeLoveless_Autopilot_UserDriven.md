@@ -10,48 +10,48 @@
 
 [**Assignments**](./Assignments/JoeLoveless_Autopilot_UserDriven.md)
 
-**Report Generated:** 08/08/2026 04:15:30
+**Report Generated:** 08/09/2026 04:22:56
 
 ---
 
 ```json
 {
-  "lastModifiedDateTime": "2026-01-23T16:04:50.2192925Z",
-  "deviceType": "windowsPc",
-  "extractHardwareHash": true,
-  "description": "",
-  "createdDateTime": "2026-01-23T16:04:50.2192925Z",
-  "language": "os-default",
-  "deviceNameTemplate": "JL-%SERIAL%",
-  "hardwareHashExtractionEnabled": true,
-  "outOfBoxExperienceSetting": {
-    "userType": "standard",
-    "privacySettingsHidden": true,
-    "escapeLinkHidden": true,
-    "deviceUsageType": "singleUser",
-    "keyboardSelectionPageSkipped": true,
-    "eulaHidden": true
-  },
-  "preprovisioningAllowed": false,
-  "id": "54c48954-766f-4238-86da-ed2d872e793e",
-  "locale": "os-default",
-  "enrollmentStatusScreenSettings": null,
-  "@odata.type": "#microsoft.graph.azureADWindowsAutopilotDeploymentProfile",
-  "managementServiceAppId": null,
-  "@odata.context": "https://graph.microsoft.com/beta/$metadata#deviceManagement/windowsAutopilotDeploymentProfiles/$entity",
-  "displayName": "JoeLoveless_Autopilot_UserDriven",
   "outOfBoxExperienceSettings": {
+    "hideEULA": true,
     "userType": "standard",
-    "skipKeyboardSelectionPage": true,
-    "deviceUsageType": "singleUser",
-    "hideEscapeLink": true,
     "hidePrivacySettings": true,
-    "hideEULA": true
+    "hideEscapeLink": true,
+    "deviceUsageType": "singleUser",
+    "skipKeyboardSelectionPage": true
   },
+  "description": "",
   "roleScopeTagIds": [
     "0"
   ],
-  "enableWhiteGlove": false
+  "enrollmentStatusScreenSettings": null,
+  "deviceType": "windowsPc",
+  "@odata.context": "https://graph.microsoft.com/beta/$metadata#deviceManagement/windowsAutopilotDeploymentProfiles/$entity",
+  "displayName": "JoeLoveless_Autopilot_UserDriven",
+  "enableWhiteGlove": false,
+  "lastModifiedDateTime": "2026-01-23T16:04:50.2192925Z",
+  "extractHardwareHash": true,
+  "outOfBoxExperienceSetting": {
+    "userType": "standard",
+    "deviceUsageType": "singleUser",
+    "eulaHidden": true,
+    "privacySettingsHidden": true,
+    "escapeLinkHidden": true,
+    "keyboardSelectionPageSkipped": true
+  },
+  "id": "54c48954-766f-4238-86da-ed2d872e793e",
+  "deviceNameTemplate": "JL-%SERIAL%",
+  "managementServiceAppId": null,
+  "createdDateTime": "2026-01-23T16:04:50.2192925Z",
+  "language": "os-default",
+  "hardwareHashExtractionEnabled": true,
+  "@odata.type": "#microsoft.graph.azureADWindowsAutopilotDeploymentProfile",
+  "locale": "os-default",
+  "preprovisioningAllowed": false
 }
 ```
 

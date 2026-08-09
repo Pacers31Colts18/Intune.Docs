@@ -10,7 +10,7 @@
 
 [**Assignments**](./Assignments/WIN_D_Security_Antivirus_PROD.md)
 
-**Report Generated:** 08/08/2026 04:15:23
+**Report Generated:** 08/09/2026 04:22:50
 
 ---
 
@@ -25,18 +25,18 @@
 
 ```json
 {
-  "itemId": "device_vendor_msft_policy_config_defender_allowcloudprotection_1",
-  "dependedOnBy": [],
+  "displayName": "Allowed. Turns on Cloud Protection.",
   "description": "Allowed. Turns on Cloud Protection.",
-  "dependentOn": [],
   "name": "Allowed. Turns on the Microsoft Active Protection Service.",
+  "dependentOn": [],
   "optionValue": {
     "value": 1,
     "settingValueTemplateReference": null,
     "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
   },
   "helpText": null,
-  "displayName": "Allowed. Turns on Cloud Protection."
+  "dependedOnBy": [],
+  "itemId": "device_vendor_msft_policy_config_defender_allowcloudprotection_1"
 }
 ```
 
@@ -50,18 +50,18 @@
 
 ```json
 {
-  "itemId": "device_vendor_msft_policy_config_defender_allowscriptscanning_1",
-  "dependedOnBy": [],
+  "displayName": "Allowed.",
   "description": "Allowed.",
-  "dependentOn": [],
   "name": "Allowed.",
+  "dependentOn": [],
   "optionValue": {
     "value": 1,
     "settingValueTemplateReference": null,
     "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
   },
   "helpText": null,
-  "displayName": "Allowed."
+  "dependedOnBy": [],
+  "itemId": "device_vendor_msft_policy_config_defender_allowscriptscanning_1"
 }
 ```
 
@@ -75,18 +75,18 @@
 
 ```json
 {
-  "itemId": "device_vendor_msft_policy_config_defender_allowuseruiaccess_1",
-  "dependedOnBy": [],
+  "displayName": "Allowed. Lets users access UI.",
   "description": "Allowed. Lets users access UI.",
-  "dependentOn": [],
   "name": "Allowed. Lets users access UI.",
+  "dependentOn": [],
   "optionValue": {
     "value": 1,
     "settingValueTemplateReference": null,
     "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
   },
   "helpText": null,
-  "displayName": "Allowed. Lets users access UI."
+  "dependedOnBy": [],
+  "itemId": "device_vendor_msft_policy_config_defender_allowuseruiaccess_1"
 }
 ```
 
@@ -100,18 +100,18 @@
 
 ```json
 {
-  "itemId": "device_vendor_msft_policy_config_defender_allowscanningnetworkfiles_1",
-  "dependedOnBy": [],
+  "displayName": "Allowed. Scans network files.",
   "description": "Allowed. Scans network files.",
-  "dependentOn": [],
   "name": "Allowed. Scans network files.",
+  "dependentOn": [],
   "optionValue": {
     "value": 1,
     "settingValueTemplateReference": null,
     "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
   },
   "helpText": null,
-  "displayName": "Allowed. Scans network files."
+  "dependedOnBy": [],
+  "itemId": "device_vendor_msft_policy_config_defender_allowscanningnetworkfiles_1"
 }
 ```
 
@@ -125,18 +125,18 @@
 
 ```json
 {
-  "itemId": "device_vendor_msft_policy_config_defender_allowrealtimemonitoring_1",
-  "dependedOnBy": [],
+  "displayName": "Allowed. Turns on and runs the real-time monitoring service.",
   "description": "Allowed. Turns on and runs the real-time monitoring service.",
-  "dependentOn": [],
   "name": "Allowed. Turns on and runs the real-time monitoring service.",
+  "dependentOn": [],
   "optionValue": {
     "value": 1,
     "settingValueTemplateReference": null,
     "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
   },
   "helpText": null,
-  "displayName": "Allowed. Turns on and runs the real-time monitoring service."
+  "dependedOnBy": [],
+  "itemId": "device_vendor_msft_policy_config_defender_allowrealtimemonitoring_1"
 }
 ```
 
@@ -150,18 +150,18 @@
 
 ```json
 {
-  "itemId": "device_vendor_msft_policy_config_defender_allowioavprotection_1",
-  "dependedOnBy": [],
+  "displayName": "Allowed.",
   "description": "Allowed.",
-  "dependentOn": [],
   "name": "Allowed.",
+  "dependentOn": [],
   "optionValue": {
     "value": 1,
     "settingValueTemplateReference": null,
     "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
   },
   "helpText": null,
-  "displayName": "Allowed."
+  "dependedOnBy": [],
+  "itemId": "device_vendor_msft_policy_config_defender_allowioavprotection_1"
 }
 ```
 
@@ -175,18 +175,18 @@
 
 ```json
 {
-  "itemId": "device_vendor_msft_policy_config_defender_allowfullscanremovabledrivescanning_0",
-  "dependedOnBy": [],
+  "displayName": "Not allowed. Turns off scanning on removable drives.",
   "description": "Not allowed. Turns off scanning on removable drives.",
-  "dependentOn": [],
   "name": "Not allowed. Turns off scanning on removable drives.",
+  "dependentOn": [],
   "optionValue": {
     "value": 0,
     "settingValueTemplateReference": null,
     "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
   },
   "helpText": null,
-  "displayName": "Not allowed. Turns off scanning on removable drives."
+  "dependedOnBy": [],
+  "itemId": "device_vendor_msft_policy_config_defender_allowfullscanremovabledrivescanning_0"
 }
 ```
 
@@ -200,18 +200,18 @@
 
 ```json
 {
-  "itemId": "device_vendor_msft_policy_config_defender_allowfullscanonmappednetworkdrives_0",
-  "dependedOnBy": [],
+  "displayName": "Not allowed. Disables scanning on mapped network drives.",
   "description": "Not allowed. Disables scanning on mapped network drives.",
-  "dependentOn": [],
   "name": "Not allowed. Disables scanning on mapped network drives.",
+  "dependentOn": [],
   "optionValue": {
     "value": 0,
     "settingValueTemplateReference": null,
     "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
   },
   "helpText": null,
-  "displayName": "Not allowed. Disables scanning on mapped network drives."
+  "dependedOnBy": [],
+  "itemId": "device_vendor_msft_policy_config_defender_allowfullscanonmappednetworkdrives_0"
 }
 ```
 
@@ -225,18 +225,18 @@
 
 ```json
 {
-  "itemId": "device_vendor_msft_policy_config_defender_allowemailscanning_0",
-  "dependedOnBy": [],
+  "displayName": "Not allowed. Turns off email scanning.",
   "description": "Not allowed. Turns off email scanning.",
-  "dependentOn": [],
   "name": "Not allowed. Turns off email scanning.",
+  "dependentOn": [],
   "optionValue": {
     "value": 0,
     "settingValueTemplateReference": null,
     "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
   },
   "helpText": null,
-  "displayName": "Not allowed. Turns off email scanning."
+  "dependedOnBy": [],
+  "itemId": "device_vendor_msft_policy_config_defender_allowemailscanning_0"
 }
 ```
 
@@ -250,18 +250,18 @@
 
 ```json
 {
-  "itemId": "device_vendor_msft_policy_config_defender_allowbehaviormonitoring_1",
-  "dependedOnBy": [],
+  "displayName": "Allowed. Turns on real-time behavior monitoring.",
   "description": "Allowed. Turns on real-time behavior monitoring.",
-  "dependentOn": [],
   "name": "Allowed. Turns on real-time behavior monitoring.",
+  "dependentOn": [],
   "optionValue": {
     "value": 1,
     "settingValueTemplateReference": null,
     "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
   },
   "helpText": null,
-  "displayName": "Allowed. Turns on real-time behavior monitoring."
+  "dependedOnBy": [],
+  "itemId": "device_vendor_msft_policy_config_defender_allowbehaviormonitoring_1"
 }
 ```
 
@@ -275,18 +275,18 @@
 
 ```json
 {
-  "itemId": "device_vendor_msft_policy_config_defender_allowarchivescanning_1",
-  "dependedOnBy": [],
+  "displayName": "Allowed. Scans the archive files.",
   "description": "Allowed. Scans the archive files.",
-  "dependentOn": [],
   "name": "Allowed. Scans the archive files.",
+  "dependentOn": [],
   "optionValue": {
     "value": 1,
     "settingValueTemplateReference": null,
     "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
   },
   "helpText": null,
-  "displayName": "Allowed. Scans the archive files."
+  "dependedOnBy": [],
+  "itemId": "device_vendor_msft_policy_config_defender_allowarchivescanning_1"
 }
 ```
 
@@ -300,18 +300,18 @@
 
 ```json
 {
-  "itemId": "device_vendor_msft_policy_config_defender_allowintrusionpreventionsystem_1",
-  "dependedOnBy": [],
+  "displayName": "Allowed.",
   "description": "Allowed.",
-  "dependentOn": [],
   "name": "Allowed.",
+  "dependentOn": [],
   "optionValue": {
     "value": 1,
     "settingValueTemplateReference": null,
     "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
   },
   "helpText": null,
-  "displayName": "Allowed."
+  "dependedOnBy": [],
+  "itemId": "device_vendor_msft_policy_config_defender_allowintrusionpreventionsystem_1"
 }
 ```
 
@@ -382,18 +382,18 @@
 
 ```json
 {
-  "itemId": "device_vendor_msft_policy_config_defender_checkforsignaturesbeforerunningscan_0",
-  "dependedOnBy": [],
+  "displayName": "Disabled",
   "description": "Disabled",
-  "dependentOn": [],
   "name": "Disabled",
+  "dependentOn": [],
   "optionValue": {
     "value": 0,
     "settingValueTemplateReference": null,
     "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
   },
   "helpText": null,
-  "displayName": "Disabled"
+  "dependedOnBy": [],
+  "itemId": "device_vendor_msft_policy_config_defender_checkforsignaturesbeforerunningscan_0"
 }
 ```
 
@@ -407,18 +407,18 @@
 
 ```json
 {
-  "itemId": "device_vendor_msft_policy_config_defender_cloudblocklevel_0",
-  "dependedOnBy": [],
+  "displayName": "Default State",
   "description": "Default State",
-  "dependentOn": [],
   "name": "NotConfigured",
+  "dependentOn": [],
   "optionValue": {
     "value": 0,
     "settingValueTemplateReference": null,
     "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
   },
   "helpText": null,
-  "displayName": "Default State"
+  "dependedOnBy": [],
+  "itemId": "device_vendor_msft_policy_config_defender_cloudblocklevel_0"
 }
 ```
 
@@ -470,18 +470,18 @@
 
 ```json
 {
-  "itemId": "device_vendor_msft_policy_config_defender_disablecatchupfullscan_1",
-  "dependedOnBy": [],
+  "displayName": "Enabled",
   "description": "Enabled",
-  "dependentOn": [],
   "name": "Disabled",
+  "dependentOn": [],
   "optionValue": {
     "value": 1,
     "settingValueTemplateReference": null,
     "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
   },
   "helpText": null,
-  "displayName": "Enabled"
+  "dependedOnBy": [],
+  "itemId": "device_vendor_msft_policy_config_defender_disablecatchupfullscan_1"
 }
 ```
 
@@ -495,18 +495,18 @@
 
 ```json
 {
-  "itemId": "device_vendor_msft_policy_config_defender_disablecatchupquickscan_1",
-  "dependedOnBy": [],
+  "displayName": "Enabled",
   "description": "Enabled",
-  "dependentOn": [],
   "name": "Disabled",
+  "dependentOn": [],
   "optionValue": {
     "value": 1,
     "settingValueTemplateReference": null,
     "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
   },
   "helpText": null,
-  "displayName": "Enabled"
+  "dependedOnBy": [],
+  "itemId": "device_vendor_msft_policy_config_defender_disablecatchupquickscan_1"
 }
 ```
 
@@ -520,18 +520,18 @@
 
 ```json
 {
-  "itemId": "device_vendor_msft_policy_config_defender_enablelowcpupriority_0",
-  "dependedOnBy": [],
+  "displayName": "Disabled",
   "description": "Disabled",
-  "dependentOn": [],
   "name": "Disabled",
+  "dependentOn": [],
   "optionValue": {
     "value": 0,
     "settingValueTemplateReference": null,
     "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
   },
   "helpText": null,
-  "displayName": "Disabled"
+  "dependedOnBy": [],
+  "itemId": "device_vendor_msft_policy_config_defender_enablelowcpupriority_0"
 }
 ```
 
@@ -545,18 +545,18 @@
 
 ```json
 {
-  "itemId": "device_vendor_msft_policy_config_defender_enablenetworkprotection_2",
-  "dependedOnBy": [],
+  "displayName": "Enabled (audit mode)",
   "description": "Enabled (audit mode)",
-  "dependentOn": [],
   "name": "Enabled (audit mode)",
+  "dependentOn": [],
   "optionValue": {
     "value": 2,
     "settingValueTemplateReference": null,
     "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
   },
   "helpText": null,
-  "displayName": "Enabled (audit mode)"
+  "dependedOnBy": [],
+  "itemId": "device_vendor_msft_policy_config_defender_enablenetworkprotection_2"
 }
 ```
 
@@ -570,18 +570,18 @@
 
 ```json
 {
-  "itemId": "device_vendor_msft_policy_config_defender_puaprotection_0",
-  "dependedOnBy": [],
+  "displayName": "PUA Protection off. Windows Defender will not protect against potentially unwanted applications.",
   "description": "PUA Protection off. Windows Defender will not protect against potentially unwanted applications.",
-  "dependentOn": [],
   "name": "PUA Protection off. Windows Defender will not protect against potentially unwanted applications.",
+  "dependentOn": [],
   "optionValue": {
     "value": 0,
     "settingValueTemplateReference": null,
     "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
   },
   "helpText": null,
-  "displayName": "PUA Protection off. Windows Defender will not protect against potentially unwanted applications."
+  "dependedOnBy": [],
+  "itemId": "device_vendor_msft_policy_config_defender_puaprotection_0"
 }
 ```
 
@@ -595,18 +595,18 @@
 
 ```json
 {
-  "itemId": "device_vendor_msft_policy_config_defender_realtimescandirection_0",
-  "dependedOnBy": [],
+  "displayName": "Monitor all files (bi-directional).",
   "description": "Monitor all files (bi-directional).",
-  "dependentOn": [],
   "name": "Monitor all files (bi-directional).",
+  "dependentOn": [],
   "optionValue": {
     "value": 0,
     "settingValueTemplateReference": null,
     "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
   },
   "helpText": null,
-  "displayName": "Monitor all files (bi-directional)."
+  "dependedOnBy": [],
+  "itemId": "device_vendor_msft_policy_config_defender_realtimescandirection_0"
 }
 ```
 
@@ -620,18 +620,18 @@
 
 ```json
 {
-  "itemId": "device_vendor_msft_policy_config_defender_scanparameter_1",
-  "dependedOnBy": [],
+  "displayName": "Quick scan",
   "description": "Quick scan",
-  "dependentOn": [],
   "name": "Quick scan",
+  "dependentOn": [],
   "optionValue": {
     "value": 1,
     "settingValueTemplateReference": null,
     "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
   },
   "helpText": null,
-  "displayName": "Quick scan"
+  "dependedOnBy": [],
+  "itemId": "device_vendor_msft_policy_config_defender_scanparameter_1"
 }
 ```
 
@@ -664,18 +664,18 @@
 
 ```json
 {
-  "itemId": "device_vendor_msft_policy_config_defender_schedulescanday_0",
-  "dependedOnBy": [],
+  "displayName": "Every day",
   "description": "Every day",
-  "dependentOn": [],
   "name": "Every day",
+  "dependentOn": [],
   "optionValue": {
     "value": 0,
     "settingValueTemplateReference": null,
     "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
   },
   "helpText": null,
-  "displayName": "Every day"
+  "dependedOnBy": [],
+  "itemId": "device_vendor_msft_policy_config_defender_schedulescanday_0"
 }
 ```
 
@@ -727,18 +727,18 @@
 
 ```json
 {
-  "itemId": "device_vendor_msft_policy_config_defender_submitsamplesconsent_1",
-  "dependedOnBy": [],
+  "displayName": "Send safe samples automatically.",
   "description": "Send safe samples automatically.",
-  "dependentOn": [],
   "name": "Send safe samples automatically.",
+  "dependentOn": [],
   "optionValue": {
     "value": 1,
     "settingValueTemplateReference": null,
     "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
   },
   "helpText": null,
-  "displayName": "Send safe samples automatically."
+  "dependedOnBy": [],
+  "itemId": "device_vendor_msft_policy_config_defender_submitsamplesconsent_1"
 }
 ```
 
@@ -752,18 +752,18 @@
 
 ```json
 {
-  "itemId": "device_vendor_msft_defender_configuration_disablelocaladminmerge_0",
-  "dependedOnBy": [],
+  "displayName": "Enable Local Admin Merge",
   "description": "Enable Local Admin Merge",
-  "dependentOn": [],
   "name": "Enable Local Admin Merge",
+  "dependentOn": [],
   "optionValue": {
     "value": 0,
     "settingValueTemplateReference": null,
     "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
   },
   "helpText": null,
-  "displayName": "Enable Local Admin Merge"
+  "dependedOnBy": [],
+  "itemId": "device_vendor_msft_defender_configuration_disablelocaladminmerge_0"
 }
 ```
 
@@ -777,18 +777,18 @@
 
 ```json
 {
-  "itemId": "device_vendor_msft_policy_config_defender_allowonaccessprotection_1",
-  "dependedOnBy": [],
+  "displayName": "Allowed.",
   "description": "Allowed.",
-  "dependentOn": [],
   "name": "Allowed.",
+  "dependentOn": [],
   "optionValue": {
     "value": 1,
     "settingValueTemplateReference": null,
     "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
   },
   "helpText": null,
-  "displayName": "Allowed."
+  "dependedOnBy": [],
+  "itemId": "device_vendor_msft_policy_config_defender_allowonaccessprotection_1"
 }
 ```
 
@@ -806,18 +806,18 @@
 
 ```json
 {
-  "itemId": "device_vendor_msft_defender_configuration_allownetworkprotectiondownlevel_0",
-  "dependedOnBy": [],
+  "displayName": "Network protection will be disabled downlevel.",
   "description": "Network protection will be disabled downlevel.",
-  "dependentOn": [],
   "name": "Network protection will be disabled downlevel.",
+  "dependentOn": [],
   "optionValue": {
     "value": 0,
     "settingValueTemplateReference": null,
     "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
   },
   "helpText": null,
-  "displayName": "Network protection will be disabled downlevel."
+  "dependedOnBy": [],
+  "itemId": "device_vendor_msft_defender_configuration_allownetworkprotectiondownlevel_0"
 }
 ```
 
@@ -831,18 +831,18 @@
 
 ```json
 {
-  "itemId": "device_vendor_msft_defender_configuration_allowdatagramprocessingonwinserver_0",
-  "dependedOnBy": [],
+  "displayName": "Datagram processing on Windows Server is disabled.",
   "description": "Datagram processing on Windows Server is disabled.",
-  "dependentOn": [],
   "name": "Datagram processing on Windows Server is disabled.",
+  "dependentOn": [],
   "optionValue": {
     "value": 0,
     "settingValueTemplateReference": null,
     "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
   },
   "helpText": null,
-  "displayName": "Datagram processing on Windows Server is disabled."
+  "dependedOnBy": [],
+  "itemId": "device_vendor_msft_defender_configuration_allowdatagramprocessingonwinserver_0"
 }
 ```
 
@@ -856,18 +856,18 @@
 
 ```json
 {
-  "itemId": "device_vendor_msft_defender_configuration_disablednsovertcpparsing_0",
-  "dependedOnBy": [],
+  "displayName": "DNS over TCP parsing is enabled",
   "description": "DNS over TCP parsing is enabled",
-  "dependentOn": [],
   "name": "DNS over TCP parsing is enabled",
+  "dependentOn": [],
   "optionValue": {
     "value": 0,
     "settingValueTemplateReference": null,
     "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
   },
   "helpText": null,
-  "displayName": "DNS over TCP parsing is enabled"
+  "dependedOnBy": [],
+  "itemId": "device_vendor_msft_defender_configuration_disablednsovertcpparsing_0"
 }
 ```
 
@@ -881,18 +881,18 @@
 
 ```json
 {
-  "itemId": "device_vendor_msft_defender_configuration_disablehttpparsing_0",
-  "dependedOnBy": [],
+  "displayName": "HTTP parsing is enabled",
   "description": "HTTP parsing is enabled",
-  "dependentOn": [],
   "name": "HTTP parsing is enabled",
+  "dependentOn": [],
   "optionValue": {
     "value": 0,
     "settingValueTemplateReference": null,
     "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
   },
   "helpText": null,
-  "displayName": "HTTP parsing is enabled"
+  "dependedOnBy": [],
+  "itemId": "device_vendor_msft_defender_configuration_disablehttpparsing_0"
 }
 ```
 
@@ -906,18 +906,18 @@
 
 ```json
 {
-  "itemId": "device_vendor_msft_defender_configuration_disablesshparsing_0",
-  "dependedOnBy": [],
+  "displayName": "SSH parsing is enabled",
   "description": "SSH parsing is enabled",
-  "dependentOn": [],
   "name": "SSH parsing is enabled",
+  "dependentOn": [],
   "optionValue": {
     "value": 0,
     "settingValueTemplateReference": null,
     "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
   },
   "helpText": null,
-  "displayName": "SSH parsing is enabled"
+  "dependedOnBy": [],
+  "itemId": "device_vendor_msft_defender_configuration_disablesshparsing_0"
 }
 ```
 
@@ -931,18 +931,18 @@
 
 ```json
 {
-  "itemId": "device_vendor_msft_defender_configuration_disabletlsparsing_0",
-  "dependedOnBy": [],
+  "displayName": "TLS parsing is enabled",
   "description": "TLS parsing is enabled",
-  "dependentOn": [],
   "name": "TLS parsing is enabled",
+  "dependentOn": [],
   "optionValue": {
     "value": 0,
     "settingValueTemplateReference": null,
     "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
   },
   "helpText": null,
-  "displayName": "TLS parsing is enabled"
+  "dependedOnBy": [],
+  "itemId": "device_vendor_msft_defender_configuration_disabletlsparsing_0"
 }
 ```
 
@@ -956,18 +956,18 @@
 
 ```json
 {
-  "itemId": "device_vendor_msft_defender_configuration_enablednssinkhole_1",
-  "dependedOnBy": [],
+  "displayName": "DNS Sinkhole is enabled",
   "description": "DNS Sinkhole is enabled",
-  "dependentOn": [],
   "name": "DNS Sinkhole is enabled",
+  "dependentOn": [],
   "optionValue": {
     "value": 1,
     "settingValueTemplateReference": null,
     "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
   },
   "helpText": null,
-  "displayName": "DNS Sinkhole is enabled"
+  "dependedOnBy": [],
+  "itemId": "device_vendor_msft_defender_configuration_enablednssinkhole_1"
 }
 ```
 
@@ -981,18 +981,18 @@
 
 ```json
 {
-  "itemId": "device_vendor_msft_defender_configuration_engineupdateschannel_0",
-  "dependedOnBy": [],
+  "displayName": "Not configured (Default). The device will stay up to date automatically during the gradual release cycle. Suitable for most devices.",
   "description": "Not configured (Default). The device will stay up to date automatically during the gradual release cycle. Suitable for most devices.",
-  "dependentOn": [],
   "name": "Not configured (Default). The device will stay up to date automatically during the gradual release cycle. Suitable for most devices.",
+  "dependentOn": [],
   "optionValue": {
     "value": 0,
     "settingValueTemplateReference": null,
     "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
   },
   "helpText": null,
-  "displayName": "Not configured (Default). The device will stay up to date automatically during the gradual release cycle. Suitable for most devices."
+  "dependedOnBy": [],
+  "itemId": "device_vendor_msft_defender_configuration_engineupdateschannel_0"
 }
 ```
 
@@ -1006,18 +1006,18 @@
 
 ```json
 {
-  "itemId": "device_vendor_msft_defender_configuration_meteredconnectionupdates_0",
-  "dependedOnBy": [],
+  "displayName": "Not Allowed",
   "description": "Not Allowed",
-  "dependentOn": [],
   "name": "Not Allowed",
+  "dependentOn": [],
   "optionValue": {
     "value": 0,
     "settingValueTemplateReference": null,
     "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
   },
   "helpText": null,
-  "displayName": "Not Allowed"
+  "dependedOnBy": [],
+  "itemId": "device_vendor_msft_defender_configuration_meteredconnectionupdates_0"
 }
 ```
 
@@ -1031,18 +1031,18 @@
 
 ```json
 {
-  "itemId": "device_vendor_msft_defender_configuration_platformupdateschannel_0",
-  "dependedOnBy": [],
+  "displayName": "Not configured (Default). The device will stay up to date automatically during the gradual release cycle. Suitable for most devices.",
   "description": "Not configured (Default). The device will stay up to date automatically during the gradual release cycle. Suitable for most devices.",
-  "dependentOn": [],
   "name": "Not configured (Default). The device will stay up to date automatically during the gradual release cycle. Suitable for most devices.",
+  "dependentOn": [],
   "optionValue": {
     "value": 0,
     "settingValueTemplateReference": null,
     "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
   },
   "helpText": null,
-  "displayName": "Not configured (Default). The device will stay up to date automatically during the gradual release cycle. Suitable for most devices."
+  "dependedOnBy": [],
+  "itemId": "device_vendor_msft_defender_configuration_platformupdateschannel_0"
 }
 ```
 
@@ -1056,18 +1056,18 @@
 
 ```json
 {
-  "itemId": "device_vendor_msft_defender_configuration_securityintelligenceupdateschannel_0",
-  "dependedOnBy": [],
+  "displayName": "Not configured (Default). Microsoft will either assign the device to Current Channel (Broad) or a beta channel early in the gradual release cycle. The channel selected by Microsoft might be one that receives updates early during the gradual release cycle, which may not be suitable for devices in a production or critical environment",
   "description": "Not configured (Default). Microsoft will either assign the device to Current Channel (Broad) or a beta channel early in the gradual release cycle. The channel selected by Microsoft might be one that receives updates early during the gradual release cycle, which may not be suitable for devices in a production or critical environment",
-  "dependentOn": [],
   "name": "Not configured (Default). Microsoft will either assign the device to Current Channel (Broad) or a beta channel early in the gradual release cycle. The channel selected by Microsoft might be one that receives updates early during the gradual release cycle, which may not be suitable for devices in a production or critical environment",
+  "dependentOn": [],
   "optionValue": {
     "value": 0,
     "settingValueTemplateReference": null,
     "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
   },
   "helpText": null,
-  "displayName": "Not configured (Default). Microsoft will either assign the device to Current Channel (Broad) or a beta channel early in the gradual release cycle. The channel selected by Microsoft might be one that receives updates early during the gradual release cycle, which may not be suitable for devices in a production or critical environment"
+  "dependedOnBy": [],
+  "itemId": "device_vendor_msft_defender_configuration_securityintelligenceupdateschannel_0"
 }
 ```
 
@@ -1081,18 +1081,18 @@
 
 ```json
 {
-  "itemId": "device_vendor_msft_defender_configuration_randomizescheduletasktimes_1",
-  "dependedOnBy": [],
+  "displayName": "Widen or narrow the randomization period for scheduled scans. Specify a randomization window of between 1 and 23 hours by using the setting SchedulerRandomizationTime.",
   "description": "Widen or narrow the randomization period for scheduled scans. Specify a randomization window of between 1 and 23 hours by using the setting SchedulerRandomizationTime.",
-  "dependentOn": [],
   "name": "Widen or narrow the randomization period for scheduled scans. Specify a randomization window of between 1 and 23 hours by using the setting SchedulerRandomizationTime.",
+  "dependentOn": [],
   "optionValue": {
     "value": 1,
     "settingValueTemplateReference": null,
     "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
   },
   "helpText": null,
-  "displayName": "Widen or narrow the randomization period for scheduled scans. Specify a randomization window of between 1 and 23 hours by using the setting SchedulerRandomizationTime."
+  "dependedOnBy": [],
+  "itemId": "device_vendor_msft_defender_configuration_randomizescheduletasktimes_1"
 }
 ```
 
@@ -1119,21 +1119,99 @@
 ```json
 [
   {
-    "description": "To best protect your PC, Windows Defender will send information to Microsoft about any problems it finds. Microsoft will analyze that information, learn more about problems affecting you and other customers, and offer improved solutions.",
-    "displayName": "Allow Cloud Protection",
-    "rootDefinitionId": "device_vendor_msft_policy_config_defender_allowcloudprotection",
-    "baseUri": "./Device/Vendor/MSFT/Policy",
-    "referredSettingInformationList": [],
-    "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": 1
+    "defaultOptionId": "device_vendor_msft_policy_config_defender_allowcloudprotection_1",
+    "applicability": {
+      "minimumSupportedVersion": "10.0.10240",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "1.0",
+      "technologies": "mdm,configManager,microsoftSense",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
+      "windowsSkus": [
+        "windowsEnterprise",
+        "windowsProfessional",
+        "windowsHome",
+        "windowsEducation",
+        "windowsMultiSession",
+        "iotEnterprise",
+        "windowsCloudN",
+        "windows11SE",
+        "iotEnterpriseSEval",
+        "windowsCPC"
+      ],
+      "deviceMode": "none",
+      "requiredAzureAdTrustType": "none",
+      "platform": "windows10",
+      "description": null
     },
+    "uxBehavior": "default",
+    "offsetUri": "/Config/Defender/AllowCloudProtection",
+    "id": "device_vendor_msft_policy_config_defender_allowcloudprotection",
+    "riskLevel": "low",
+    "options": [
+      {
+        "displayName": "Not allowed. Turns off Cloud Protection.",
+        "description": "Not allowed. Turns off Cloud Protection.",
+        "name": "Not allowed. Turns off the Microsoft Active Protection Service.",
+        "dependentOn": [],
+        "optionValue": {
+          "value": 0,
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_allowcloudprotection_0"
+      },
+      {
+        "displayName": "Allowed. Turns on Cloud Protection.",
+        "description": "Allowed. Turns on Cloud Protection.",
+        "name": "Allowed. Turns on the Microsoft Active Protection Service.",
+        "dependentOn": [],
+        "optionValue": {
+          "value": 1,
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_allowcloudprotection_1"
+      }
+    ],
+    "occurrence": {
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
+    },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
     "keywords": [
       "Allow Cloud Protection",
       "Defender"
     ],
+    "infoUrls": [
+      "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
+    "version": "639217359099772352",
+    "accessTypes": "add,delete,get,replace",
+    "displayName": "Allow Cloud Protection",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/Policy",
     "helpText": "",
+    "description": "To best protect your PC, Windows Defender will send information to Microsoft about any problems it finds. Microsoft will analyze that information, learn more about problems affecting you and other customers, and offer improved solutions.",
+    "rootDefinitionId": "device_vendor_msft_policy_config_defender_allowcloudprotection",
+    "name": "AllowCloudProtection"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_policy_config_defender_allowscriptscanning_1",
     "applicability": {
+      "minimumSupportedVersion": "10.0.14393",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "4.1",
+      "technologies": "mdm,configManager,microsoftSense",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
       "windowsSkus": [
         "windowsEnterprise",
         "windowsProfessional",
@@ -1146,79 +1224,79 @@
         "iotEnterpriseSEval",
         "windowsCPC"
       ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "1.0",
-      "technologies": "mdm,configManager,microsoftSense",
-      "description": null,
       "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.10240"
+      "description": null
     },
-    "version": "639211570152152130",
-    "offsetUri": "/Config/Defender/AllowCloudProtection",
-    "name": "AllowCloudProtection",
-    "visibility": "settingsCatalog,template",
+    "uxBehavior": "default",
+    "offsetUri": "/Config/Defender/AllowScriptScanning",
+    "id": "device_vendor_msft_policy_config_defender_allowscriptscanning",
+    "riskLevel": "low",
     "options": [
       {
-        "itemId": "device_vendor_msft_policy_config_defender_allowcloudprotection_0",
-        "dependedOnBy": [],
-        "description": "Not allowed. Turns off Cloud Protection.",
+        "displayName": "Not allowed.",
+        "description": "Not allowed.",
+        "name": "Not allowed.",
         "dependentOn": [],
-        "name": "Not allowed. Turns off the Microsoft Active Protection Service.",
         "optionValue": {
           "value": 0,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Not allowed. Turns off Cloud Protection."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_allowscriptscanning_0"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_defender_allowcloudprotection_1",
-        "dependedOnBy": [],
-        "description": "Allowed. Turns on Cloud Protection.",
+        "displayName": "Allowed.",
+        "description": "Allowed.",
+        "name": "Allowed.",
         "dependentOn": [],
-        "name": "Allowed. Turns on the Microsoft Active Protection Service.",
         "optionValue": {
           "value": 1,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Allowed. Turns on Cloud Protection."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_allowscriptscanning_1"
       }
     ],
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
-    ],
-    "riskLevel": "low",
-    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
-    "uxBehavior": "default",
-    "defaultOptionId": "device_vendor_msft_policy_config_defender_allowcloudprotection_1",
-    "accessTypes": "add,delete,get,replace",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_policy_config_defender_allowcloudprotection"
-  },
-  {
-    "description": "Allows or disallows Windows Defender Script Scanning functionality.",
-    "displayName": "Allow Script Scanning",
-    "rootDefinitionId": "device_vendor_msft_policy_config_defender_allowscriptscanning",
-    "baseUri": "./Device/Vendor/MSFT/Policy",
-    "referredSettingInformationList": [],
     "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": 1
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
     },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
     "keywords": [
       "Allow Script Scanning",
       "Defender"
     ],
+    "infoUrls": [
+      "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
+    "version": "639217359099772352",
+    "accessTypes": "add,delete,get,replace",
+    "displayName": "Allow Script Scanning",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/Policy",
     "helpText": "",
+    "description": "Allows or disallows Windows Defender Script Scanning functionality.",
+    "rootDefinitionId": "device_vendor_msft_policy_config_defender_allowscriptscanning",
+    "name": "AllowScriptScanning"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_policy_config_defender_allowuseruiaccess_1",
     "applicability": {
+      "minimumSupportedVersion": "10.0.10240",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "1.0",
+      "technologies": "mdm,configManager,microsoftSense",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
       "windowsSkus": [
         "windowsEnterprise",
         "windowsProfessional",
@@ -1231,79 +1309,79 @@
         "iotEnterpriseSEval",
         "windowsCPC"
       ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "4.1",
-      "technologies": "mdm,configManager,microsoftSense",
-      "description": null,
       "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.14393"
+      "description": null
     },
-    "version": "639211570152152130",
-    "offsetUri": "/Config/Defender/AllowScriptScanning",
-    "name": "AllowScriptScanning",
-    "visibility": "settingsCatalog,template",
+    "uxBehavior": "default",
+    "offsetUri": "/Config/Defender/AllowUserUIAccess",
+    "id": "device_vendor_msft_policy_config_defender_allowuseruiaccess",
+    "riskLevel": "low",
     "options": [
       {
-        "itemId": "device_vendor_msft_policy_config_defender_allowscriptscanning_0",
-        "dependedOnBy": [],
-        "description": "Not allowed.",
+        "displayName": "Not allowed. Prevents users from accessing UI.",
+        "description": "Not allowed. Prevents users from accessing UI.",
+        "name": "Not allowed. Prevents users from accessing UI.",
         "dependentOn": [],
-        "name": "Not allowed.",
         "optionValue": {
           "value": 0,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Not allowed."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_allowuseruiaccess_0"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_defender_allowscriptscanning_1",
-        "dependedOnBy": [],
-        "description": "Allowed.",
+        "displayName": "Allowed. Lets users access UI.",
+        "description": "Allowed. Lets users access UI.",
+        "name": "Allowed. Lets users access UI.",
         "dependentOn": [],
-        "name": "Allowed.",
         "optionValue": {
           "value": 1,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Allowed."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_allowuseruiaccess_1"
       }
     ],
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
-    ],
-    "riskLevel": "low",
-    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
-    "uxBehavior": "default",
-    "defaultOptionId": "device_vendor_msft_policy_config_defender_allowscriptscanning_1",
-    "accessTypes": "add,delete,get,replace",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_policy_config_defender_allowscriptscanning"
-  },
-  {
-    "description": "Allows or disallows user access to the Windows Defender UI. If disallowed, all Windows Defender notifications will also be suppressed.",
-    "displayName": "Allow User UI Access",
-    "rootDefinitionId": "device_vendor_msft_policy_config_defender_allowuseruiaccess",
-    "baseUri": "./Device/Vendor/MSFT/Policy",
-    "referredSettingInformationList": [],
     "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": 1
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
     },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
     "keywords": [
       "Allow User UI Access",
       "Defender"
     ],
+    "infoUrls": [
+      "https://docs.microsoft.com/windows/client-management/mdm/policy-csp-Defender#allowuseruiaccess"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
+    "version": "639217359099772352",
+    "accessTypes": "add,delete,get,replace",
+    "displayName": "Allow User UI Access",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/Policy",
     "helpText": "",
+    "description": "Allows or disallows user access to the Windows Defender UI. If disallowed, all Windows Defender notifications will also be suppressed.",
+    "rootDefinitionId": "device_vendor_msft_policy_config_defender_allowuseruiaccess",
+    "name": "AllowUserUIAccess"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_policy_config_defender_allowscanningnetworkfiles_1",
     "applicability": {
+      "minimumSupportedVersion": "10.0.14393",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "4.1",
+      "technologies": "mdm,configManager,microsoftSense",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
       "windowsSkus": [
         "windowsEnterprise",
         "windowsProfessional",
@@ -1316,79 +1394,79 @@
         "iotEnterpriseSEval",
         "windowsCPC"
       ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "1.0",
-      "technologies": "mdm,configManager,microsoftSense",
-      "description": null,
       "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.10240"
+      "description": null
     },
-    "version": "639211570152152130",
-    "offsetUri": "/Config/Defender/AllowUserUIAccess",
-    "name": "AllowUserUIAccess",
-    "visibility": "settingsCatalog,template",
+    "uxBehavior": "default",
+    "offsetUri": "/Config/Defender/AllowScanningNetworkFiles",
+    "id": "device_vendor_msft_policy_config_defender_allowscanningnetworkfiles",
+    "riskLevel": "low",
     "options": [
       {
-        "itemId": "device_vendor_msft_policy_config_defender_allowuseruiaccess_0",
-        "dependedOnBy": [],
-        "description": "Not allowed. Prevents users from accessing UI.",
+        "displayName": "Not allowed. Turns off scanning of network files.",
+        "description": "Not allowed. Turns off scanning of network files.",
+        "name": "Not allowed. Turns off scanning of network files.",
         "dependentOn": [],
-        "name": "Not allowed. Prevents users from accessing UI.",
         "optionValue": {
           "value": 0,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Not allowed. Prevents users from accessing UI."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_allowscanningnetworkfiles_0"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_defender_allowuseruiaccess_1",
-        "dependedOnBy": [],
-        "description": "Allowed. Lets users access UI.",
+        "displayName": "Allowed. Scans network files.",
+        "description": "Allowed. Scans network files.",
+        "name": "Allowed. Scans network files.",
         "dependentOn": [],
-        "name": "Allowed. Lets users access UI.",
         "optionValue": {
           "value": 1,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Allowed. Lets users access UI."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_allowscanningnetworkfiles_1"
       }
     ],
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/windows/client-management/mdm/policy-csp-Defender#allowuseruiaccess"
-    ],
-    "riskLevel": "low",
-    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
-    "uxBehavior": "default",
-    "defaultOptionId": "device_vendor_msft_policy_config_defender_allowuseruiaccess_1",
-    "accessTypes": "add,delete,get,replace",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_policy_config_defender_allowuseruiaccess"
-  },
-  {
-    "description": "Allows or disallows a scanning of network files.",
-    "displayName": "Allow Scanning Network Files",
-    "rootDefinitionId": "device_vendor_msft_policy_config_defender_allowscanningnetworkfiles",
-    "baseUri": "./Device/Vendor/MSFT/Policy",
-    "referredSettingInformationList": [],
     "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": 1
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
     },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
     "keywords": [
       "Allow Scanning Network Files",
       "Defender"
     ],
+    "infoUrls": [
+      "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
+    "version": "639217359099772352",
+    "accessTypes": "add,delete,get,replace",
+    "displayName": "Allow Scanning Network Files",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/Policy",
     "helpText": "",
+    "description": "Allows or disallows a scanning of network files.",
+    "rootDefinitionId": "device_vendor_msft_policy_config_defender_allowscanningnetworkfiles",
+    "name": "AllowScanningNetworkFiles"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_policy_config_defender_allowrealtimemonitoring_1",
     "applicability": {
+      "minimumSupportedVersion": "10.0.14393",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "4.1",
+      "technologies": "mdm,configManager,microsoftSense",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
       "windowsSkus": [
         "windowsEnterprise",
         "windowsProfessional",
@@ -1401,79 +1479,79 @@
         "iotEnterpriseSEval",
         "windowsCPC"
       ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "4.1",
-      "technologies": "mdm,configManager,microsoftSense",
-      "description": null,
       "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.14393"
+      "description": null
     },
-    "version": "639211570152152130",
-    "offsetUri": "/Config/Defender/AllowScanningNetworkFiles",
-    "name": "AllowScanningNetworkFiles",
-    "visibility": "settingsCatalog,template",
+    "uxBehavior": "default",
+    "offsetUri": "/Config/Defender/AllowRealtimeMonitoring",
+    "id": "device_vendor_msft_policy_config_defender_allowrealtimemonitoring",
+    "riskLevel": "low",
     "options": [
       {
-        "itemId": "device_vendor_msft_policy_config_defender_allowscanningnetworkfiles_0",
-        "dependedOnBy": [],
-        "description": "Not allowed. Turns off scanning of network files.",
+        "displayName": "Not allowed. Turns off the real-time monitoring service.",
+        "description": "Not allowed. Turns off the real-time monitoring service.",
+        "name": "Not allowed. Turns off the real-time monitoring service.",
         "dependentOn": [],
-        "name": "Not allowed. Turns off scanning of network files.",
         "optionValue": {
           "value": 0,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Not allowed. Turns off scanning of network files."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_allowrealtimemonitoring_0"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_defender_allowscanningnetworkfiles_1",
-        "dependedOnBy": [],
-        "description": "Allowed. Scans network files.",
+        "displayName": "Allowed. Turns on and runs the real-time monitoring service.",
+        "description": "Allowed. Turns on and runs the real-time monitoring service.",
+        "name": "Allowed. Turns on and runs the real-time monitoring service.",
         "dependentOn": [],
-        "name": "Allowed. Scans network files.",
         "optionValue": {
           "value": 1,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Allowed. Scans network files."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_allowrealtimemonitoring_1"
       }
     ],
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
-    ],
-    "riskLevel": "low",
-    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
-    "uxBehavior": "default",
-    "defaultOptionId": "device_vendor_msft_policy_config_defender_allowscanningnetworkfiles_1",
-    "accessTypes": "add,delete,get,replace",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_policy_config_defender_allowscanningnetworkfiles"
-  },
-  {
-    "description": "Allows or disallows Windows Defender Realtime Monitoring functionality.",
-    "displayName": "Allow Realtime Monitoring",
-    "rootDefinitionId": "device_vendor_msft_policy_config_defender_allowrealtimemonitoring",
-    "baseUri": "./Device/Vendor/MSFT/Policy",
-    "referredSettingInformationList": [],
     "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": 1
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
     },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
     "keywords": [
       "Allow Realtime Monitoring",
       "Defender"
     ],
+    "infoUrls": [
+      "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
+    "version": "639217359099772352",
+    "accessTypes": "add,delete,get,replace",
+    "displayName": "Allow Realtime Monitoring",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/Policy",
     "helpText": "",
+    "description": "Allows or disallows Windows Defender Realtime Monitoring functionality.",
+    "rootDefinitionId": "device_vendor_msft_policy_config_defender_allowrealtimemonitoring",
+    "name": "AllowRealtimeMonitoring"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_policy_config_defender_allowioavprotection_1",
     "applicability": {
+      "minimumSupportedVersion": "10.0.14393",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "4.1",
+      "technologies": "mdm,configManager,microsoftSense",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
       "windowsSkus": [
         "windowsEnterprise",
         "windowsProfessional",
@@ -1486,79 +1564,79 @@
         "iotEnterpriseSEval",
         "windowsCPC"
       ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "4.1",
-      "technologies": "mdm,configManager,microsoftSense",
-      "description": null,
       "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.14393"
+      "description": null
     },
-    "version": "639211570152152130",
-    "offsetUri": "/Config/Defender/AllowRealtimeMonitoring",
-    "name": "AllowRealtimeMonitoring",
-    "visibility": "settingsCatalog,template",
+    "uxBehavior": "default",
+    "offsetUri": "/Config/Defender/AllowIOAVProtection",
+    "id": "device_vendor_msft_policy_config_defender_allowioavprotection",
+    "riskLevel": "low",
     "options": [
       {
-        "itemId": "device_vendor_msft_policy_config_defender_allowrealtimemonitoring_0",
-        "dependedOnBy": [],
-        "description": "Not allowed. Turns off the real-time monitoring service.",
+        "displayName": "Not allowed.",
+        "description": "Not allowed.",
+        "name": "Not allowed.",
         "dependentOn": [],
-        "name": "Not allowed. Turns off the real-time monitoring service.",
         "optionValue": {
           "value": 0,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Not allowed. Turns off the real-time monitoring service."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_allowioavprotection_0"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_defender_allowrealtimemonitoring_1",
-        "dependedOnBy": [],
-        "description": "Allowed. Turns on and runs the real-time monitoring service.",
+        "displayName": "Allowed.",
+        "description": "Allowed.",
+        "name": "Allowed.",
         "dependentOn": [],
-        "name": "Allowed. Turns on and runs the real-time monitoring service.",
         "optionValue": {
           "value": 1,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Allowed. Turns on and runs the real-time monitoring service."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_allowioavprotection_1"
       }
     ],
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
-    ],
-    "riskLevel": "low",
-    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
-    "uxBehavior": "default",
-    "defaultOptionId": "device_vendor_msft_policy_config_defender_allowrealtimemonitoring_1",
-    "accessTypes": "add,delete,get,replace",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_policy_config_defender_allowrealtimemonitoring"
-  },
-  {
-    "description": "Allows or disallows Windows Defender IOAVP Protection functionality.",
-    "displayName": "Allow scanning of all downloaded files and attachments",
-    "rootDefinitionId": "device_vendor_msft_policy_config_defender_allowioavprotection",
-    "baseUri": "./Device/Vendor/MSFT/Policy",
-    "referredSettingInformationList": [],
     "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": 1
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
     },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
     "keywords": [
       "Allow IOAV Protection",
       "Defender"
     ],
+    "infoUrls": [
+      "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
+    "version": "639217359099772352",
+    "accessTypes": "add,delete,get,replace",
+    "displayName": "Allow scanning of all downloaded files and attachments",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/Policy",
     "helpText": "",
+    "description": "Allows or disallows Windows Defender IOAVP Protection functionality.",
+    "rootDefinitionId": "device_vendor_msft_policy_config_defender_allowioavprotection",
+    "name": "AllowIOAVProtection"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_policy_config_defender_allowfullscanremovabledrivescanning_0",
     "applicability": {
+      "minimumSupportedVersion": "10.0.14393",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "4.1",
+      "technologies": "mdm,configManager,microsoftSense",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
       "windowsSkus": [
         "windowsEnterprise",
         "windowsProfessional",
@@ -1571,79 +1649,79 @@
         "iotEnterpriseSEval",
         "windowsCPC"
       ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "4.1",
-      "technologies": "mdm,configManager,microsoftSense",
-      "description": null,
       "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.14393"
+      "description": null
     },
-    "version": "639211570152152130",
-    "offsetUri": "/Config/Defender/AllowIOAVProtection",
-    "name": "AllowIOAVProtection",
-    "visibility": "settingsCatalog,template",
+    "uxBehavior": "default",
+    "offsetUri": "/Config/Defender/AllowFullScanRemovableDriveScanning",
+    "id": "device_vendor_msft_policy_config_defender_allowfullscanremovabledrivescanning",
+    "riskLevel": "low",
     "options": [
       {
-        "itemId": "device_vendor_msft_policy_config_defender_allowioavprotection_0",
-        "dependedOnBy": [],
-        "description": "Not allowed.",
+        "displayName": "Not allowed. Turns off scanning on removable drives.",
+        "description": "Not allowed. Turns off scanning on removable drives.",
+        "name": "Not allowed. Turns off scanning on removable drives.",
         "dependentOn": [],
-        "name": "Not allowed.",
         "optionValue": {
           "value": 0,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Not allowed."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_allowfullscanremovabledrivescanning_0"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_defender_allowioavprotection_1",
-        "dependedOnBy": [],
-        "description": "Allowed.",
+        "displayName": "Allowed. Scans removable drives.",
+        "description": "Allowed. Scans removable drives.",
+        "name": "Allowed. Scans removable drives.",
         "dependentOn": [],
-        "name": "Allowed.",
         "optionValue": {
           "value": 1,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Allowed."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_allowfullscanremovabledrivescanning_1"
       }
     ],
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
-    ],
-    "riskLevel": "low",
-    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
-    "uxBehavior": "default",
-    "defaultOptionId": "device_vendor_msft_policy_config_defender_allowioavprotection_1",
-    "accessTypes": "add,delete,get,replace",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_policy_config_defender_allowioavprotection"
-  },
-  {
-    "description": "Allows or disallows a full scan of removable drives. During a quick scan, removable drives may still be scanned.",
-    "displayName": "Allow Full Scan Removable Drive Scanning",
-    "rootDefinitionId": "device_vendor_msft_policy_config_defender_allowfullscanremovabledrivescanning",
-    "baseUri": "./Device/Vendor/MSFT/Policy",
-    "referredSettingInformationList": [],
     "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": 1
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
     },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
     "keywords": [
       "Allow Full Scan Removable Drive Scanning",
       "Defender"
     ],
+    "infoUrls": [
+      "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
+    "version": "639217359099772352",
+    "accessTypes": "add,delete,get,replace",
+    "displayName": "Allow Full Scan Removable Drive Scanning",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/Policy",
     "helpText": "",
+    "description": "Allows or disallows a full scan of removable drives. During a quick scan, removable drives may still be scanned.",
+    "rootDefinitionId": "device_vendor_msft_policy_config_defender_allowfullscanremovabledrivescanning",
+    "name": "AllowFullScanRemovableDriveScanning"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_policy_config_defender_allowfullscanonmappednetworkdrives_0",
     "applicability": {
+      "minimumSupportedVersion": "10.0.14393",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "4.1",
+      "technologies": "mdm,configManager,microsoftSense",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
       "windowsSkus": [
         "windowsEnterprise",
         "windowsProfessional",
@@ -1656,79 +1734,79 @@
         "iotEnterpriseSEval",
         "windowsCPC"
       ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "4.1",
-      "technologies": "mdm,configManager,microsoftSense",
-      "description": null,
       "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.14393"
+      "description": null
     },
-    "version": "639211570152152130",
-    "offsetUri": "/Config/Defender/AllowFullScanRemovableDriveScanning",
-    "name": "AllowFullScanRemovableDriveScanning",
-    "visibility": "settingsCatalog,template",
+    "uxBehavior": "toggle",
+    "offsetUri": "/Config/Defender/AllowFullScanOnMappedNetworkDrives",
+    "id": "device_vendor_msft_policy_config_defender_allowfullscanonmappednetworkdrives",
+    "riskLevel": "low",
     "options": [
       {
-        "itemId": "device_vendor_msft_policy_config_defender_allowfullscanremovabledrivescanning_0",
-        "dependedOnBy": [],
-        "description": "Not allowed. Turns off scanning on removable drives.",
+        "displayName": "Not allowed. Disables scanning on mapped network drives.",
+        "description": "Not allowed. Disables scanning on mapped network drives.",
+        "name": "Not allowed. Disables scanning on mapped network drives.",
         "dependentOn": [],
-        "name": "Not allowed. Turns off scanning on removable drives.",
         "optionValue": {
           "value": 0,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Not allowed. Turns off scanning on removable drives."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_allowfullscanonmappednetworkdrives_0"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_defender_allowfullscanremovabledrivescanning_1",
-        "dependedOnBy": [],
-        "description": "Allowed. Scans removable drives.",
+        "displayName": "Allowed. Scans mapped network drives.",
+        "description": "Allowed. Scans mapped network drives.",
+        "name": "Allowed. Scans mapped network drives.",
         "dependentOn": [],
-        "name": "Allowed. Scans removable drives.",
         "optionValue": {
           "value": 1,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Allowed. Scans removable drives."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_allowfullscanonmappednetworkdrives_1"
       }
     ],
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
-    ],
-    "riskLevel": "low",
-    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
-    "uxBehavior": "default",
-    "defaultOptionId": "device_vendor_msft_policy_config_defender_allowfullscanremovabledrivescanning_0",
-    "accessTypes": "add,delete,get,replace",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_policy_config_defender_allowfullscanremovabledrivescanning"
-  },
-  {
-    "description": "Allows or disallows a full scan of mapped network drives.",
-    "displayName": "Allow Full Scan On Mapped Network Drives",
-    "rootDefinitionId": "device_vendor_msft_policy_config_defender_allowfullscanonmappednetworkdrives",
-    "baseUri": "./Device/Vendor/MSFT/Policy",
-    "referredSettingInformationList": [],
     "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": 1
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
     },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
     "keywords": [
       "Allow Full Scan On Mapped Network Drives",
       "Defender"
     ],
+    "infoUrls": [
+      "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
+    "version": "639217359099772352",
+    "accessTypes": "add,delete,get,replace",
+    "displayName": "Allow Full Scan On Mapped Network Drives",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/Policy",
     "helpText": "",
+    "description": "Allows or disallows a full scan of mapped network drives.",
+    "rootDefinitionId": "device_vendor_msft_policy_config_defender_allowfullscanonmappednetworkdrives",
+    "name": "AllowFullScanOnMappedNetworkDrives"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_policy_config_defender_allowemailscanning_0",
     "applicability": {
+      "minimumSupportedVersion": "10.0.14393",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "4.1",
+      "technologies": "mdm,configManager,microsoftSense",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
       "windowsSkus": [
         "windowsEnterprise",
         "windowsProfessional",
@@ -1741,79 +1819,79 @@
         "iotEnterpriseSEval",
         "windowsCPC"
       ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "4.1",
-      "technologies": "mdm,configManager,microsoftSense",
-      "description": null,
       "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.14393"
+      "description": null
     },
-    "version": "639211570152152130",
-    "offsetUri": "/Config/Defender/AllowFullScanOnMappedNetworkDrives",
-    "name": "AllowFullScanOnMappedNetworkDrives",
-    "visibility": "settingsCatalog,template",
+    "uxBehavior": "default",
+    "offsetUri": "/Config/Defender/AllowEmailScanning",
+    "id": "device_vendor_msft_policy_config_defender_allowemailscanning",
+    "riskLevel": "low",
     "options": [
       {
-        "itemId": "device_vendor_msft_policy_config_defender_allowfullscanonmappednetworkdrives_0",
-        "dependedOnBy": [],
-        "description": "Not allowed. Disables scanning on mapped network drives.",
+        "displayName": "Not allowed. Turns off email scanning.",
+        "description": "Not allowed. Turns off email scanning.",
+        "name": "Not allowed. Turns off email scanning.",
         "dependentOn": [],
-        "name": "Not allowed. Disables scanning on mapped network drives.",
         "optionValue": {
           "value": 0,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Not allowed. Disables scanning on mapped network drives."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_allowemailscanning_0"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_defender_allowfullscanonmappednetworkdrives_1",
-        "dependedOnBy": [],
-        "description": "Allowed. Scans mapped network drives.",
+        "displayName": "Allowed. Turns on email scanning.",
+        "description": "Allowed. Turns on email scanning.",
+        "name": "Allowed. Turns on email scanning.",
         "dependentOn": [],
-        "name": "Allowed. Scans mapped network drives.",
         "optionValue": {
           "value": 1,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Allowed. Scans mapped network drives."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_allowemailscanning_1"
       }
     ],
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
-    ],
-    "riskLevel": "low",
-    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
-    "uxBehavior": "toggle",
-    "defaultOptionId": "device_vendor_msft_policy_config_defender_allowfullscanonmappednetworkdrives_0",
-    "accessTypes": "add,delete,get,replace",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_policy_config_defender_allowfullscanonmappednetworkdrives"
-  },
-  {
-    "description": "Allows or disallows scanning of email.",
-    "displayName": "Allow Email Scanning",
-    "rootDefinitionId": "device_vendor_msft_policy_config_defender_allowemailscanning",
-    "baseUri": "./Device/Vendor/MSFT/Policy",
-    "referredSettingInformationList": [],
     "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": 1
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
     },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
     "keywords": [
       "Allow Email Scanning",
       "Defender"
     ],
+    "infoUrls": [
+      "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
+    "version": "639217359099772352",
+    "accessTypes": "add,delete,get,replace",
+    "displayName": "Allow Email Scanning",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/Policy",
     "helpText": "",
+    "description": "Allows or disallows scanning of email.",
+    "rootDefinitionId": "device_vendor_msft_policy_config_defender_allowemailscanning",
+    "name": "AllowEmailScanning"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_policy_config_defender_allowbehaviormonitoring_1",
     "applicability": {
+      "minimumSupportedVersion": "10.0.14393",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "4.1",
+      "technologies": "mdm,configManager,microsoftSense",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
       "windowsSkus": [
         "windowsEnterprise",
         "windowsProfessional",
@@ -1826,79 +1904,79 @@
         "iotEnterpriseSEval",
         "windowsCPC"
       ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "4.1",
-      "technologies": "mdm,configManager,microsoftSense",
-      "description": null,
       "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.14393"
+      "description": null
     },
-    "version": "639211570152152130",
-    "offsetUri": "/Config/Defender/AllowEmailScanning",
-    "name": "AllowEmailScanning",
-    "visibility": "settingsCatalog,template",
+    "uxBehavior": "default",
+    "offsetUri": "/Config/Defender/AllowBehaviorMonitoring",
+    "id": "device_vendor_msft_policy_config_defender_allowbehaviormonitoring",
+    "riskLevel": "low",
     "options": [
       {
-        "itemId": "device_vendor_msft_policy_config_defender_allowemailscanning_0",
-        "dependedOnBy": [],
-        "description": "Not allowed. Turns off email scanning.",
+        "displayName": "Not allowed. Turns off behavior monitoring.",
+        "description": "Not allowed. Turns off behavior monitoring.",
+        "name": "Not allowed. Turns off behavior monitoring.",
         "dependentOn": [],
-        "name": "Not allowed. Turns off email scanning.",
         "optionValue": {
           "value": 0,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Not allowed. Turns off email scanning."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_allowbehaviormonitoring_0"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_defender_allowemailscanning_1",
-        "dependedOnBy": [],
-        "description": "Allowed. Turns on email scanning.",
+        "displayName": "Allowed. Turns on real-time behavior monitoring.",
+        "description": "Allowed. Turns on real-time behavior monitoring.",
+        "name": "Allowed. Turns on real-time behavior monitoring.",
         "dependentOn": [],
-        "name": "Allowed. Turns on email scanning.",
         "optionValue": {
           "value": 1,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Allowed. Turns on email scanning."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_allowbehaviormonitoring_1"
       }
     ],
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
-    ],
-    "riskLevel": "low",
-    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
-    "uxBehavior": "default",
-    "defaultOptionId": "device_vendor_msft_policy_config_defender_allowemailscanning_0",
-    "accessTypes": "add,delete,get,replace",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_policy_config_defender_allowemailscanning"
-  },
-  {
-    "description": "Allows or disallows Windows Defender Behavior Monitoring functionality.",
-    "displayName": "Allow Behavior Monitoring",
-    "rootDefinitionId": "device_vendor_msft_policy_config_defender_allowbehaviormonitoring",
-    "baseUri": "./Device/Vendor/MSFT/Policy",
-    "referredSettingInformationList": [],
     "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": 1
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
     },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
     "keywords": [
       "Allow Behavior Monitoring",
       "Defender"
     ],
+    "infoUrls": [
+      "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
+    "version": "639217359099772352",
+    "accessTypes": "add,delete,get,replace",
+    "displayName": "Allow Behavior Monitoring",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/Policy",
     "helpText": "",
+    "description": "Allows or disallows Windows Defender Behavior Monitoring functionality.",
+    "rootDefinitionId": "device_vendor_msft_policy_config_defender_allowbehaviormonitoring",
+    "name": "AllowBehaviorMonitoring"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_policy_config_defender_allowarchivescanning_1",
     "applicability": {
+      "minimumSupportedVersion": "10.0.14393",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "4.1",
+      "technologies": "mdm,configManager,microsoftSense",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
       "windowsSkus": [
         "windowsEnterprise",
         "windowsProfessional",
@@ -1911,79 +1989,79 @@
         "iotEnterpriseSEval",
         "windowsCPC"
       ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "4.1",
-      "technologies": "mdm,configManager,microsoftSense",
-      "description": null,
       "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.14393"
+      "description": null
     },
-    "version": "639211570152152130",
-    "offsetUri": "/Config/Defender/AllowBehaviorMonitoring",
-    "name": "AllowBehaviorMonitoring",
-    "visibility": "settingsCatalog,template",
+    "uxBehavior": "default",
+    "offsetUri": "/Config/Defender/AllowArchiveScanning",
+    "id": "device_vendor_msft_policy_config_defender_allowarchivescanning",
+    "riskLevel": "low",
     "options": [
       {
-        "itemId": "device_vendor_msft_policy_config_defender_allowbehaviormonitoring_0",
-        "dependedOnBy": [],
-        "description": "Not allowed. Turns off behavior monitoring.",
+        "displayName": "Not allowed. Turns off scanning on archived files.",
+        "description": "Not allowed. Turns off scanning on archived files.",
+        "name": "Not allowed. Turns off scanning on archived files.",
         "dependentOn": [],
-        "name": "Not allowed. Turns off behavior monitoring.",
         "optionValue": {
           "value": 0,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Not allowed. Turns off behavior monitoring."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_allowarchivescanning_0"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_defender_allowbehaviormonitoring_1",
-        "dependedOnBy": [],
-        "description": "Allowed. Turns on real-time behavior monitoring.",
+        "displayName": "Allowed. Scans the archive files.",
+        "description": "Allowed. Scans the archive files.",
+        "name": "Allowed. Scans the archive files.",
         "dependentOn": [],
-        "name": "Allowed. Turns on real-time behavior monitoring.",
         "optionValue": {
           "value": 1,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Allowed. Turns on real-time behavior monitoring."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_allowarchivescanning_1"
       }
     ],
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
-    ],
-    "riskLevel": "low",
-    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
-    "uxBehavior": "default",
-    "defaultOptionId": "device_vendor_msft_policy_config_defender_allowbehaviormonitoring_1",
-    "accessTypes": "add,delete,get,replace",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_policy_config_defender_allowbehaviormonitoring"
-  },
-  {
-    "description": "Allows or disallows scanning of archives.",
-    "displayName": "Allow Archive Scanning",
-    "rootDefinitionId": "device_vendor_msft_policy_config_defender_allowarchivescanning",
-    "baseUri": "./Device/Vendor/MSFT/Policy",
-    "referredSettingInformationList": [],
     "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": 1
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
     },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
     "keywords": [
       "Allow Archive Scanning",
       "Defender"
     ],
+    "infoUrls": [
+      "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
+    "version": "639217359099772352",
+    "accessTypes": "add,delete,get,replace",
+    "displayName": "Allow Archive Scanning",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/Policy",
     "helpText": "",
+    "description": "Allows or disallows scanning of archives.",
+    "rootDefinitionId": "device_vendor_msft_policy_config_defender_allowarchivescanning",
+    "name": "AllowArchiveScanning"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_policy_config_defender_allowintrusionpreventionsystem_1",
     "applicability": {
+      "minimumSupportedVersion": "88.8.88888",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "4.1",
+      "technologies": "mdm,configManager,microsoftSense",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
       "windowsSkus": [
         "windowsEnterprise",
         "windowsProfessional",
@@ -1996,79 +2074,78 @@
         "iotEnterpriseSEval",
         "windowsCPC"
       ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "4.1",
-      "technologies": "mdm,configManager,microsoftSense",
-      "description": null,
       "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.14393"
+      "description": null
     },
-    "version": "639211570152152130",
-    "offsetUri": "/Config/Defender/AllowArchiveScanning",
-    "name": "AllowArchiveScanning",
-    "visibility": "settingsCatalog,template",
+    "uxBehavior": "default",
+    "offsetUri": "/Config/Defender/AllowIntrusionPreventionSystem",
+    "id": "device_vendor_msft_policy_config_defender_allowintrusionpreventionsystem",
+    "riskLevel": "low",
     "options": [
       {
-        "itemId": "device_vendor_msft_policy_config_defender_allowarchivescanning_0",
-        "dependedOnBy": [],
-        "description": "Not allowed. Turns off scanning on archived files.",
+        "displayName": "Not allowed.",
+        "description": "Not allowed.",
+        "name": "Not allowed.",
         "dependentOn": [],
-        "name": "Not allowed. Turns off scanning on archived files.",
         "optionValue": {
           "value": 0,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Not allowed. Turns off scanning on archived files."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_allowintrusionpreventionsystem_0"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_defender_allowarchivescanning_1",
-        "dependedOnBy": [],
-        "description": "Allowed. Scans the archive files.",
+        "displayName": "Allowed.",
+        "description": "Allowed.",
+        "name": "Allowed.",
         "dependentOn": [],
-        "name": "Allowed. Scans the archive files.",
         "optionValue": {
           "value": 1,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Allowed. Scans the archive files."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_allowintrusionpreventionsystem_1"
       }
     ],
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
-    ],
-    "riskLevel": "low",
-    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
-    "uxBehavior": "default",
-    "defaultOptionId": "device_vendor_msft_policy_config_defender_allowarchivescanning_1",
-    "accessTypes": "add,delete,get,replace",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_policy_config_defender_allowarchivescanning"
-  },
-  {
-    "description": "Allows or disallows Windows Defender Intrusion Prevention functionality. This setting is deprecated and no longer has impact on devices.",
-    "displayName": "[Deprecated] Allow Intrusion Prevention System",
-    "rootDefinitionId": "device_vendor_msft_policy_config_defender_allowintrusionpreventionsystem",
-    "baseUri": "./Device/Vendor/MSFT/Policy",
-    "referredSettingInformationList": [],
     "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": 1
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
     },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
     "keywords": [
       "Allow Intrusion Prevention System",
       "Defender"
     ],
+    "infoUrls": [
+      "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
+    "version": "639217359099772352",
+    "accessTypes": "add,delete,get,replace",
+    "displayName": "[Deprecated] Allow Intrusion Prevention System",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/Policy",
     "helpText": "",
+    "description": "Allows or disallows Windows Defender Intrusion Prevention functionality. This setting is deprecated and no longer has impact on devices.",
+    "rootDefinitionId": "device_vendor_msft_policy_config_defender_allowintrusionpreventionsystem",
+    "name": "AllowIntrusionPreventionSystem"
+  },
+  {
     "applicability": {
+      "minimumSupportedVersion": "10.0.14393",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "4.1",
+      "technologies": "mdm,configManager,microsoftSense",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
       "windowsSkus": [
         "windowsEnterprise",
         "windowsProfessional",
@@ -2081,84 +2158,60 @@
         "iotEnterpriseSEval",
         "windowsCPC"
       ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "4.1",
-      "technologies": "mdm,configManager,microsoftSense",
-      "description": null,
       "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "88.8.88888"
+      "description": null
     },
-    "version": "639211570152152130",
-    "offsetUri": "/Config/Defender/AllowIntrusionPreventionSystem",
-    "name": "AllowIntrusionPreventionSystem",
-    "visibility": "settingsCatalog,template",
-    "options": [
-      {
-        "itemId": "device_vendor_msft_policy_config_defender_allowintrusionpreventionsystem_0",
-        "dependedOnBy": [],
-        "description": "Not allowed.",
-        "dependentOn": [],
-        "name": "Not allowed.",
-        "optionValue": {
-          "value": 0,
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Not allowed."
-      },
-      {
-        "itemId": "device_vendor_msft_policy_config_defender_allowintrusionpreventionsystem_1",
-        "dependedOnBy": [],
-        "description": "Allowed.",
-        "dependentOn": [],
-        "name": "Allowed.",
-        "optionValue": {
-          "value": 1,
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Allowed."
-      }
-    ],
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
-    ],
-    "riskLevel": "low",
-    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
-    "uxBehavior": "default",
-    "defaultOptionId": "device_vendor_msft_policy_config_defender_allowintrusionpreventionsystem_1",
-    "accessTypes": "add,delete,get,replace",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_policy_config_defender_allowintrusionpreventionsystem"
-  },
-  {
-    "description": "Represents the average CPU load factor for the Windows Defender scan (in percent). The default value is 50.",
-    "displayName": "Avg CPU Load Factor",
-    "rootDefinitionId": "device_vendor_msft_policy_config_defender_avgcpuloadfactor",
-    "baseUri": "./Device/Vendor/MSFT/Policy",
-    "referredSettingInformationList": [],
     "defaultValue": {
       "value": 50,
       "settingValueTemplateReference": null,
       "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
     },
+    "uxBehavior": "default",
+    "offsetUri": "/Config/Defender/AvgCPULoadFactor",
+    "dependentOn": [],
+    "dependedOnBy": [],
+    "id": "device_vendor_msft_policy_config_defender_avgcpuloadfactor",
+    "riskLevel": "low",
     "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": 1
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
     },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationSimpleSettingDefinition",
+    "visibility": "settingsCatalog,template",
     "keywords": [
       "Avg CPU Load Factor",
       "Defender"
     ],
+    "infoUrls": [
+      "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
+    "version": "639217359099772352",
+    "accessTypes": "add,delete,get,replace",
+    "displayName": "Avg CPU Load Factor",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/Policy",
+    "valueDefinition": {
+      "minimumValue": 0,
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValueDefinition",
+      "maximumValue": 100
+    },
     "helpText": "",
+    "description": "Represents the average CPU load factor for the Windows Defender scan (in percent). The default value is 50.",
+    "rootDefinitionId": "device_vendor_msft_policy_config_defender_avgcpuloadfactor",
+    "name": "AvgCPULoadFactor"
+  },
+  {
     "applicability": {
+      "minimumSupportedVersion": "10.0.14393",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "1.3",
+      "technologies": "mdm,microsoftSense",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
       "windowsSkus": [
         "windowsEnterprise",
         "windowsProfessional",
@@ -2171,60 +2224,60 @@
         "iotEnterpriseSEval",
         "windowsCPC"
       ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "4.1",
-      "technologies": "mdm,configManager,microsoftSense",
-      "description": null,
       "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.14393"
+      "description": null
     },
-    "version": "639211570152152130",
-    "offsetUri": "/Config/Defender/AvgCPULoadFactor",
-    "name": "AvgCPULoadFactor",
-    "visibility": "settingsCatalog,template",
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
-    ],
-    "riskLevel": "low",
-    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
-    "uxBehavior": "default",
-    "dependedOnBy": [],
-    "accessTypes": "add,delete,get,replace",
-    "valueDefinition": {
-      "maximumValue": 100,
-      "minimumValue": 0,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValueDefinition"
-    },
-    "dependentOn": [],
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationSimpleSettingDefinition",
-    "id": "device_vendor_msft_policy_config_defender_avgcpuloadfactor"
-  },
-  {
-    "description": "Specify the maximum folder depth to extract from archive files for scanning. If this configuration is off or not set, the default value (0) is applied, and all archives are extracted up to the deepest folder for scanning.",
-    "displayName": "Archive Max Depth",
-    "rootDefinitionId": "device_vendor_msft_defender_configuration_archivemaxdepth",
-    "baseUri": "./Vendor/MSFT/Defender",
-    "referredSettingInformationList": [],
     "defaultValue": {
       "value": 0,
       "settingValueTemplateReference": null,
       "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
     },
+    "uxBehavior": "default",
+    "offsetUri": "/Configuration/ArchiveMaxDepth",
+    "dependentOn": [],
+    "dependedOnBy": [],
+    "id": "device_vendor_msft_defender_configuration_archivemaxdepth",
+    "riskLevel": "low",
     "occurrence": {
-      "minDeviceOccurrence": 1,
-      "maxDeviceOccurrence": 1
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 1
     },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationSimpleSettingDefinition",
+    "visibility": "settingsCatalog,template",
     "keywords": [
       "Archive Max Depth",
       "Defender"
     ],
+    "infoUrls": [
+      "https://docs.microsoft.com/windows/client-management/mdm/Defender-csp/"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
+    "version": "639217359099772352",
+    "accessTypes": "add,delete,get,replace",
+    "displayName": "Archive Max Depth",
+    "settingUsage": "configuration",
+    "baseUri": "./Vendor/MSFT/Defender",
+    "valueDefinition": {
+      "minimumValue": 0,
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValueDefinition",
+      "maximumValue": 4294967295
+    },
     "helpText": "",
+    "description": "Specify the maximum folder depth to extract from archive files for scanning. If this configuration is off or not set, the default value (0) is applied, and all archives are extracted up to the deepest folder for scanning.",
+    "rootDefinitionId": "device_vendor_msft_defender_configuration_archivemaxdepth",
+    "name": "ArchiveMaxDepth"
+  },
+  {
     "applicability": {
+      "minimumSupportedVersion": "10.0.14393",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "1.3",
+      "technologies": "mdm,microsoftSense",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
       "windowsSkus": [
         "windowsEnterprise",
         "windowsProfessional",
@@ -2237,121 +2290,61 @@
         "iotEnterpriseSEval",
         "windowsCPC"
       ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "1.3",
-      "technologies": "mdm,microsoftSense",
-      "description": null,
       "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.14393"
+      "description": null
     },
-    "version": "639211570152152130",
-    "offsetUri": "/Configuration/ArchiveMaxDepth",
-    "name": "ArchiveMaxDepth",
-    "visibility": "settingsCatalog,template",
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/windows/client-management/mdm/Defender-csp/"
-    ],
-    "riskLevel": "low",
-    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
-    "uxBehavior": "default",
-    "dependedOnBy": [],
-    "accessTypes": "add,delete,get,replace",
-    "valueDefinition": {
-      "maximumValue": 4294967295,
-      "minimumValue": 0,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValueDefinition"
-    },
-    "dependentOn": [],
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationSimpleSettingDefinition",
-    "id": "device_vendor_msft_defender_configuration_archivemaxdepth"
-  },
-  {
-    "description": "Specify the maximum size, in KB, of archive files to be extracted and scanned. If this configuration is off or not set, the default value (0) is applied, and all archives are extracted and scanned regardless of size.",
-    "displayName": "Archive Max Size",
-    "rootDefinitionId": "device_vendor_msft_defender_configuration_archivemaxsize",
-    "baseUri": "./Vendor/MSFT/Defender",
-    "referredSettingInformationList": [],
     "defaultValue": {
       "value": 0,
       "settingValueTemplateReference": null,
       "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
     },
+    "uxBehavior": "default",
+    "offsetUri": "/Configuration/ArchiveMaxSize",
+    "dependentOn": [],
+    "dependedOnBy": [],
+    "id": "device_vendor_msft_defender_configuration_archivemaxsize",
+    "riskLevel": "low",
     "occurrence": {
-      "minDeviceOccurrence": 1,
-      "maxDeviceOccurrence": 1
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 1
     },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationSimpleSettingDefinition",
+    "visibility": "settingsCatalog,template",
     "keywords": [
       "Archive Max Size",
       "Defender"
     ],
-    "helpText": "",
-    "applicability": {
-      "windowsSkus": [
-        "windowsEnterprise",
-        "windowsProfessional",
-        "windowsHome",
-        "windowsEducation",
-        "windowsMultiSession",
-        "iotEnterprise",
-        "windowsCloudN",
-        "windows11SE",
-        "iotEnterpriseSEval",
-        "windowsCPC"
-      ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "1.3",
-      "technologies": "mdm,microsoftSense",
-      "description": null,
-      "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
-      "requiredAzureAdTrustType": "none",
-      "platform": "windows10",
-      "minimumSupportedVersion": "10.0.14393"
-    },
-    "version": "639211570152152130",
-    "offsetUri": "/Configuration/ArchiveMaxSize",
-    "name": "ArchiveMaxSize",
-    "visibility": "settingsCatalog,template",
-    "settingUsage": "configuration",
     "infoUrls": [
       "https://docs.microsoft.com/windows/client-management/mdm/Defender-csp/"
     ],
-    "riskLevel": "low",
+    "referredSettingInformationList": [],
     "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
-    "uxBehavior": "default",
-    "dependedOnBy": [],
+    "version": "639217359099772352",
     "accessTypes": "add,delete,get,replace",
+    "displayName": "Archive Max Size",
+    "settingUsage": "configuration",
+    "baseUri": "./Vendor/MSFT/Defender",
     "valueDefinition": {
-      "maximumValue": 4294967295,
       "minimumValue": 0,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValueDefinition"
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValueDefinition",
+      "maximumValue": 4294967295
     },
-    "dependentOn": [],
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationSimpleSettingDefinition",
-    "id": "device_vendor_msft_defender_configuration_archivemaxsize"
+    "helpText": "",
+    "description": "Specify the maximum size, in KB, of archive files to be extracted and scanned. If this configuration is off or not set, the default value (0) is applied, and all archives are extracted and scanned regardless of size.",
+    "rootDefinitionId": "device_vendor_msft_defender_configuration_archivemaxsize",
+    "name": "ArchiveMaxSize"
   },
   {
-    "description": "This policy setting allows you to manage whether a check for new virus and spyware definitions will occur before running a scan. This setting applies to scheduled scans as well as the command line mpcmdrun -SigUpdate, but it has no effect on scans initiated manually from the user interface. If you enable this setting, a check for new definitions will occur before running a scan. If you disable this setting or do not configure this setting, the scan will start using the existing definitions. Supported values:0 (default) - Disabled1 - EnabledOMA-URI Path: . /Vendor/MSFT/Policy/Config/Defender/CheckForSignaturesBeforeRunningScan",
-    "displayName": "Check For Signatures Before Running Scan",
-    "rootDefinitionId": "device_vendor_msft_policy_config_defender_checkforsignaturesbeforerunningscan",
-    "baseUri": "./Device/Vendor/MSFT/Policy",
-    "referredSettingInformationList": [],
-    "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": 1
-    },
-    "keywords": [
-      "Check For Signatures Before Running Scan",
-      "Defender"
-    ],
-    "helpText": "",
+    "defaultOptionId": "device_vendor_msft_policy_config_defender_checkforsignaturesbeforerunningscan_0",
     "applicability": {
+      "minimumSupportedVersion": "10.0.17763",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "8.0",
+      "technologies": "mdm,configManager,microsoftSense",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
       "windowsSkus": [
         "windowsEnterprise",
         "windowsProfessional",
@@ -2364,79 +2357,79 @@
         "iotEnterpriseSEval",
         "windowsCPC"
       ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "8.0",
-      "technologies": "mdm,configManager,microsoftSense",
-      "description": null,
       "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.17763"
+      "description": null
     },
-    "version": "639211570152152130",
+    "uxBehavior": "toggle",
     "offsetUri": "/Config/Defender/CheckForSignaturesBeforeRunningScan",
-    "name": "CheckForSignaturesBeforeRunningScan",
-    "visibility": "settingsCatalog,template",
+    "id": "device_vendor_msft_policy_config_defender_checkforsignaturesbeforerunningscan",
+    "riskLevel": "low",
     "options": [
       {
-        "itemId": "device_vendor_msft_policy_config_defender_checkforsignaturesbeforerunningscan_0",
-        "dependedOnBy": [],
+        "displayName": "Disabled",
         "description": "Disabled",
-        "dependentOn": [],
         "name": "Disabled",
+        "dependentOn": [],
         "optionValue": {
           "value": 0,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Disabled"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_checkforsignaturesbeforerunningscan_0"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_defender_checkforsignaturesbeforerunningscan_1",
-        "dependedOnBy": [],
+        "displayName": "Enabled",
         "description": "Enabled",
-        "dependentOn": [],
         "name": "Enabled",
+        "dependentOn": [],
         "optionValue": {
           "value": 1,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Enabled"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_checkforsignaturesbeforerunningscan_1"
       }
     ],
-    "settingUsage": "configuration",
+    "occurrence": {
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
+    },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
+    "keywords": [
+      "Check For Signatures Before Running Scan",
+      "Defender"
+    ],
     "infoUrls": [
       "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
     ],
-    "riskLevel": "low",
+    "referredSettingInformationList": [],
     "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
-    "uxBehavior": "toggle",
-    "defaultOptionId": "device_vendor_msft_policy_config_defender_checkforsignaturesbeforerunningscan_0",
+    "version": "639217359099772352",
     "accessTypes": "add,delete,get,replace",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_policy_config_defender_checkforsignaturesbeforerunningscan"
+    "displayName": "Check For Signatures Before Running Scan",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/Policy",
+    "helpText": "",
+    "description": "This policy setting allows you to manage whether a check for new virus and spyware definitions will occur before running a scan. This setting applies to scheduled scans as well as the command line mpcmdrun -SigUpdate, but it has no effect on scans initiated manually from the user interface. If you enable this setting, a check for new definitions will occur before running a scan. If you disable this setting or do not configure this setting, the scan will start using the existing definitions. Supported values:0 (default) - Disabled1 - EnabledOMA-URI Path: . /Vendor/MSFT/Policy/Config/Defender/CheckForSignaturesBeforeRunningScan",
+    "rootDefinitionId": "device_vendor_msft_policy_config_defender_checkforsignaturesbeforerunningscan",
+    "name": "CheckForSignaturesBeforeRunningScan"
   },
   {
-    "description": "This policy setting determines how aggressive Windows Defender Antivirus will be in blocking and scanning suspicious files. Value type is integer. If this setting is on, Windows Defender Antivirus will be more aggressive when identifying suspicious files to block and scan; otherwise, it will be less aggressive and therefore block and scan with less frequency. For more information about specific values that are supported, see the Windows Defender Antivirus documentation site. NoteThis feature requires the Join Microsoft MAPS setting enabled in order to function.",
-    "displayName": "Cloud Block Level",
-    "rootDefinitionId": "device_vendor_msft_policy_config_defender_cloudblocklevel",
-    "baseUri": "./Device/Vendor/MSFT/Policy",
-    "referredSettingInformationList": [],
-    "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": 1
-    },
-    "keywords": [
-      "Cloud Block Level",
-      "Defender"
-    ],
-    "helpText": "",
+    "defaultOptionId": "device_vendor_msft_policy_config_defender_cloudblocklevel_0",
     "applicability": {
+      "minimumSupportedVersion": "10.0.16299",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "6.0",
+      "technologies": "mdm,configManager,microsoftSense",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
       "windowsSkus": [
         "windowsEnterprise",
         "windowsProfessional",
@@ -2449,112 +2442,172 @@
         "iotEnterpriseSEval",
         "windowsCPC"
       ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "6.0",
-      "technologies": "mdm,configManager,microsoftSense",
-      "description": null,
       "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.16299"
+      "description": null
     },
-    "version": "639211570152152130",
+    "uxBehavior": "default",
     "offsetUri": "/Config/Defender/CloudBlockLevel",
-    "name": "CloudBlockLevel",
-    "visibility": "settingsCatalog,template",
+    "id": "device_vendor_msft_policy_config_defender_cloudblocklevel",
+    "riskLevel": "low",
     "options": [
       {
-        "itemId": "device_vendor_msft_policy_config_defender_cloudblocklevel_0",
-        "dependedOnBy": [],
+        "displayName": "Default State",
         "description": "Default State",
-        "dependentOn": [],
         "name": "NotConfigured",
+        "dependentOn": [],
         "optionValue": {
           "value": 0,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Default State"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_cloudblocklevel_0"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_defender_cloudblocklevel_2",
-        "dependedOnBy": [],
+        "displayName": "High",
         "description": "High",
-        "dependentOn": [],
         "name": "High",
+        "dependentOn": [],
         "optionValue": {
           "value": 2,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "High"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_cloudblocklevel_2"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_defender_cloudblocklevel_4",
-        "dependedOnBy": [],
+        "displayName": "High Plus",
         "description": "HighPlus",
-        "dependentOn": [],
         "name": "HighPlus",
+        "dependentOn": [],
         "optionValue": {
           "value": 4,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "High Plus"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_cloudblocklevel_4"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_defender_cloudblocklevel_6",
-        "dependedOnBy": [],
+        "displayName": "Zero Tolerance",
         "description": "ZeroTolerance",
-        "dependentOn": [],
         "name": "ZeroTolerance",
+        "dependentOn": [],
         "optionValue": {
           "value": 6,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Zero Tolerance"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_cloudblocklevel_6"
       }
     ],
-    "settingUsage": "configuration",
+    "occurrence": {
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
+    },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
+    "keywords": [
+      "Cloud Block Level",
+      "Defender"
+    ],
     "infoUrls": [
       "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
     ],
-    "riskLevel": "low",
+    "referredSettingInformationList": [],
     "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
-    "uxBehavior": "default",
-    "defaultOptionId": "device_vendor_msft_policy_config_defender_cloudblocklevel_0",
+    "version": "639217359099772352",
     "accessTypes": "add,delete,get,replace",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_policy_config_defender_cloudblocklevel"
+    "displayName": "Cloud Block Level",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/Policy",
+    "helpText": "",
+    "description": "This policy setting determines how aggressive Windows Defender Antivirus will be in blocking and scanning suspicious files. Value type is integer. If this setting is on, Windows Defender Antivirus will be more aggressive when identifying suspicious files to block and scan; otherwise, it will be less aggressive and therefore block and scan with less frequency. For more information about specific values that are supported, see the Windows Defender Antivirus documentation site. NoteThis feature requires the Join Microsoft MAPS setting enabled in order to function.",
+    "rootDefinitionId": "device_vendor_msft_policy_config_defender_cloudblocklevel",
+    "name": "CloudBlockLevel"
   },
   {
-    "description": "This feature allows Windows Defender Antivirus to block a suspicious file for up to 60 seconds, and scan it in the cloud to make sure it's safe. Value type is integer, range is 0 - 50. The typical cloud check timeout is 10 seconds. To enable the extended cloud check feature, specify the extended time in seconds, up to an additional 50 seconds. For example, if the desired timeout is 60 seconds, specify 50 seconds in this setting, which will enable the extended cloud check feature, and will raise the total time to 60 seconds. NoteThis feature depends on three other MAPS settings the must all be enabled- Configure the 'Block at First Sight' feature; Join Microsoft MAPS; Send file samples when further analysis is required.",
-    "displayName": "Cloud Extended Timeout",
-    "rootDefinitionId": "device_vendor_msft_policy_config_defender_cloudextendedtimeout",
-    "baseUri": "./Device/Vendor/MSFT/Policy",
-    "referredSettingInformationList": [],
+    "applicability": {
+      "minimumSupportedVersion": "10.0.16299",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "6.0",
+      "technologies": "mdm,configManager,microsoftSense",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
+      "windowsSkus": [
+        "windowsEnterprise",
+        "windowsProfessional",
+        "windowsHome",
+        "windowsEducation",
+        "windowsMultiSession",
+        "iotEnterprise",
+        "windowsCloudN",
+        "windows11SE",
+        "iotEnterpriseSEval",
+        "windowsCPC"
+      ],
+      "deviceMode": "none",
+      "requiredAzureAdTrustType": "none",
+      "platform": "windows10",
+      "description": null
+    },
     "defaultValue": {
       "value": 0,
       "settingValueTemplateReference": null,
       "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
     },
+    "uxBehavior": "default",
+    "offsetUri": "/Config/Defender/CloudExtendedTimeout",
+    "dependentOn": [],
+    "dependedOnBy": [],
+    "id": "device_vendor_msft_policy_config_defender_cloudextendedtimeout",
+    "riskLevel": "low",
     "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": 1
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
     },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationSimpleSettingDefinition",
+    "visibility": "settingsCatalog,template",
     "keywords": [
       "Cloud Extended Timeout",
       "Defender"
     ],
+    "infoUrls": [
+      "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
+    "version": "639217359099772352",
+    "accessTypes": "add,delete,get,replace",
+    "displayName": "Cloud Extended Timeout",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/Policy",
+    "valueDefinition": {
+      "minimumValue": 0,
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValueDefinition",
+      "maximumValue": 50
+    },
     "helpText": "",
+    "description": "This feature allows Windows Defender Antivirus to block a suspicious file for up to 60 seconds, and scan it in the cloud to make sure it's safe. Value type is integer, range is 0 - 50. The typical cloud check timeout is 10 seconds. To enable the extended cloud check feature, specify the extended time in seconds, up to an additional 50 seconds. For example, if the desired timeout is 60 seconds, specify 50 seconds in this setting, which will enable the extended cloud check feature, and will raise the total time to 60 seconds. NoteThis feature depends on three other MAPS settings the must all be enabled- Configure the 'Block at First Sight' feature; Join Microsoft MAPS; Send file samples when further analysis is required.",
+    "rootDefinitionId": "device_vendor_msft_policy_config_defender_cloudextendedtimeout",
+    "name": "CloudExtendedTimeout"
+  },
+  {
     "applicability": {
+      "minimumSupportedVersion": "10.0.10240",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "1.0",
+      "technologies": "mdm,configManager,microsoftSense",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
       "windowsSkus": [
         "windowsEnterprise",
         "windowsProfessional",
@@ -2567,60 +2620,61 @@
         "iotEnterpriseSEval",
         "windowsCPC"
       ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "6.0",
-      "technologies": "mdm,configManager,microsoftSense",
-      "description": null,
       "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.16299"
+      "description": null
     },
-    "version": "639211570152152130",
-    "offsetUri": "/Config/Defender/CloudExtendedTimeout",
-    "name": "CloudExtendedTimeout",
-    "visibility": "settingsCatalog,template",
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
-    ],
-    "riskLevel": "low",
-    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
-    "uxBehavior": "default",
-    "dependedOnBy": [],
-    "accessTypes": "add,delete,get,replace",
-    "valueDefinition": {
-      "maximumValue": 50,
-      "minimumValue": 0,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValueDefinition"
-    },
-    "dependentOn": [],
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationSimpleSettingDefinition",
-    "id": "device_vendor_msft_policy_config_defender_cloudextendedtimeout"
-  },
-  {
-    "description": "Time period (in days) that quarantine items will be stored on the system. The default value is 0, which keeps items in quarantine, and does not automatically remove them.",
-    "displayName": "Days To Retain Cleaned Malware",
-    "rootDefinitionId": "device_vendor_msft_policy_config_defender_daystoretaincleanedmalware",
-    "baseUri": "./Device/Vendor/MSFT/Policy",
-    "referredSettingInformationList": [],
     "defaultValue": {
       "value": 0,
       "settingValueTemplateReference": null,
       "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
     },
+    "uxBehavior": "default",
+    "offsetUri": "/Config/Defender/DaysToRetainCleanedMalware",
+    "dependentOn": [],
+    "dependedOnBy": [],
+    "id": "device_vendor_msft_policy_config_defender_daystoretaincleanedmalware",
+    "riskLevel": "low",
     "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": 1
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
     },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationSimpleSettingDefinition",
+    "visibility": "settingsCatalog,template",
     "keywords": [
       "Days To Retain Cleaned Malware",
       "Defender"
     ],
+    "infoUrls": [
+      "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
+    "version": "639217359099772352",
+    "accessTypes": "add,delete,get,replace",
+    "displayName": "Days To Retain Cleaned Malware",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/Policy",
+    "valueDefinition": {
+      "minimumValue": 0,
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValueDefinition",
+      "maximumValue": 90
+    },
     "helpText": "",
+    "description": "Time period (in days) that quarantine items will be stored on the system. The default value is 0, which keeps items in quarantine, and does not automatically remove them.",
+    "rootDefinitionId": "device_vendor_msft_policy_config_defender_daystoretaincleanedmalware",
+    "name": "DaysToRetainCleanedMalware"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_policy_config_defender_disablecatchupfullscan_1",
     "applicability": {
+      "minimumSupportedVersion": "10.0.17763",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "8.0",
+      "technologies": "mdm,configManager,microsoftSense",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
       "windowsSkus": [
         "windowsEnterprise",
         "windowsProfessional",
@@ -2633,55 +2687,79 @@
         "iotEnterpriseSEval",
         "windowsCPC"
       ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "1.0",
-      "technologies": "mdm,configManager,microsoftSense",
-      "description": null,
       "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.10240"
+      "description": null
     },
-    "version": "639211570152152130",
-    "offsetUri": "/Config/Defender/DaysToRetainCleanedMalware",
-    "name": "DaysToRetainCleanedMalware",
-    "visibility": "settingsCatalog,template",
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
-    ],
+    "uxBehavior": "toggle",
+    "offsetUri": "/Config/Defender/DisableCatchupFullScan",
+    "id": "device_vendor_msft_policy_config_defender_disablecatchupfullscan",
     "riskLevel": "low",
-    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
-    "uxBehavior": "default",
-    "dependedOnBy": [],
-    "accessTypes": "add,delete,get,replace",
-    "valueDefinition": {
-      "maximumValue": 90,
-      "minimumValue": 0,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValueDefinition"
-    },
-    "dependentOn": [],
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationSimpleSettingDefinition",
-    "id": "device_vendor_msft_policy_config_defender_daystoretaincleanedmalware"
-  },
-  {
-    "description": "This policy setting allows you to configure catch-up scans for scheduled full scans. A catch-up scan is a scan that is initiated because a regularly scheduled scan was missed. Usually these scheduled scans are missed because the computer was turned off at the scheduled time. If you disable or do not configure this setting, catch-up scans for scheduled full scans will be turned on. If a computer is offline for two consecutive scheduled scans, a catch-up scan is started the next time someone logs on to the computer. If there is no scheduled scan configured, there will be no catch-up scan run. If you enable this setting, catch-up scans for scheduled full scans will be disabled. Supported values:0 - Disabled1 - Enabled (default)OMA-URI Path: . /Vendor/MSFT/Policy/Config/Defender/DisableCatchupFullScan",
-    "displayName": "Disable Catchup Full Scan",
-    "rootDefinitionId": "device_vendor_msft_policy_config_defender_disablecatchupfullscan",
-    "baseUri": "./Device/Vendor/MSFT/Policy",
-    "referredSettingInformationList": [],
+    "options": [
+      {
+        "displayName": "Disabled",
+        "description": "Disabled",
+        "name": "Enabled",
+        "dependentOn": [],
+        "optionValue": {
+          "value": 0,
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_disablecatchupfullscan_0"
+      },
+      {
+        "displayName": "Enabled",
+        "description": "Enabled",
+        "name": "Disabled",
+        "dependentOn": [],
+        "optionValue": {
+          "value": 1,
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_disablecatchupfullscan_1"
+      }
+    ],
     "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": 1
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
     },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
     "keywords": [
       "Disable Catchup Full Scan",
       "Defender"
     ],
+    "infoUrls": [
+      "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
+    "version": "639217359099772352",
+    "accessTypes": "add,delete,get,replace",
+    "displayName": "Disable Catchup Full Scan",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/Policy",
     "helpText": "",
+    "description": "This policy setting allows you to configure catch-up scans for scheduled full scans. A catch-up scan is a scan that is initiated because a regularly scheduled scan was missed. Usually these scheduled scans are missed because the computer was turned off at the scheduled time. If you disable or do not configure this setting, catch-up scans for scheduled full scans will be turned on. If a computer is offline for two consecutive scheduled scans, a catch-up scan is started the next time someone logs on to the computer. If there is no scheduled scan configured, there will be no catch-up scan run. If you enable this setting, catch-up scans for scheduled full scans will be disabled. Supported values:0 - Disabled1 - Enabled (default)OMA-URI Path: . /Vendor/MSFT/Policy/Config/Defender/DisableCatchupFullScan",
+    "rootDefinitionId": "device_vendor_msft_policy_config_defender_disablecatchupfullscan",
+    "name": "DisableCatchupFullScan"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_policy_config_defender_disablecatchupquickscan_1",
     "applicability": {
+      "minimumSupportedVersion": "10.0.17763",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "8.0",
+      "technologies": "mdm,configManager,microsoftSense",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
       "windowsSkus": [
         "windowsEnterprise",
         "windowsProfessional",
@@ -2694,79 +2772,79 @@
         "iotEnterpriseSEval",
         "windowsCPC"
       ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "8.0",
-      "technologies": "mdm,configManager,microsoftSense",
-      "description": null,
       "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.17763"
+      "description": null
     },
-    "version": "639211570152152130",
-    "offsetUri": "/Config/Defender/DisableCatchupFullScan",
-    "name": "DisableCatchupFullScan",
-    "visibility": "settingsCatalog,template",
+    "uxBehavior": "toggle",
+    "offsetUri": "/Config/Defender/DisableCatchupQuickScan",
+    "id": "device_vendor_msft_policy_config_defender_disablecatchupquickscan",
+    "riskLevel": "low",
     "options": [
       {
-        "itemId": "device_vendor_msft_policy_config_defender_disablecatchupfullscan_0",
-        "dependedOnBy": [],
+        "displayName": "Disabled",
         "description": "Disabled",
-        "dependentOn": [],
         "name": "Enabled",
+        "dependentOn": [],
         "optionValue": {
           "value": 0,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Disabled"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_disablecatchupquickscan_0"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_defender_disablecatchupfullscan_1",
-        "dependedOnBy": [],
+        "displayName": "Enabled",
         "description": "Enabled",
-        "dependentOn": [],
         "name": "Disabled",
+        "dependentOn": [],
         "optionValue": {
           "value": 1,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Enabled"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_disablecatchupquickscan_1"
       }
     ],
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
-    ],
-    "riskLevel": "low",
-    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
-    "uxBehavior": "toggle",
-    "defaultOptionId": "device_vendor_msft_policy_config_defender_disablecatchupfullscan_1",
-    "accessTypes": "add,delete,get,replace",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_policy_config_defender_disablecatchupfullscan"
-  },
-  {
-    "description": "This policy setting allows you to configure catch-up scans for scheduled quick scans. A catch-up scan is a scan that is initiated because a regularly scheduled scan was missed. Usually these scheduled scans are missed because the computer was turned off at the scheduled time. If you enable this setting, catch-up scans for scheduled quick scans will be turned on. If a computer is offline for two consecutive scheduled scans, a catch-up scan is started the next time someone logs on to the computer. If there is no scheduled scan configured, there will be no catch-up scan run. If you disable or do not configure this setting, catch-up scans for scheduled quick scans will be turned off. Supported values:0 - Disabled1 - Enabled (default)OMA-URI Path: . /Vendor/MSFT/Policy/Config/Defender/DisableCatchupQuickScan",
-    "displayName": "Disable Catchup Quick Scan",
-    "rootDefinitionId": "device_vendor_msft_policy_config_defender_disablecatchupquickscan",
-    "baseUri": "./Device/Vendor/MSFT/Policy",
-    "referredSettingInformationList": [],
     "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": 1
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
     },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
     "keywords": [
       "Disable Catchup Quick Scan",
       "Defender"
     ],
+    "infoUrls": [
+      "https://docs.microsoft.com/windows/client-management/mdm/policy-csp-Defender#disablecatchupquickscan"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
+    "version": "639217359099772352",
+    "accessTypes": "add,delete,get,replace",
+    "displayName": "Disable Catchup Quick Scan",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/Policy",
     "helpText": "",
+    "description": "This policy setting allows you to configure catch-up scans for scheduled quick scans. A catch-up scan is a scan that is initiated because a regularly scheduled scan was missed. Usually these scheduled scans are missed because the computer was turned off at the scheduled time. If you enable this setting, catch-up scans for scheduled quick scans will be turned on. If a computer is offline for two consecutive scheduled scans, a catch-up scan is started the next time someone logs on to the computer. If there is no scheduled scan configured, there will be no catch-up scan run. If you disable or do not configure this setting, catch-up scans for scheduled quick scans will be turned off. Supported values:0 - Disabled1 - Enabled (default)OMA-URI Path: . /Vendor/MSFT/Policy/Config/Defender/DisableCatchupQuickScan",
+    "rootDefinitionId": "device_vendor_msft_policy_config_defender_disablecatchupquickscan",
+    "name": "DisableCatchupQuickScan"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_policy_config_defender_enablelowcpupriority_0",
     "applicability": {
+      "minimumSupportedVersion": "10.0.17763",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "8.0",
+      "technologies": "mdm,configManager,microsoftSense",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
       "windowsSkus": [
         "windowsEnterprise",
         "windowsProfessional",
@@ -2779,79 +2857,79 @@
         "iotEnterpriseSEval",
         "windowsCPC"
       ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "8.0",
-      "technologies": "mdm,configManager,microsoftSense",
-      "description": null,
       "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.17763"
+      "description": null
     },
-    "version": "639211570152152130",
-    "offsetUri": "/Config/Defender/DisableCatchupQuickScan",
-    "name": "DisableCatchupQuickScan",
-    "visibility": "settingsCatalog,template",
+    "uxBehavior": "toggle",
+    "offsetUri": "/Config/Defender/EnableLowCPUPriority",
+    "id": "device_vendor_msft_policy_config_defender_enablelowcpupriority",
+    "riskLevel": "low",
     "options": [
       {
-        "itemId": "device_vendor_msft_policy_config_defender_disablecatchupquickscan_0",
-        "dependedOnBy": [],
+        "displayName": "Disabled",
         "description": "Disabled",
+        "name": "Disabled",
         "dependentOn": [],
-        "name": "Enabled",
         "optionValue": {
           "value": 0,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Disabled"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_enablelowcpupriority_0"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_defender_disablecatchupquickscan_1",
-        "dependedOnBy": [],
+        "displayName": "Enabled",
         "description": "Enabled",
+        "name": "Enabled",
         "dependentOn": [],
-        "name": "Disabled",
         "optionValue": {
           "value": 1,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Enabled"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_enablelowcpupriority_1"
       }
     ],
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/windows/client-management/mdm/policy-csp-Defender#disablecatchupquickscan"
-    ],
-    "riskLevel": "low",
-    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
-    "uxBehavior": "toggle",
-    "defaultOptionId": "device_vendor_msft_policy_config_defender_disablecatchupquickscan_1",
-    "accessTypes": "add,delete,get,replace",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_policy_config_defender_disablecatchupquickscan"
-  },
-  {
-    "description": "This policy setting allows you to enable or disable low CPU priority for scheduled scans. If you enable this setting, low CPU priority will be used during scheduled scans. If you disable or do not configure this setting, not changes will be made to CPU priority for scheduled scans. Supported values:0 - Disabled (default)1 - Enabled",
-    "displayName": "Enable Low CPU Priority",
-    "rootDefinitionId": "device_vendor_msft_policy_config_defender_enablelowcpupriority",
-    "baseUri": "./Device/Vendor/MSFT/Policy",
-    "referredSettingInformationList": [],
     "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": 1
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
     },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
     "keywords": [
       "Enable Low CPU Priority",
       "Defender"
     ],
+    "infoUrls": [
+      "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
+    "version": "639217359099772352",
+    "accessTypes": "add,delete,get,replace",
+    "displayName": "Enable Low CPU Priority",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/Policy",
     "helpText": "",
+    "description": "This policy setting allows you to enable or disable low CPU priority for scheduled scans. If you enable this setting, low CPU priority will be used during scheduled scans. If you disable or do not configure this setting, not changes will be made to CPU priority for scheduled scans. Supported values:0 - Disabled (default)1 - Enabled",
+    "rootDefinitionId": "device_vendor_msft_policy_config_defender_enablelowcpupriority",
+    "name": "EnableLowCPUPriority"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_policy_config_defender_enablenetworkprotection_0",
     "applicability": {
+      "minimumSupportedVersion": "10.0.16299",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "6.0",
+      "technologies": "mdm,configManager,microsoftSense",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
       "windowsSkus": [
         "windowsEnterprise",
         "windowsProfessional",
@@ -2864,79 +2942,93 @@
         "iotEnterpriseSEval",
         "windowsCPC"
       ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "8.0",
-      "technologies": "mdm,configManager,microsoftSense",
-      "description": null,
       "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.17763"
+      "description": null
     },
-    "version": "639211570152152130",
-    "offsetUri": "/Config/Defender/EnableLowCPUPriority",
-    "name": "EnableLowCPUPriority",
-    "visibility": "settingsCatalog,template",
+    "uxBehavior": "default",
+    "offsetUri": "/Config/Defender/EnableNetworkProtection",
+    "id": "device_vendor_msft_policy_config_defender_enablenetworkprotection",
+    "riskLevel": "low",
     "options": [
       {
-        "itemId": "device_vendor_msft_policy_config_defender_enablelowcpupriority_0",
-        "dependedOnBy": [],
+        "displayName": "Disabled",
         "description": "Disabled",
-        "dependentOn": [],
         "name": "Disabled",
+        "dependentOn": [],
         "optionValue": {
           "value": 0,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Disabled"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_enablenetworkprotection_0"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_defender_enablelowcpupriority_1",
-        "dependedOnBy": [],
-        "description": "Enabled",
+        "displayName": "Enabled (block mode)",
+        "description": "Enabled (block mode)",
+        "name": "Enabled (block mode)",
         "dependentOn": [],
-        "name": "Enabled",
         "optionValue": {
           "value": 1,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Enabled"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_enablenetworkprotection_1"
+      },
+      {
+        "displayName": "Enabled (audit mode)",
+        "description": "Enabled (audit mode)",
+        "name": "Enabled (audit mode)",
+        "dependentOn": [],
+        "optionValue": {
+          "value": 2,
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_enablenetworkprotection_2"
       }
     ],
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
-    ],
-    "riskLevel": "low",
-    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
-    "uxBehavior": "toggle",
-    "defaultOptionId": "device_vendor_msft_policy_config_defender_enablelowcpupriority_0",
-    "accessTypes": "add,delete,get,replace",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_policy_config_defender_enablelowcpupriority"
-  },
-  {
-    "description": "This policy allows you to turn network protection on (block/audit) or off. Network protection protects employees using any app from accessing phishing scams, exploit-hosting sites, and malicious content on the Internet. This includes preventing third-party browsers from connecting to dangerous sites. Value type is integer. If you enable this setting, network protection is turned on and employees can't turn it off. Its behavior can be controlled by the following options: Block and Audit. If you enable this policy with the Block option, users/apps will be blocked from connecting to dangerous domains. You will be able to see this activity in Windows Defender Security Center. If you enable this policy with the Audit option, users/apps will not be blocked from connecting to dangerous domains. However, you will still see this activity in Windows Defender Security Center. If you disable this policy, users/apps will not be blocked from connecting to dangerous domains. You will not see any network activity in Windows Defender Security Center. If you do not configure this policy, network blocking will be disabled by default.",
-    "displayName": "Enable Network Protection",
-    "rootDefinitionId": "device_vendor_msft_policy_config_defender_enablenetworkprotection",
-    "baseUri": "./Device/Vendor/MSFT/Policy",
-    "referredSettingInformationList": [],
     "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": 1
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
     },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
     "keywords": [
       "Enable Network Protection",
       "Defender"
     ],
+    "infoUrls": [
+      "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
+    "version": "639217359099772352",
+    "accessTypes": "add,delete,get,replace",
+    "displayName": "Enable Network Protection",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/Policy",
     "helpText": "",
+    "description": "This policy allows you to turn network protection on (block/audit) or off. Network protection protects employees using any app from accessing phishing scams, exploit-hosting sites, and malicious content on the Internet. This includes preventing third-party browsers from connecting to dangerous sites. Value type is integer. If you enable this setting, network protection is turned on and employees can't turn it off. Its behavior can be controlled by the following options: Block and Audit. If you enable this policy with the Block option, users/apps will be blocked from connecting to dangerous domains. You will be able to see this activity in Windows Defender Security Center. If you enable this policy with the Audit option, users/apps will not be blocked from connecting to dangerous domains. However, you will still see this activity in Windows Defender Security Center. If you disable this policy, users/apps will not be blocked from connecting to dangerous domains. You will not see any network activity in Windows Defender Security Center. If you do not configure this policy, network blocking will be disabled by default.",
+    "rootDefinitionId": "device_vendor_msft_policy_config_defender_enablenetworkprotection",
+    "name": "EnableNetworkProtection"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_policy_config_defender_puaprotection_0",
     "applicability": {
+      "minimumSupportedVersion": "10.0.14393",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "4.1",
+      "technologies": "mdm,configManager,microsoftSense",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
       "windowsSkus": [
         "windowsEnterprise",
         "windowsProfessional",
@@ -2949,93 +3041,93 @@
         "iotEnterpriseSEval",
         "windowsCPC"
       ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "6.0",
-      "technologies": "mdm,configManager,microsoftSense",
-      "description": null,
       "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.16299"
+      "description": null
     },
-    "version": "639211570152152130",
-    "offsetUri": "/Config/Defender/EnableNetworkProtection",
-    "name": "EnableNetworkProtection",
-    "visibility": "settingsCatalog,template",
+    "uxBehavior": "default",
+    "offsetUri": "/Config/Defender/PUAProtection",
+    "id": "device_vendor_msft_policy_config_defender_puaprotection",
+    "riskLevel": "low",
     "options": [
       {
-        "itemId": "device_vendor_msft_policy_config_defender_enablenetworkprotection_0",
-        "dependedOnBy": [],
-        "description": "Disabled",
+        "displayName": "PUA Protection off. Windows Defender will not protect against potentially unwanted applications.",
+        "description": "PUA Protection off. Windows Defender will not protect against potentially unwanted applications.",
+        "name": "PUA Protection off. Windows Defender will not protect against potentially unwanted applications.",
         "dependentOn": [],
-        "name": "Disabled",
         "optionValue": {
           "value": 0,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Disabled"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_puaprotection_0"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_defender_enablenetworkprotection_1",
-        "dependedOnBy": [],
-        "description": "Enabled (block mode)",
+        "displayName": "PUA Protection on. Detected items are blocked. They will show in history along with other threats.",
+        "description": "PUA Protection on. Detected items are blocked. They will show in history along with other threats.",
+        "name": "PUA Protection on. Detected items are blocked. They will show in history along with other threats.",
         "dependentOn": [],
-        "name": "Enabled (block mode)",
         "optionValue": {
           "value": 1,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Enabled (block mode)"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_puaprotection_1"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_defender_enablenetworkprotection_2",
-        "dependedOnBy": [],
-        "description": "Enabled (audit mode)",
+        "displayName": "Audit mode. Windows Defender will detect potentially unwanted applications, but take no action. You can review information about the applications Windows Defender would have taken action against by searching for events created by Windows Defender in the Event Viewer.",
+        "description": "Audit mode. Windows Defender will detect potentially unwanted applications, but take no action. You can review information about the applications Windows Defender would have taken action against by searching for events created by Windows Defender in the Event Viewer.",
+        "name": "Audit mode. Windows Defender will detect potentially unwanted applications, but take no action. You can review information about the applications Windows Defender would have taken action against by searching for events created by Windows Defender in the Event Viewer.",
         "dependentOn": [],
-        "name": "Enabled (audit mode)",
         "optionValue": {
           "value": 2,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Enabled (audit mode)"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_puaprotection_2"
       }
     ],
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
-    ],
-    "riskLevel": "low",
-    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
-    "uxBehavior": "default",
-    "defaultOptionId": "device_vendor_msft_policy_config_defender_enablenetworkprotection_0",
-    "accessTypes": "add,delete,get,replace",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_policy_config_defender_enablenetworkprotection"
-  },
-  {
-    "description": "Specifies the level of detection for potentially unwanted applications (PUAs). Windows Defender alerts you when potentially unwanted software is being downloaded or attempts to install itself on your computer.",
-    "displayName": "PUA Protection",
-    "rootDefinitionId": "device_vendor_msft_policy_config_defender_puaprotection",
-    "baseUri": "./Device/Vendor/MSFT/Policy",
-    "referredSettingInformationList": [],
     "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": 1
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
     },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
     "keywords": [
       "PUA Protection",
       "Defender"
     ],
+    "infoUrls": [
+      "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
+    "version": "639217359099772352",
+    "accessTypes": "add,delete,get,replace",
+    "displayName": "PUA Protection",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/Policy",
     "helpText": "",
+    "description": "Specifies the level of detection for potentially unwanted applications (PUAs). Windows Defender alerts you when potentially unwanted software is being downloaded or attempts to install itself on your computer.",
+    "rootDefinitionId": "device_vendor_msft_policy_config_defender_puaprotection",
+    "name": "PUAProtection"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_policy_config_defender_realtimescandirection_0",
     "applicability": {
+      "minimumSupportedVersion": "10.0.10240",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "1.0",
+      "technologies": "mdm,configManager,microsoftSense",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
       "windowsSkus": [
         "windowsEnterprise",
         "windowsProfessional",
@@ -3048,93 +3140,93 @@
         "iotEnterpriseSEval",
         "windowsCPC"
       ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "4.1",
-      "technologies": "mdm,configManager,microsoftSense",
-      "description": null,
       "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.14393"
+      "description": null
     },
-    "version": "639211570152152130",
-    "offsetUri": "/Config/Defender/PUAProtection",
-    "name": "PUAProtection",
-    "visibility": "settingsCatalog,template",
+    "uxBehavior": "default",
+    "offsetUri": "/Config/Defender/RealTimeScanDirection",
+    "id": "device_vendor_msft_policy_config_defender_realtimescandirection",
+    "riskLevel": "low",
     "options": [
       {
-        "itemId": "device_vendor_msft_policy_config_defender_puaprotection_0",
-        "dependedOnBy": [],
-        "description": "PUA Protection off. Windows Defender will not protect against potentially unwanted applications.",
+        "displayName": "Monitor all files (bi-directional).",
+        "description": "Monitor all files (bi-directional).",
+        "name": "Monitor all files (bi-directional).",
         "dependentOn": [],
-        "name": "PUA Protection off. Windows Defender will not protect against potentially unwanted applications.",
         "optionValue": {
           "value": 0,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "PUA Protection off. Windows Defender will not protect against potentially unwanted applications."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_realtimescandirection_0"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_defender_puaprotection_1",
-        "dependedOnBy": [],
-        "description": "PUA Protection on. Detected items are blocked. They will show in history along with other threats.",
+        "displayName": "Monitor incoming files.",
+        "description": "Monitor incoming files.",
+        "name": "Monitor incoming files.",
         "dependentOn": [],
-        "name": "PUA Protection on. Detected items are blocked. They will show in history along with other threats.",
         "optionValue": {
           "value": 1,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "PUA Protection on. Detected items are blocked. They will show in history along with other threats."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_realtimescandirection_1"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_defender_puaprotection_2",
-        "dependedOnBy": [],
-        "description": "Audit mode. Windows Defender will detect potentially unwanted applications, but take no action. You can review information about the applications Windows Defender would have taken action against by searching for events created by Windows Defender in the Event Viewer.",
+        "displayName": "Monitor outgoing files.",
+        "description": "Monitor outgoing files.",
+        "name": "Monitor outgoing files.",
         "dependentOn": [],
-        "name": "Audit mode. Windows Defender will detect potentially unwanted applications, but take no action. You can review information about the applications Windows Defender would have taken action against by searching for events created by Windows Defender in the Event Viewer.",
         "optionValue": {
           "value": 2,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Audit mode. Windows Defender will detect potentially unwanted applications, but take no action. You can review information about the applications Windows Defender would have taken action against by searching for events created by Windows Defender in the Event Viewer."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_realtimescandirection_2"
       }
     ],
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
-    ],
-    "riskLevel": "low",
-    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
-    "uxBehavior": "default",
-    "defaultOptionId": "device_vendor_msft_policy_config_defender_puaprotection_0",
-    "accessTypes": "add,delete,get,replace",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_policy_config_defender_puaprotection"
-  },
-  {
-    "description": "Controls which sets of files should be monitored. Note If AllowOnAccessProtection is not allowed, then this configuration can be used to monitor specific files.",
-    "displayName": "Real Time Scan Direction",
-    "rootDefinitionId": "device_vendor_msft_policy_config_defender_realtimescandirection",
-    "baseUri": "./Device/Vendor/MSFT/Policy",
-    "referredSettingInformationList": [],
     "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": 1
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
     },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
     "keywords": [
       "Real Time Scan Direction",
       "Defender"
     ],
+    "infoUrls": [
+      "https://docs.microsoft.com/windows/client-management/mdm/policy-csp-Defender#realtimescandirection"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
+    "version": "639217359099772352",
+    "accessTypes": "add,delete,get,replace",
+    "displayName": "Real Time Scan Direction",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/Policy",
     "helpText": "",
+    "description": "Controls which sets of files should be monitored. Note If AllowOnAccessProtection is not allowed, then this configuration can be used to monitor specific files.",
+    "rootDefinitionId": "device_vendor_msft_policy_config_defender_realtimescandirection",
+    "name": "RealTimeScanDirection"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_policy_config_defender_scanparameter_1",
     "applicability": {
+      "minimumSupportedVersion": "10.0.10240",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "1.0",
+      "technologies": "mdm,configManager,microsoftSense",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
       "windowsSkus": [
         "windowsEnterprise",
         "windowsProfessional",
@@ -3147,93 +3239,78 @@
         "iotEnterpriseSEval",
         "windowsCPC"
       ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "1.0",
-      "technologies": "mdm,configManager,microsoftSense",
-      "description": null,
       "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.10240"
+      "description": null
     },
-    "version": "639211570152152130",
-    "offsetUri": "/Config/Defender/RealTimeScanDirection",
-    "name": "RealTimeScanDirection",
-    "visibility": "settingsCatalog,template",
+    "uxBehavior": "default",
+    "offsetUri": "/Config/Defender/ScanParameter",
+    "id": "device_vendor_msft_policy_config_defender_scanparameter",
+    "riskLevel": "low",
     "options": [
       {
-        "itemId": "device_vendor_msft_policy_config_defender_realtimescandirection_0",
-        "dependedOnBy": [],
-        "description": "Monitor all files (bi-directional).",
+        "displayName": "Quick scan",
+        "description": "Quick scan",
+        "name": "Quick scan",
         "dependentOn": [],
-        "name": "Monitor all files (bi-directional).",
-        "optionValue": {
-          "value": 0,
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Monitor all files (bi-directional)."
-      },
-      {
-        "itemId": "device_vendor_msft_policy_config_defender_realtimescandirection_1",
-        "dependedOnBy": [],
-        "description": "Monitor incoming files.",
-        "dependentOn": [],
-        "name": "Monitor incoming files.",
         "optionValue": {
           "value": 1,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Monitor incoming files."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_scanparameter_1"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_defender_realtimescandirection_2",
-        "dependedOnBy": [],
-        "description": "Monitor outgoing files.",
+        "displayName": "Full scan",
+        "description": "Full scan",
+        "name": "Full scan",
         "dependentOn": [],
-        "name": "Monitor outgoing files.",
         "optionValue": {
           "value": 2,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Monitor outgoing files."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_scanparameter_2"
       }
     ],
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/windows/client-management/mdm/policy-csp-Defender#realtimescandirection"
-    ],
-    "riskLevel": "low",
-    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
-    "uxBehavior": "default",
-    "defaultOptionId": "device_vendor_msft_policy_config_defender_realtimescandirection_0",
-    "accessTypes": "add,delete,get,replace",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_policy_config_defender_realtimescandirection"
-  },
-  {
-    "description": "Selects whether to perform a quick scan or full scan.",
-    "displayName": "Scan Parameter",
-    "rootDefinitionId": "device_vendor_msft_policy_config_defender_scanparameter",
-    "baseUri": "./Device/Vendor/MSFT/Policy",
-    "referredSettingInformationList": [],
     "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": 1
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
     },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
     "keywords": [
       "Scan Parameter",
       "Defender"
     ],
+    "infoUrls": [
+      "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
+    "version": "639217359099772352",
+    "accessTypes": "add,delete,get,replace",
+    "displayName": "Scan Parameter",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/Policy",
     "helpText": "",
+    "description": "Selects whether to perform a quick scan or full scan.",
+    "rootDefinitionId": "device_vendor_msft_policy_config_defender_scanparameter",
+    "name": "ScanParameter"
+  },
+  {
     "applicability": {
+      "minimumSupportedVersion": "10.0.10240",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "1.0",
+      "technologies": "mdm,configManager,microsoftSense",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
       "windowsSkus": [
         "windowsEnterprise",
         "windowsProfessional",
@@ -3246,145 +3323,61 @@
         "iotEnterpriseSEval",
         "windowsCPC"
       ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "1.0",
-      "technologies": "mdm,configManager,microsoftSense",
-      "description": null,
       "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.10240"
+      "description": null
     },
-    "version": "639211570152152130",
-    "offsetUri": "/Config/Defender/ScanParameter",
-    "name": "ScanParameter",
-    "visibility": "settingsCatalog,template",
-    "options": [
-      {
-        "itemId": "device_vendor_msft_policy_config_defender_scanparameter_1",
-        "dependedOnBy": [],
-        "description": "Quick scan",
-        "dependentOn": [],
-        "name": "Quick scan",
-        "optionValue": {
-          "value": 1,
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Quick scan"
-      },
-      {
-        "itemId": "device_vendor_msft_policy_config_defender_scanparameter_2",
-        "dependedOnBy": [],
-        "description": "Full scan",
-        "dependentOn": [],
-        "name": "Full scan",
-        "optionValue": {
-          "value": 2,
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Full scan"
-      }
-    ],
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
-    ],
-    "riskLevel": "low",
-    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
-    "uxBehavior": "default",
-    "defaultOptionId": "device_vendor_msft_policy_config_defender_scanparameter_1",
-    "accessTypes": "add,delete,get,replace",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_policy_config_defender_scanparameter"
-  },
-  {
-    "description": "Selects the time of day that the daily Windows Defender quick scan should run. For example, a value of 0=12:00AM, a value of 60=1:00AM, a value of 120=2:00, and so on, up to a value of 1380=11:00PM. The default value is 120",
-    "displayName": "Schedule Quick Scan Time",
-    "rootDefinitionId": "device_vendor_msft_policy_config_defender_schedulequickscantime",
-    "baseUri": "./Device/Vendor/MSFT/Policy",
-    "referredSettingInformationList": [],
     "defaultValue": {
       "value": 120,
       "settingValueTemplateReference": null,
       "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
     },
+    "uxBehavior": "default",
+    "offsetUri": "/Config/Defender/ScheduleQuickScanTime",
+    "dependentOn": [],
+    "dependedOnBy": [],
+    "id": "device_vendor_msft_policy_config_defender_schedulequickscantime",
+    "riskLevel": "low",
     "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": 1
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
     },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationSimpleSettingDefinition",
+    "visibility": "settingsCatalog,template",
     "keywords": [
       "Schedule Quick Scan Time",
       "Defender"
     ],
-    "helpText": "",
-    "applicability": {
-      "windowsSkus": [
-        "windowsEnterprise",
-        "windowsProfessional",
-        "windowsHome",
-        "windowsEducation",
-        "windowsMultiSession",
-        "iotEnterprise",
-        "windowsCloudN",
-        "windows11SE",
-        "iotEnterpriseSEval",
-        "windowsCPC"
-      ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "1.0",
-      "technologies": "mdm,configManager,microsoftSense",
-      "description": null,
-      "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
-      "requiredAzureAdTrustType": "none",
-      "platform": "windows10",
-      "minimumSupportedVersion": "10.0.10240"
-    },
-    "version": "639211570152152130",
-    "offsetUri": "/Config/Defender/ScheduleQuickScanTime",
-    "name": "ScheduleQuickScanTime",
-    "visibility": "settingsCatalog,template",
-    "settingUsage": "configuration",
     "infoUrls": [
       "https://docs.microsoft.com/windows/client-management/mdm/policy-csp-Defender#schedulequickscantime"
     ],
-    "riskLevel": "low",
+    "referredSettingInformationList": [],
     "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
-    "uxBehavior": "default",
-    "dependedOnBy": [],
+    "version": "639217359099772352",
     "accessTypes": "add,delete,get,replace",
+    "displayName": "Schedule Quick Scan Time",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/Policy",
     "valueDefinition": {
-      "maximumValue": 1380,
       "minimumValue": 0,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValueDefinition"
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValueDefinition",
+      "maximumValue": 1380
     },
-    "dependentOn": [],
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationSimpleSettingDefinition",
-    "id": "device_vendor_msft_policy_config_defender_schedulequickscantime"
+    "helpText": "",
+    "description": "Selects the time of day that the daily Windows Defender quick scan should run. For example, a value of 0=12:00AM, a value of 60=1:00AM, a value of 120=2:00, and so on, up to a value of 1380=11:00PM. The default value is 120",
+    "rootDefinitionId": "device_vendor_msft_policy_config_defender_schedulequickscantime",
+    "name": "ScheduleQuickScanTime"
   },
   {
-    "description": "Selects the day that the Windows Defender scan should run. Note The scan type will depends on what scan type is selected in the Defender/ScanParameter setting.",
-    "displayName": "Schedule Scan Day",
-    "rootDefinitionId": "device_vendor_msft_policy_config_defender_schedulescanday",
-    "baseUri": "./Device/Vendor/MSFT/Policy",
-    "referredSettingInformationList": [],
-    "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": 1
-    },
-    "keywords": [
-      "Schedule Scan Day",
-      "Defender"
-    ],
-    "helpText": "",
+    "defaultOptionId": "device_vendor_msft_policy_config_defender_schedulescanday_0",
     "applicability": {
+      "minimumSupportedVersion": "10.0.10240",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "1.0",
+      "technologies": "mdm,configManager,microsoftSense",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
       "windowsSkus": [
         "windowsEnterprise",
         "windowsProfessional",
@@ -3397,182 +3390,242 @@
         "iotEnterpriseSEval",
         "windowsCPC"
       ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "1.0",
-      "technologies": "mdm,configManager,microsoftSense",
-      "description": null,
       "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.10240"
+      "description": null
     },
-    "version": "639211570152152130",
+    "uxBehavior": "default",
     "offsetUri": "/Config/Defender/ScheduleScanDay",
-    "name": "ScheduleScanDay",
-    "visibility": "settingsCatalog,template",
+    "id": "device_vendor_msft_policy_config_defender_schedulescanday",
+    "riskLevel": "low",
     "options": [
       {
-        "itemId": "device_vendor_msft_policy_config_defender_schedulescanday_0",
-        "dependedOnBy": [],
+        "displayName": "Every day",
         "description": "Every day",
-        "dependentOn": [],
         "name": "Every day",
+        "dependentOn": [],
         "optionValue": {
           "value": 0,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Every day"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_schedulescanday_0"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_defender_schedulescanday_1",
-        "dependedOnBy": [],
+        "displayName": "Sunday",
         "description": "Sunday",
-        "dependentOn": [],
         "name": "Sunday",
+        "dependentOn": [],
         "optionValue": {
           "value": 1,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Sunday"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_schedulescanday_1"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_defender_schedulescanday_2",
-        "dependedOnBy": [],
+        "displayName": "Monday",
         "description": "Monday",
-        "dependentOn": [],
         "name": "Monday",
+        "dependentOn": [],
         "optionValue": {
           "value": 2,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Monday"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_schedulescanday_2"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_defender_schedulescanday_3",
-        "dependedOnBy": [],
+        "displayName": "Tuesday",
         "description": "Tuesday",
-        "dependentOn": [],
         "name": "Tuesday",
+        "dependentOn": [],
         "optionValue": {
           "value": 3,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Tuesday"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_schedulescanday_3"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_defender_schedulescanday_4",
-        "dependedOnBy": [],
+        "displayName": "Wednesday",
         "description": "Wednesday",
-        "dependentOn": [],
         "name": "Wednesday",
+        "dependentOn": [],
         "optionValue": {
           "value": 4,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Wednesday"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_schedulescanday_4"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_defender_schedulescanday_5",
-        "dependedOnBy": [],
+        "displayName": "Thursday",
         "description": "Thursday",
-        "dependentOn": [],
         "name": "Thursday",
+        "dependentOn": [],
         "optionValue": {
           "value": 5,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Thursday"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_schedulescanday_5"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_defender_schedulescanday_6",
-        "dependedOnBy": [],
+        "displayName": "Friday",
         "description": "Friday",
-        "dependentOn": [],
         "name": "Friday",
+        "dependentOn": [],
         "optionValue": {
           "value": 6,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Friday"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_schedulescanday_6"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_defender_schedulescanday_7",
-        "dependedOnBy": [],
+        "displayName": "Saturday",
         "description": "Saturday",
-        "dependentOn": [],
         "name": "Saturday",
+        "dependentOn": [],
         "optionValue": {
           "value": 7,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Saturday"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_schedulescanday_7"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_defender_schedulescanday_8",
-        "dependedOnBy": [],
+        "displayName": "No scheduled scan",
         "description": "No scheduled scan",
-        "dependentOn": [],
         "name": "No scheduled scan",
+        "dependentOn": [],
         "optionValue": {
           "value": 8,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "No scheduled scan"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_schedulescanday_8"
       }
     ],
-    "settingUsage": "configuration",
+    "occurrence": {
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
+    },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
+    "keywords": [
+      "Schedule Scan Day",
+      "Defender"
+    ],
     "infoUrls": [
       "https://docs.microsoft.com/windows/client-management/mdm/policy-csp-Defender#schedulescanday"
     ],
-    "riskLevel": "low",
+    "referredSettingInformationList": [],
     "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
-    "uxBehavior": "default",
-    "defaultOptionId": "device_vendor_msft_policy_config_defender_schedulescanday_0",
+    "version": "639217359099772352",
     "accessTypes": "add,delete,get,replace",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_policy_config_defender_schedulescanday"
+    "displayName": "Schedule Scan Day",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/Policy",
+    "helpText": "",
+    "description": "Selects the day that the Windows Defender scan should run. Note The scan type will depends on what scan type is selected in the Defender/ScanParameter setting.",
+    "rootDefinitionId": "device_vendor_msft_policy_config_defender_schedulescanday",
+    "name": "ScheduleScanDay"
   },
   {
-    "description": "Selects the time of day that the weekly Windows Defender scan should run. Note The scan type will depends on what scan type is selected in the Defender/ScanParameter setting. For example, a value of 0=12:00AM, a value of 60=1:00AM, a value of 120=2:00, and so on, up to a value of 1380=11:00PM. The default value is 120.",
-    "displayName": "Schedule Scan Time",
-    "rootDefinitionId": "device_vendor_msft_policy_config_defender_schedulescantime",
-    "baseUri": "./Device/Vendor/MSFT/Policy",
-    "referredSettingInformationList": [],
+    "applicability": {
+      "minimumSupportedVersion": "10.0.10240",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "1.0",
+      "technologies": "mdm,configManager,microsoftSense",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
+      "windowsSkus": [
+        "windowsEnterprise",
+        "windowsProfessional",
+        "windowsHome",
+        "windowsEducation",
+        "windowsMultiSession",
+        "iotEnterprise",
+        "windowsCloudN",
+        "windows11SE",
+        "iotEnterpriseSEval",
+        "windowsCPC"
+      ],
+      "deviceMode": "none",
+      "requiredAzureAdTrustType": "none",
+      "platform": "windows10",
+      "description": null
+    },
     "defaultValue": {
       "value": 120,
       "settingValueTemplateReference": null,
       "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
     },
+    "uxBehavior": "default",
+    "offsetUri": "/Config/Defender/ScheduleScanTime",
+    "dependentOn": [],
+    "dependedOnBy": [],
+    "id": "device_vendor_msft_policy_config_defender_schedulescantime",
+    "riskLevel": "low",
     "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": 1
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
     },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationSimpleSettingDefinition",
+    "visibility": "settingsCatalog,template",
     "keywords": [
       "Schedule Scan Time",
       "Defender"
     ],
+    "infoUrls": [
+      "https://docs.microsoft.com/windows/client-management/mdm/policy-csp-Defender#schedulescantime"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
+    "version": "639217359099772352",
+    "accessTypes": "add,delete,get,replace",
+    "displayName": "Schedule Scan Time",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/Policy",
+    "valueDefinition": {
+      "minimumValue": 0,
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValueDefinition",
+      "maximumValue": 1380
+    },
     "helpText": "",
+    "description": "Selects the time of day that the weekly Windows Defender scan should run. Note The scan type will depends on what scan type is selected in the Defender/ScanParameter setting. For example, a value of 0=12:00AM, a value of 60=1:00AM, a value of 120=2:00, and so on, up to a value of 1380=11:00PM. The default value is 120.",
+    "rootDefinitionId": "device_vendor_msft_policy_config_defender_schedulescantime",
+    "name": "ScheduleScanTime"
+  },
+  {
     "applicability": {
+      "minimumSupportedVersion": "10.0.10240",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "1.0",
+      "technologies": "mdm,configManager,microsoftSense",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
       "windowsSkus": [
         "windowsEnterprise",
         "windowsProfessional",
@@ -3585,121 +3638,61 @@
         "iotEnterpriseSEval",
         "windowsCPC"
       ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "1.0",
-      "technologies": "mdm,configManager,microsoftSense",
-      "description": null,
       "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.10240"
+      "description": null
     },
-    "version": "639211570152152130",
-    "offsetUri": "/Config/Defender/ScheduleScanTime",
-    "name": "ScheduleScanTime",
-    "visibility": "settingsCatalog,template",
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/windows/client-management/mdm/policy-csp-Defender#schedulescantime"
-    ],
-    "riskLevel": "low",
-    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
-    "uxBehavior": "default",
-    "dependedOnBy": [],
-    "accessTypes": "add,delete,get,replace",
-    "valueDefinition": {
-      "maximumValue": 1380,
-      "minimumValue": 0,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValueDefinition"
-    },
-    "dependentOn": [],
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationSimpleSettingDefinition",
-    "id": "device_vendor_msft_policy_config_defender_schedulescantime"
-  },
-  {
-    "description": "Specifies the interval (in hours) that will be used to check for signatures, so instead of using the ScheduleDay and ScheduleTime the check for new signatures will be set according to the interval. A value of 0 means no check for new signatures, a value of 1 means to check every hour, a value of 2 means to check every two hours, and so on, up to a value of 24, which means to check every day. The default value is 8. OMA-URI Path: . /Vendor/MSFT/Policy/Config/Defender/SignatureUpdateInterval",
-    "displayName": "Signature Update Interval",
-    "rootDefinitionId": "device_vendor_msft_policy_config_defender_signatureupdateinterval",
-    "baseUri": "./Device/Vendor/MSFT/Policy",
-    "referredSettingInformationList": [],
     "defaultValue": {
       "value": 8,
       "settingValueTemplateReference": null,
       "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
     },
+    "uxBehavior": "default",
+    "offsetUri": "/Config/Defender/SignatureUpdateInterval",
+    "dependentOn": [],
+    "dependedOnBy": [],
+    "id": "device_vendor_msft_policy_config_defender_signatureupdateinterval",
+    "riskLevel": "low",
     "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": 1
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
     },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationSimpleSettingDefinition",
+    "visibility": "settingsCatalog,template",
     "keywords": [
       "Signature Update Interval",
       "Defender"
     ],
-    "helpText": "",
-    "applicability": {
-      "windowsSkus": [
-        "windowsEnterprise",
-        "windowsProfessional",
-        "windowsHome",
-        "windowsEducation",
-        "windowsMultiSession",
-        "iotEnterprise",
-        "windowsCloudN",
-        "windows11SE",
-        "iotEnterpriseSEval",
-        "windowsCPC"
-      ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "1.0",
-      "technologies": "mdm,configManager,microsoftSense",
-      "description": null,
-      "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
-      "requiredAzureAdTrustType": "none",
-      "platform": "windows10",
-      "minimumSupportedVersion": "10.0.10240"
-    },
-    "version": "639211570152152130",
-    "offsetUri": "/Config/Defender/SignatureUpdateInterval",
-    "name": "SignatureUpdateInterval",
-    "visibility": "settingsCatalog,template",
-    "settingUsage": "configuration",
     "infoUrls": [
       "https://docs.microsoft.com/windows/client-management/mdm/policy-csp-Defender#signatureupdateinterval"
     ],
-    "riskLevel": "low",
+    "referredSettingInformationList": [],
     "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
-    "uxBehavior": "default",
-    "dependedOnBy": [],
+    "version": "639217359099772352",
     "accessTypes": "add,delete,get,replace",
+    "displayName": "Signature Update Interval",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/Policy",
     "valueDefinition": {
-      "maximumValue": 24,
       "minimumValue": 0,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValueDefinition"
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValueDefinition",
+      "maximumValue": 24
     },
-    "dependentOn": [],
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationSimpleSettingDefinition",
-    "id": "device_vendor_msft_policy_config_defender_signatureupdateinterval"
+    "helpText": "",
+    "description": "Specifies the interval (in hours) that will be used to check for signatures, so instead of using the ScheduleDay and ScheduleTime the check for new signatures will be set according to the interval. A value of 0 means no check for new signatures, a value of 1 means to check every hour, a value of 2 means to check every two hours, and so on, up to a value of 24, which means to check every day. The default value is 8. OMA-URI Path: . /Vendor/MSFT/Policy/Config/Defender/SignatureUpdateInterval",
+    "rootDefinitionId": "device_vendor_msft_policy_config_defender_signatureupdateinterval",
+    "name": "SignatureUpdateInterval"
   },
   {
-    "description": "Checks for the user consent level in Windows Defender to send data. If the required consent has already been granted, Windows Defender submits them. If not, (and if the user has specified never to ask), the UI is launched to ask for user consent (when Defender/AllowCloudProtection is allowed) before sending data.",
-    "displayName": "Submit Samples Consent",
-    "rootDefinitionId": "device_vendor_msft_policy_config_defender_submitsamplesconsent",
-    "baseUri": "./Device/Vendor/MSFT/Policy",
-    "referredSettingInformationList": [],
-    "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": 1
-    },
-    "keywords": [
-      "Submit Samples Consent",
-      "Defender"
-    ],
-    "helpText": "",
+    "defaultOptionId": "device_vendor_msft_policy_config_defender_submitsamplesconsent_1",
     "applicability": {
+      "minimumSupportedVersion": "10.0.10240",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "1.0",
+      "technologies": "mdm,configManager,microsoftSense",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
       "windowsSkus": [
         "windowsEnterprise",
         "windowsProfessional",
@@ -3712,107 +3705,192 @@
         "iotEnterpriseSEval",
         "windowsCPC"
       ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "1.0",
-      "technologies": "mdm,configManager,microsoftSense",
-      "description": null,
       "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.10240"
+      "description": null
     },
-    "version": "639211570152152130",
+    "uxBehavior": "default",
     "offsetUri": "/Config/Defender/SubmitSamplesConsent",
-    "name": "SubmitSamplesConsent",
-    "visibility": "settingsCatalog,template",
+    "id": "device_vendor_msft_policy_config_defender_submitsamplesconsent",
+    "riskLevel": "low",
     "options": [
       {
-        "itemId": "device_vendor_msft_policy_config_defender_submitsamplesconsent_0",
-        "dependedOnBy": [],
+        "displayName": "Always prompt.",
         "description": "Always prompt.",
-        "dependentOn": [],
         "name": "Always prompt.",
+        "dependentOn": [],
         "optionValue": {
           "value": 0,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Always prompt."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_submitsamplesconsent_0"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_defender_submitsamplesconsent_1",
-        "dependedOnBy": [],
+        "displayName": "Send safe samples automatically.",
         "description": "Send safe samples automatically.",
-        "dependentOn": [],
         "name": "Send safe samples automatically.",
+        "dependentOn": [],
         "optionValue": {
           "value": 1,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Send safe samples automatically."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_submitsamplesconsent_1"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_defender_submitsamplesconsent_2",
-        "dependedOnBy": [],
+        "displayName": "Never send.",
         "description": "Never send.",
-        "dependentOn": [],
         "name": "Never send.",
+        "dependentOn": [],
         "optionValue": {
           "value": 2,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Never send."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_submitsamplesconsent_2"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_defender_submitsamplesconsent_3",
-        "dependedOnBy": [],
+        "displayName": "Send all samples automatically.",
         "description": "Send all samples automatically.",
-        "dependentOn": [],
         "name": "Send all samples automatically.",
+        "dependentOn": [],
         "optionValue": {
           "value": 3,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Send all samples automatically."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_submitsamplesconsent_3"
       }
     ],
-    "settingUsage": "configuration",
+    "occurrence": {
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
+    },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
+    "keywords": [
+      "Submit Samples Consent",
+      "Defender"
+    ],
     "infoUrls": [
       "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
     ],
-    "riskLevel": "low",
+    "referredSettingInformationList": [],
     "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
-    "uxBehavior": "default",
-    "defaultOptionId": "device_vendor_msft_policy_config_defender_submitsamplesconsent_1",
+    "version": "639217359099772352",
     "accessTypes": "add,delete,get,replace",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_policy_config_defender_submitsamplesconsent"
+    "displayName": "Submit Samples Consent",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/Policy",
+    "helpText": "",
+    "description": "Checks for the user consent level in Windows Defender to send data. If the required consent has already been granted, Windows Defender submits them. If not, (and if the user has specified never to ask), the UI is launched to ask for user consent (when Defender/AllowCloudProtection is allowed) before sending data.",
+    "rootDefinitionId": "device_vendor_msft_policy_config_defender_submitsamplesconsent",
+    "name": "SubmitSamplesConsent"
   },
   {
-    "description": "When this value is set to false, it allows a local admin the ability to specify some settings for complex list type that will then merge /override the Preference settings with the Policy settings",
-    "displayName": "Disable Local Admin Merge",
-    "rootDefinitionId": "device_vendor_msft_defender_configuration_disablelocaladminmerge",
-    "baseUri": "./Vendor/MSFT/Defender",
-    "referredSettingInformationList": [],
-    "occurrence": {
-      "minDeviceOccurrence": 1,
-      "maxDeviceOccurrence": 1
+    "defaultOptionId": "device_vendor_msft_defender_configuration_disablelocaladminmerge_0",
+    "applicability": {
+      "minimumSupportedVersion": "10.0.14393",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "1.3",
+      "technologies": "mdm,microsoftSense",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
+      "windowsSkus": [
+        "windowsEnterprise",
+        "windowsProfessional",
+        "windowsHome",
+        "windowsEducation",
+        "windowsMultiSession",
+        "iotEnterprise",
+        "windowsCloudN",
+        "windows11SE",
+        "iotEnterpriseSEval",
+        "windowsCPC"
+      ],
+      "deviceMode": "none",
+      "requiredAzureAdTrustType": "none",
+      "platform": "windows10",
+      "description": null
     },
+    "uxBehavior": "toggle",
+    "offsetUri": "/Configuration/DisableLocalAdminMerge",
+    "id": "device_vendor_msft_defender_configuration_disablelocaladminmerge",
+    "riskLevel": "low",
+    "options": [
+      {
+        "displayName": "Enable Local Admin Merge",
+        "description": "Enable Local Admin Merge",
+        "name": "Enable Local Admin Merge",
+        "dependentOn": [],
+        "optionValue": {
+          "value": 0,
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_defender_configuration_disablelocaladminmerge_0"
+      },
+      {
+        "displayName": "Disable Local Admin Merge",
+        "description": "Disable Local Admin Merge",
+        "name": "Disable Local Admin Merge",
+        "dependentOn": [],
+        "optionValue": {
+          "value": 1,
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_defender_configuration_disablelocaladminmerge_1"
+      }
+    ],
+    "occurrence": {
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 1
+    },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
     "keywords": [
       "Disable Local Admin Merge",
       "Defender"
     ],
+    "infoUrls": [
+      "https://docs.microsoft.com/windows/client-management/mdm/Defender-csp/"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
+    "version": "639217359099772352",
+    "accessTypes": "add,delete,get,replace",
+    "displayName": "Disable Local Admin Merge",
+    "settingUsage": "configuration",
+    "baseUri": "./Vendor/MSFT/Defender",
     "helpText": "",
+    "description": "When this value is set to false, it allows a local admin the ability to specify some settings for complex list type that will then merge /override the Preference settings with the Policy settings",
+    "rootDefinitionId": "device_vendor_msft_defender_configuration_disablelocaladminmerge",
+    "name": "DisableLocalAdminMerge"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_policy_config_defender_allowonaccessprotection_1",
     "applicability": {
+      "minimumSupportedVersion": "10.0.14393",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "4.1",
+      "technologies": "mdm,configManager,microsoftSense",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
       "windowsSkus": [
         "windowsEnterprise",
         "windowsProfessional",
@@ -3825,164 +3903,79 @@
         "iotEnterpriseSEval",
         "windowsCPC"
       ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "1.3",
-      "technologies": "mdm,microsoftSense",
-      "description": null,
       "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.14393"
+      "description": null
     },
-    "version": "639211570152152130",
-    "offsetUri": "/Configuration/DisableLocalAdminMerge",
-    "name": "DisableLocalAdminMerge",
-    "visibility": "settingsCatalog,template",
+    "uxBehavior": "default",
+    "offsetUri": "/Config/Defender/AllowOnAccessProtection",
+    "id": "device_vendor_msft_policy_config_defender_allowonaccessprotection",
+    "riskLevel": "low",
     "options": [
       {
-        "itemId": "device_vendor_msft_defender_configuration_disablelocaladminmerge_0",
-        "dependedOnBy": [],
-        "description": "Enable Local Admin Merge",
+        "displayName": "Not allowed.",
+        "description": "Not allowed.",
+        "name": "Not allowed.",
         "dependentOn": [],
-        "name": "Enable Local Admin Merge",
         "optionValue": {
           "value": 0,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Enable Local Admin Merge"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_allowonaccessprotection_0"
       },
       {
-        "itemId": "device_vendor_msft_defender_configuration_disablelocaladminmerge_1",
-        "dependedOnBy": [],
-        "description": "Disable Local Admin Merge",
+        "displayName": "Allowed.",
+        "description": "Allowed.",
+        "name": "Allowed.",
         "dependentOn": [],
-        "name": "Disable Local Admin Merge",
         "optionValue": {
           "value": 1,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Disable Local Admin Merge"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_allowonaccessprotection_1"
       }
     ],
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/windows/client-management/mdm/Defender-csp/"
-    ],
-    "riskLevel": "low",
-    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
-    "uxBehavior": "toggle",
-    "defaultOptionId": "device_vendor_msft_defender_configuration_disablelocaladminmerge_0",
-    "accessTypes": "add,delete,get,replace",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_defender_configuration_disablelocaladminmerge"
-  },
-  {
-    "description": "Allows or disallows Windows Defender On Access Protection functionality.",
-    "displayName": "Allow On Access Protection",
-    "rootDefinitionId": "device_vendor_msft_policy_config_defender_allowonaccessprotection",
-    "baseUri": "./Device/Vendor/MSFT/Policy",
-    "referredSettingInformationList": [],
     "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": 1
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
     },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
     "keywords": [
       "Allow On Access Protection",
       "Defender"
     ],
-    "helpText": "",
-    "applicability": {
-      "windowsSkus": [
-        "windowsEnterprise",
-        "windowsProfessional",
-        "windowsHome",
-        "windowsEducation",
-        "windowsMultiSession",
-        "iotEnterprise",
-        "windowsCloudN",
-        "windows11SE",
-        "iotEnterpriseSEval",
-        "windowsCPC"
-      ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "4.1",
-      "technologies": "mdm,configManager,microsoftSense",
-      "description": null,
-      "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
-      "requiredAzureAdTrustType": "none",
-      "platform": "windows10",
-      "minimumSupportedVersion": "10.0.14393"
-    },
-    "version": "639211570152152130",
-    "offsetUri": "/Config/Defender/AllowOnAccessProtection",
-    "name": "AllowOnAccessProtection",
-    "visibility": "settingsCatalog,template",
-    "options": [
-      {
-        "itemId": "device_vendor_msft_policy_config_defender_allowonaccessprotection_0",
-        "dependedOnBy": [],
-        "description": "Not allowed.",
-        "dependentOn": [],
-        "name": "Not allowed.",
-        "optionValue": {
-          "value": 0,
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Not allowed."
-      },
-      {
-        "itemId": "device_vendor_msft_policy_config_defender_allowonaccessprotection_1",
-        "dependedOnBy": [],
-        "description": "Allowed.",
-        "dependentOn": [],
-        "name": "Allowed.",
-        "optionValue": {
-          "value": 1,
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Allowed."
-      }
-    ],
-    "settingUsage": "configuration",
     "infoUrls": [
       "https://docs.microsoft.com/en-us/windows/client-management/mdm/policy-csp-defender"
     ],
-    "riskLevel": "low",
+    "referredSettingInformationList": [],
     "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
-    "uxBehavior": "default",
-    "defaultOptionId": "device_vendor_msft_policy_config_defender_allowonaccessprotection_1",
+    "version": "639217359099772352",
     "accessTypes": "add,delete,get,replace",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_policy_config_defender_allowonaccessprotection"
+    "displayName": "Allow On Access Protection",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/Policy",
+    "helpText": "",
+    "description": "Allows or disallows Windows Defender On Access Protection functionality.",
+    "rootDefinitionId": "device_vendor_msft_policy_config_defender_allowonaccessprotection",
+    "name": "AllowOnAccessProtection"
   },
   {
-    "description": "",
-    "displayName": "Remediation action for High severity threats",
-    "rootDefinitionId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
-    "baseUri": "./Device/Vendor/MSFT/Policy",
-    "referredSettingInformationList": [],
-    "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": 1
-    },
-    "keywords": [
-      "Threat Severity Default Action",
-      "Defender"
-    ],
-    "helpText": "",
+    "defaultOptionId": null,
     "applicability": {
+      "minimumSupportedVersion": "10.0.14393",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "4.1",
+      "technologies": "mdm,configManager,microsoftSense",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
       "windowsSkus": [
         "windowsEnterprise",
         "windowsProfessional",
@@ -3993,183 +3986,162 @@
         "surfaceHub",
         "iotEnterprise"
       ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "4.1",
-      "technologies": "mdm,configManager,microsoftSense",
-      "description": null,
       "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.14393"
+      "description": null
     },
-    "version": "639211570152152130",
+    "uxBehavior": "default",
     "offsetUri": "/Config/Defender/ThreatSeverityDefaultAction",
-    "name": "HighSeverityThreatDefaultAction",
-    "visibility": "settingsCatalog,template",
+    "id": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_highseveritythreats",
+    "riskLevel": "low",
     "options": [
       {
-        "itemId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_highseveritythreats_clean",
-        "dependedOnBy": [],
+        "displayName": "Clean. Service tries to recover files and try to disinfect.",
         "description": null,
+        "name": "Clean",
         "dependentOn": [
           {
-            "dependentOn": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
-            "parentSettingId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction"
+            "parentSettingId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
+            "dependentOn": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction"
           }
         ],
-        "name": "Clean",
         "optionValue": {
           "value": "4=1",
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
         },
         "helpText": null,
-        "displayName": "Clean. Service tries to recover files and try to disinfect."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_highseveritythreats_clean"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_highseveritythreats_quarantine",
-        "dependedOnBy": [],
+        "displayName": "Quarantine. Moves files to quarantine.",
         "description": null,
+        "name": "Quarantine",
         "dependentOn": [
           {
-            "dependentOn": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
-            "parentSettingId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction"
+            "parentSettingId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
+            "dependentOn": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction"
           }
         ],
-        "name": "Quarantine",
         "optionValue": {
           "value": "4=2",
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
         },
         "helpText": null,
-        "displayName": "Quarantine. Moves files to quarantine."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_highseveritythreats_quarantine"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_highseveritythreats_remove",
-        "dependedOnBy": [],
+        "displayName": "Remove. Removes files from system.",
         "description": null,
+        "name": "Remove",
         "dependentOn": [
           {
-            "dependentOn": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
-            "parentSettingId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction"
+            "parentSettingId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
+            "dependentOn": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction"
           }
         ],
-        "name": "Remove",
         "optionValue": {
           "value": "4=3",
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
         },
         "helpText": null,
-        "displayName": "Remove. Removes files from system."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_highseveritythreats_remove"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_highseveritythreats_allow",
-        "dependedOnBy": [],
+        "displayName": "Allow. Allows file/does none of the above actions.",
         "description": null,
+        "name": "Allow",
         "dependentOn": [
           {
-            "dependentOn": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
-            "parentSettingId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction"
+            "parentSettingId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
+            "dependentOn": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction"
           }
         ],
-        "name": "Allow",
         "optionValue": {
           "value": "4=6",
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
         },
         "helpText": null,
-        "displayName": "Allow. Allows file/does none of the above actions."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_highseveritythreats_allow"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_highseveritythreats_userdefined",
-        "dependedOnBy": [],
+        "displayName": "User defined. Requires user to make a decision on which action to take.",
         "description": null,
+        "name": "UserDefined",
         "dependentOn": [
           {
-            "dependentOn": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
-            "parentSettingId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction"
+            "parentSettingId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
+            "dependentOn": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction"
           }
         ],
-        "name": "UserDefined",
         "optionValue": {
           "value": "4=8",
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
         },
         "helpText": null,
-        "displayName": "User defined. Requires user to make a decision on which action to take."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_highseveritythreats_userdefined"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_highseveritythreats_block",
-        "dependedOnBy": [],
+        "displayName": "Block. Blocks file execution.",
         "description": null,
+        "name": "Block",
         "dependentOn": [
           {
-            "dependentOn": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
-            "parentSettingId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction"
+            "parentSettingId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
+            "dependentOn": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction"
           }
         ],
-        "name": "Block",
         "optionValue": {
           "value": "4=10",
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
         },
         "helpText": null,
-        "displayName": "Block. Blocks file execution."
-      }
-    ],
-    "settingUsage": "configuration",
-    "infoUrls": [],
-    "riskLevel": "low",
-    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
-    "uxBehavior": "default",
-    "defaultOptionId": null,
-    "accessTypes": "add,delete,get,replace",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_highseveritythreats"
-  },
-  {
-    "description": "",
-    "displayName": "Threat Severity Default Action",
-    "rootDefinitionId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
-    "baseUri": "./Device/Vendor/MSFT/Policy",
-    "referredSettingInformationList": [],
-    "dependedOnBy": [
-      {
-        "required": false,
-        "dependedOnBy": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_lowseveritythreats"
-      },
-      {
-        "required": false,
-        "dependedOnBy": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_moderateseveritythreats"
-      },
-      {
-        "required": false,
-        "dependedOnBy": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_highseveritythreats"
-      },
-      {
-        "required": false,
-        "dependedOnBy": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_severethreats"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_highseveritythreats_block"
       }
     ],
     "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": 1
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
     },
-    "minimumCount": 0,
-    "maximumCount": 1,
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
     "keywords": [
       "Threat Severity Default Action",
       "Defender"
     ],
+    "infoUrls": [],
+    "referredSettingInformationList": [],
+    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
+    "version": "639217359099772352",
+    "accessTypes": "add,delete,get,replace",
+    "displayName": "Remediation action for High severity threats",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/Policy",
     "helpText": "",
+    "description": "",
+    "rootDefinitionId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
+    "name": "HighSeverityThreatDefaultAction"
+  },
+  {
     "applicability": {
+      "minimumSupportedVersion": "10.0.14393",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "4.1",
+      "technologies": "mdm,configManager,microsoftSense",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
       "windowsSkus": [
         "windowsEnterprise",
         "windowsProfessional",
@@ -4180,53 +4152,74 @@
         "surfaceHub",
         "iotEnterprise"
       ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "4.1",
-      "technologies": "mdm,configManager,microsoftSense",
-      "description": null,
       "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.14393"
+      "description": null
     },
+    "uxBehavior": "default",
+    "offsetUri": "/Config/Defender/ThreatSeverityDefaultAction",
+    "dependentOn": [],
+    "dependedOnBy": [
+      {
+        "dependedOnBy": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_lowseveritythreats",
+        "required": false
+      },
+      {
+        "dependedOnBy": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_moderateseveritythreats",
+        "required": false
+      },
+      {
+        "dependedOnBy": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_highseveritythreats",
+        "required": false
+      },
+      {
+        "dependedOnBy": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_severethreats",
+        "required": false
+      }
+    ],
+    "maximumCount": 1,
+    "id": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
+    "riskLevel": "low",
+    "minimumCount": 0,
+    "occurrence": {
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
+    },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationSettingGroupCollectionDefinition",
+    "visibility": "settingsCatalog,template",
+    "keywords": [
+      "Threat Severity Default Action",
+      "Defender"
+    ],
+    "infoUrls": [],
+    "referredSettingInformationList": [],
+    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
+    "version": "639217359099772352",
+    "accessTypes": "add,delete,get,replace",
+    "displayName": "Threat Severity Default Action",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/Policy",
+    "helpText": "",
     "childIds": [
       "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_lowseveritythreats",
       "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_moderateseveritythreats",
       "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_highseveritythreats",
       "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_severethreats"
     ],
-    "version": "639211570152152130",
-    "offsetUri": "/Config/Defender/ThreatSeverityDefaultAction",
-    "name": "ThreatSeverityDefaultAction",
-    "visibility": "settingsCatalog,template",
-    "settingUsage": "configuration",
-    "infoUrls": [],
-    "riskLevel": "low",
-    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
-    "uxBehavior": "default",
-    "accessTypes": "add,delete,get,replace",
-    "dependentOn": [],
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationSettingGroupCollectionDefinition",
-    "id": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction"
+    "description": "",
+    "rootDefinitionId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
+    "name": "ThreatSeverityDefaultAction"
   },
   {
-    "description": "",
-    "displayName": "Remediation action for Severe threats",
-    "rootDefinitionId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
-    "baseUri": "./Device/Vendor/MSFT/Policy",
-    "referredSettingInformationList": [],
-    "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": 1
-    },
-    "keywords": [
-      "Threat Severity Default Action",
-      "Defender"
-    ],
-    "helpText": "",
+    "defaultOptionId": null,
     "applicability": {
+      "minimumSupportedVersion": "10.0.14393",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "4.1",
+      "technologies": "mdm,configManager,microsoftSense",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
       "windowsSkus": [
         "windowsEnterprise",
         "windowsProfessional",
@@ -4237,163 +4230,163 @@
         "surfaceHub",
         "iotEnterprise"
       ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "4.1",
-      "technologies": "mdm,configManager,microsoftSense",
-      "description": null,
       "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.14393"
+      "description": null
     },
-    "version": "639211570152152130",
+    "uxBehavior": "default",
     "offsetUri": "/Config/Defender/ThreatSeverityDefaultAction",
-    "name": "SevereThreatDefaultAction",
-    "visibility": "settingsCatalog,template",
+    "id": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_severethreats",
+    "riskLevel": "low",
     "options": [
       {
-        "itemId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_severethreats_clean",
-        "dependedOnBy": [],
+        "displayName": "Clean. Service tries to recover files and try to disinfect.",
         "description": null,
+        "name": "Clean",
         "dependentOn": [
           {
-            "dependentOn": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
-            "parentSettingId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction"
+            "parentSettingId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
+            "dependentOn": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction"
           }
         ],
-        "name": "Clean",
         "optionValue": {
           "value": "5=1",
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
         },
         "helpText": null,
-        "displayName": "Clean. Service tries to recover files and try to disinfect."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_severethreats_clean"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_severethreats_quarantine",
-        "dependedOnBy": [],
+        "displayName": "Quarantine. Moves files to quarantine.",
         "description": null,
+        "name": "Quarantine",
         "dependentOn": [
           {
-            "dependentOn": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
-            "parentSettingId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction"
+            "parentSettingId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
+            "dependentOn": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction"
           }
         ],
-        "name": "Quarantine",
         "optionValue": {
           "value": "5=2",
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
         },
         "helpText": null,
-        "displayName": "Quarantine. Moves files to quarantine."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_severethreats_quarantine"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_severethreats_remove",
-        "dependedOnBy": [],
+        "displayName": "Remove. Removes files from system.",
         "description": null,
+        "name": "Remove",
         "dependentOn": [
           {
-            "dependentOn": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
-            "parentSettingId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction"
+            "parentSettingId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
+            "dependentOn": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction"
           }
         ],
-        "name": "Remove",
         "optionValue": {
           "value": "5=3",
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
         },
         "helpText": null,
-        "displayName": "Remove. Removes files from system."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_severethreats_remove"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_severethreats_allow",
-        "dependedOnBy": [],
+        "displayName": "Allow. Allows file/does none of the above actions.",
         "description": null,
+        "name": "Allow",
         "dependentOn": [
           {
-            "dependentOn": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
-            "parentSettingId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction"
+            "parentSettingId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
+            "dependentOn": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction"
           }
         ],
-        "name": "Allow",
         "optionValue": {
           "value": "5=6",
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
         },
         "helpText": null,
-        "displayName": "Allow. Allows file/does none of the above actions."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_severethreats_allow"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_severethreats_userdefined",
-        "dependedOnBy": [],
+        "displayName": "User defined. Requires user to make a decision on which action to take.",
         "description": null,
+        "name": "UserDefined",
         "dependentOn": [
           {
-            "dependentOn": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
-            "parentSettingId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction"
+            "parentSettingId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
+            "dependentOn": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction"
           }
         ],
-        "name": "UserDefined",
         "optionValue": {
           "value": "5=8",
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
         },
         "helpText": null,
-        "displayName": "User defined. Requires user to make a decision on which action to take."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_severethreats_userdefined"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_severethreats_block",
-        "dependedOnBy": [],
+        "displayName": "Block. Blocks file execution.",
         "description": null,
+        "name": "Block",
         "dependentOn": [
           {
-            "dependentOn": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
-            "parentSettingId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction"
+            "parentSettingId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
+            "dependentOn": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction"
           }
         ],
-        "name": "Block",
         "optionValue": {
           "value": "5=10",
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
         },
         "helpText": null,
-        "displayName": "Block. Blocks file execution."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_severethreats_block"
       }
     ],
-    "settingUsage": "configuration",
-    "infoUrls": [],
-    "riskLevel": "low",
-    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
-    "uxBehavior": "default",
-    "defaultOptionId": null,
-    "accessTypes": "add,delete,get,replace",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_severethreats"
-  },
-  {
-    "description": "",
-    "displayName": "Remediation action for Low severity threats",
-    "rootDefinitionId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
-    "baseUri": "./Device/Vendor/MSFT/Policy",
-    "referredSettingInformationList": [],
     "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": 1
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
     },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
     "keywords": [
       "Threat Severity Default Action",
       "Defender"
     ],
+    "infoUrls": [],
+    "referredSettingInformationList": [],
+    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
+    "version": "639217359099772352",
+    "accessTypes": "add,delete,get,replace",
+    "displayName": "Remediation action for Severe threats",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/Policy",
     "helpText": "",
+    "description": "",
+    "rootDefinitionId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
+    "name": "SevereThreatDefaultAction"
+  },
+  {
+    "defaultOptionId": null,
     "applicability": {
+      "minimumSupportedVersion": "10.0.14393",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "4.1",
+      "technologies": "mdm,configManager,microsoftSense",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
       "windowsSkus": [
         "windowsEnterprise",
         "windowsProfessional",
@@ -4404,163 +4397,163 @@
         "surfaceHub",
         "iotEnterprise"
       ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "4.1",
-      "technologies": "mdm,configManager,microsoftSense",
-      "description": null,
       "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.14393"
+      "description": null
     },
-    "version": "639211570152152130",
+    "uxBehavior": "default",
     "offsetUri": "/Config/Defender/ThreatSeverityDefaultAction",
-    "name": "LowSeverityThreatDefaultAction",
-    "visibility": "settingsCatalog,template",
+    "id": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_lowseveritythreats",
+    "riskLevel": "low",
     "options": [
       {
-        "itemId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_lowseveritythreats_clean",
-        "dependedOnBy": [],
+        "displayName": "Clean. Service tries to recover files and try to disinfect.",
         "description": null,
+        "name": "Clean",
         "dependentOn": [
           {
-            "dependentOn": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
-            "parentSettingId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction"
+            "parentSettingId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
+            "dependentOn": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction"
           }
         ],
-        "name": "Clean",
         "optionValue": {
           "value": "1=1",
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
         },
         "helpText": null,
-        "displayName": "Clean. Service tries to recover files and try to disinfect."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_lowseveritythreats_clean"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_lowseveritythreats_quarantine",
-        "dependedOnBy": [],
+        "displayName": "Quarantine. Moves files to quarantine.",
         "description": null,
+        "name": "Quarantine",
         "dependentOn": [
           {
-            "dependentOn": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
-            "parentSettingId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction"
+            "parentSettingId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
+            "dependentOn": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction"
           }
         ],
-        "name": "Quarantine",
         "optionValue": {
           "value": "1=2",
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
         },
         "helpText": null,
-        "displayName": "Quarantine. Moves files to quarantine."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_lowseveritythreats_quarantine"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_lowseveritythreats_remove",
-        "dependedOnBy": [],
+        "displayName": "Remove. Removes files from system.",
         "description": null,
+        "name": "Remove",
         "dependentOn": [
           {
-            "dependentOn": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
-            "parentSettingId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction"
+            "parentSettingId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
+            "dependentOn": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction"
           }
         ],
-        "name": "Remove",
         "optionValue": {
           "value": "1=3",
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
         },
         "helpText": null,
-        "displayName": "Remove. Removes files from system."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_lowseveritythreats_remove"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_lowseveritythreats_allow",
-        "dependedOnBy": [],
+        "displayName": "Allow. Allows file/does none of the above actions.",
         "description": null,
+        "name": "Allow",
         "dependentOn": [
           {
-            "dependentOn": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
-            "parentSettingId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction"
+            "parentSettingId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
+            "dependentOn": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction"
           }
         ],
-        "name": "Allow",
         "optionValue": {
           "value": "1=6",
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
         },
         "helpText": null,
-        "displayName": "Allow. Allows file/does none of the above actions."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_lowseveritythreats_allow"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_lowseveritythreats_userdefined",
-        "dependedOnBy": [],
+        "displayName": "User defined. Requires user to make a decision on which action to take.",
         "description": null,
+        "name": "UserDefined",
         "dependentOn": [
           {
-            "dependentOn": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
-            "parentSettingId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction"
+            "parentSettingId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
+            "dependentOn": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction"
           }
         ],
-        "name": "UserDefined",
         "optionValue": {
           "value": "1=8",
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
         },
         "helpText": null,
-        "displayName": "User defined. Requires user to make a decision on which action to take."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_lowseveritythreats_userdefined"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_lowseveritythreats_block",
-        "dependedOnBy": [],
+        "displayName": "Block. Blocks file execution.",
         "description": null,
+        "name": "Block",
         "dependentOn": [
           {
-            "dependentOn": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
-            "parentSettingId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction"
+            "parentSettingId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
+            "dependentOn": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction"
           }
         ],
-        "name": "Block",
         "optionValue": {
           "value": "1=10",
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
         },
         "helpText": null,
-        "displayName": "Block. Blocks file execution."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_lowseveritythreats_block"
       }
     ],
-    "settingUsage": "configuration",
-    "infoUrls": [],
-    "riskLevel": "low",
-    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
-    "uxBehavior": "default",
-    "defaultOptionId": null,
-    "accessTypes": "add,delete,get,replace",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_lowseveritythreats"
-  },
-  {
-    "description": "",
-    "displayName": "Remediation action for Moderate severity threats",
-    "rootDefinitionId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
-    "baseUri": "./Device/Vendor/MSFT/Policy",
-    "referredSettingInformationList": [],
     "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": 1
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
     },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
     "keywords": [
       "Threat Severity Default Action",
       "Defender"
     ],
+    "infoUrls": [],
+    "referredSettingInformationList": [],
+    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
+    "version": "639217359099772352",
+    "accessTypes": "add,delete,get,replace",
+    "displayName": "Remediation action for Low severity threats",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/Policy",
     "helpText": "",
+    "description": "",
+    "rootDefinitionId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
+    "name": "LowSeverityThreatDefaultAction"
+  },
+  {
+    "defaultOptionId": null,
     "applicability": {
+      "minimumSupportedVersion": "10.0.14393",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "4.1",
+      "technologies": "mdm,configManager,microsoftSense",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
       "windowsSkus": [
         "windowsEnterprise",
         "windowsProfessional",
@@ -4571,163 +4564,248 @@
         "surfaceHub",
         "iotEnterprise"
       ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "4.1",
-      "technologies": "mdm,configManager,microsoftSense",
-      "description": null,
       "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.14393"
+      "description": null
     },
-    "version": "639211570152152130",
+    "uxBehavior": "default",
     "offsetUri": "/Config/Defender/ThreatSeverityDefaultAction",
-    "name": "ModerateSeverityThreatDefaultAction",
-    "visibility": "settingsCatalog,template",
+    "id": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_moderateseveritythreats",
+    "riskLevel": "low",
     "options": [
       {
-        "itemId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_moderateseveritythreats_clean",
-        "dependedOnBy": [],
+        "displayName": "Clean. Service tries to recover files and try to disinfect.",
         "description": null,
+        "name": "Clean",
         "dependentOn": [
           {
-            "dependentOn": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
-            "parentSettingId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction"
+            "parentSettingId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
+            "dependentOn": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction"
           }
         ],
-        "name": "Clean",
         "optionValue": {
           "value": "2=1",
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
         },
         "helpText": null,
-        "displayName": "Clean. Service tries to recover files and try to disinfect."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_moderateseveritythreats_clean"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_moderateseveritythreats_quarantine",
-        "dependedOnBy": [],
+        "displayName": "Quarantine. Moves files to quarantine.",
         "description": null,
+        "name": "Quarantine",
         "dependentOn": [
           {
-            "dependentOn": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
-            "parentSettingId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction"
+            "parentSettingId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
+            "dependentOn": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction"
           }
         ],
-        "name": "Quarantine",
         "optionValue": {
           "value": "2=2",
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
         },
         "helpText": null,
-        "displayName": "Quarantine. Moves files to quarantine."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_moderateseveritythreats_quarantine"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_moderateseveritythreats_remove",
-        "dependedOnBy": [],
+        "displayName": "Remove. Removes files from system.",
         "description": null,
+        "name": "Remove",
         "dependentOn": [
           {
-            "dependentOn": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
-            "parentSettingId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction"
+            "parentSettingId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
+            "dependentOn": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction"
           }
         ],
-        "name": "Remove",
         "optionValue": {
           "value": "2=3",
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
         },
         "helpText": null,
-        "displayName": "Remove. Removes files from system."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_moderateseveritythreats_remove"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_moderateseveritythreats_allow",
-        "dependedOnBy": [],
+        "displayName": "Allow. Allows file/does none of the above actions.",
         "description": null,
+        "name": "Allow",
         "dependentOn": [
           {
-            "dependentOn": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
-            "parentSettingId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction"
+            "parentSettingId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
+            "dependentOn": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction"
           }
         ],
-        "name": "Allow",
         "optionValue": {
           "value": "2=6",
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
         },
         "helpText": null,
-        "displayName": "Allow. Allows file/does none of the above actions."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_moderateseveritythreats_allow"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_moderateseveritythreats_userdefined",
-        "dependedOnBy": [],
+        "displayName": "User defined. Requires user to make a decision on which action to take.",
         "description": null,
+        "name": "UserDefined",
         "dependentOn": [
           {
-            "dependentOn": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
-            "parentSettingId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction"
+            "parentSettingId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
+            "dependentOn": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction"
           }
         ],
-        "name": "UserDefined",
         "optionValue": {
           "value": "2=8",
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
         },
         "helpText": null,
-        "displayName": "User defined. Requires user to make a decision on which action to take."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_moderateseveritythreats_userdefined"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_moderateseveritythreats_block",
-        "dependedOnBy": [],
+        "displayName": "Block. Blocks file execution.",
         "description": null,
+        "name": "Block",
         "dependentOn": [
           {
-            "dependentOn": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
-            "parentSettingId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction"
+            "parentSettingId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
+            "dependentOn": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction"
           }
         ],
-        "name": "Block",
         "optionValue": {
           "value": "2=10",
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
         },
         "helpText": null,
-        "displayName": "Block. Blocks file execution."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_moderateseveritythreats_block"
       }
     ],
-    "settingUsage": "configuration",
-    "infoUrls": [],
-    "riskLevel": "low",
-    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
-    "uxBehavior": "default",
-    "defaultOptionId": null,
-    "accessTypes": "add,delete,get,replace",
+    "occurrence": {
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
+    },
     "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction_moderateseveritythreats"
+    "visibility": "settingsCatalog,template",
+    "keywords": [
+      "Threat Severity Default Action",
+      "Defender"
+    ],
+    "infoUrls": [],
+    "referredSettingInformationList": [],
+    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
+    "version": "639217359099772352",
+    "accessTypes": "add,delete,get,replace",
+    "displayName": "Remediation action for Moderate severity threats",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/Policy",
+    "helpText": "",
+    "description": "",
+    "rootDefinitionId": "device_vendor_msft_policy_config_defender_threatseveritydefaultaction",
+    "name": "ModerateSeverityThreatDefaultAction"
   },
   {
-    "description": "This settings controls whether Network Protection is allowed to be configured into block or audit mode on windows downlevel of RS3. If false, the value of EnableNetworkProtection will be ignored.",
-    "displayName": "Allow Network Protection Down Level",
-    "rootDefinitionId": "device_vendor_msft_defender_configuration_allownetworkprotectiondownlevel",
-    "baseUri": "./Vendor/MSFT/Defender",
-    "referredSettingInformationList": [],
-    "occurrence": {
-      "minDeviceOccurrence": 1,
-      "maxDeviceOccurrence": 1
+    "defaultOptionId": "device_vendor_msft_defender_configuration_allownetworkprotectiondownlevel_0",
+    "applicability": {
+      "minimumSupportedVersion": "10.0.14393",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "1.3",
+      "technologies": "mdm,microsoftSense",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
+      "windowsSkus": [
+        "windowsEnterprise",
+        "windowsProfessional",
+        "windowsHome",
+        "windowsEducation",
+        "windowsMultiSession",
+        "iotEnterprise",
+        "windowsCloudN",
+        "windows11SE",
+        "iotEnterpriseSEval",
+        "windowsCPC"
+      ],
+      "deviceMode": "none",
+      "requiredAzureAdTrustType": "none",
+      "platform": "windows10",
+      "description": null
     },
+    "uxBehavior": "default",
+    "offsetUri": "/Configuration/AllowNetworkProtectionDownLevel",
+    "id": "device_vendor_msft_defender_configuration_allownetworkprotectiondownlevel",
+    "riskLevel": "low",
+    "options": [
+      {
+        "displayName": "Network protection will be enabled downlevel.",
+        "description": "Network protection will be enabled downlevel.",
+        "name": "Network protection will be enabled downlevel.",
+        "dependentOn": [],
+        "optionValue": {
+          "value": 1,
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_defender_configuration_allownetworkprotectiondownlevel_1"
+      },
+      {
+        "displayName": "Network protection will be disabled downlevel.",
+        "description": "Network protection will be disabled downlevel.",
+        "name": "Network protection will be disabled downlevel.",
+        "dependentOn": [],
+        "optionValue": {
+          "value": 0,
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_defender_configuration_allownetworkprotectiondownlevel_0"
+      }
+    ],
+    "occurrence": {
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 1
+    },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
     "keywords": [
       "Allow Network Protection Down Level",
       "Defender"
     ],
+    "infoUrls": [
+      "https://docs.microsoft.com/windows/client-management/mdm/Defender-csp/"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
+    "version": "639217359099772352",
+    "accessTypes": "add,delete,get,replace",
+    "displayName": "Allow Network Protection Down Level",
+    "settingUsage": "configuration",
+    "baseUri": "./Vendor/MSFT/Defender",
     "helpText": "",
+    "description": "This settings controls whether Network Protection is allowed to be configured into block or audit mode on windows downlevel of RS3. If false, the value of EnableNetworkProtection will be ignored.",
+    "rootDefinitionId": "device_vendor_msft_defender_configuration_allownetworkprotectiondownlevel",
+    "name": "AllowNetworkProtectionDownLevel"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_defender_configuration_allowdatagramprocessingonwinserver_0",
     "applicability": {
+      "minimumSupportedVersion": "10.0.14393",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "1.3",
+      "technologies": "mdm,microsoftSense",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
       "windowsSkus": [
         "windowsEnterprise",
         "windowsProfessional",
@@ -4740,79 +4818,79 @@
         "iotEnterpriseSEval",
         "windowsCPC"
       ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "1.3",
-      "technologies": "mdm,microsoftSense",
-      "description": null,
       "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.14393"
+      "description": null
     },
-    "version": "639211570152152130",
-    "offsetUri": "/Configuration/AllowNetworkProtectionDownLevel",
-    "name": "AllowNetworkProtectionDownLevel",
-    "visibility": "settingsCatalog,template",
+    "uxBehavior": "default",
+    "offsetUri": "/Configuration/AllowDatagramProcessingOnWinServer",
+    "id": "device_vendor_msft_defender_configuration_allowdatagramprocessingonwinserver",
+    "riskLevel": "low",
     "options": [
       {
-        "itemId": "device_vendor_msft_defender_configuration_allownetworkprotectiondownlevel_1",
-        "dependedOnBy": [],
-        "description": "Network protection will be enabled downlevel.",
+        "displayName": "Datagram processing on Windows Server is enabled.",
+        "description": "Datagram processing on Windows Server is enabled.",
+        "name": "Datagram processing on Windows Server is enabled.",
         "dependentOn": [],
-        "name": "Network protection will be enabled downlevel.",
         "optionValue": {
           "value": 1,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Network protection will be enabled downlevel."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_defender_configuration_allowdatagramprocessingonwinserver_1"
       },
       {
-        "itemId": "device_vendor_msft_defender_configuration_allownetworkprotectiondownlevel_0",
-        "dependedOnBy": [],
-        "description": "Network protection will be disabled downlevel.",
+        "displayName": "Datagram processing on Windows Server is disabled.",
+        "description": "Datagram processing on Windows Server is disabled.",
+        "name": "Datagram processing on Windows Server is disabled.",
         "dependentOn": [],
-        "name": "Network protection will be disabled downlevel.",
         "optionValue": {
           "value": 0,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Network protection will be disabled downlevel."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_defender_configuration_allowdatagramprocessingonwinserver_0"
       }
     ],
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/windows/client-management/mdm/Defender-csp/"
-    ],
-    "riskLevel": "low",
-    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
-    "uxBehavior": "default",
-    "defaultOptionId": "device_vendor_msft_defender_configuration_allownetworkprotectiondownlevel_0",
-    "accessTypes": "add,delete,get,replace",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_defender_configuration_allownetworkprotectiondownlevel"
-  },
-  {
-    "description": "This settings controls whether Network Protection is allowed to enable datagram processing on Windows Server. If false, the value of DisableDatagramProcessing will be ignored and default to disabling Datagram inspection.",
-    "displayName": "Allow Datagram Processing On Win Server",
-    "rootDefinitionId": "device_vendor_msft_defender_configuration_allowdatagramprocessingonwinserver",
-    "baseUri": "./Vendor/MSFT/Defender",
-    "referredSettingInformationList": [],
     "occurrence": {
-      "minDeviceOccurrence": 1,
-      "maxDeviceOccurrence": 1
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 1
     },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
     "keywords": [
       "Allow Datagram Processing On Win Server",
       "Defender"
     ],
+    "infoUrls": [
+      "https://docs.microsoft.com/windows/client-management/mdm/Defender-csp/"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
+    "version": "639217359099772352",
+    "accessTypes": "add,delete,get,replace",
+    "displayName": "Allow Datagram Processing On Win Server",
+    "settingUsage": "configuration",
+    "baseUri": "./Vendor/MSFT/Defender",
     "helpText": "",
+    "description": "This settings controls whether Network Protection is allowed to enable datagram processing on Windows Server. If false, the value of DisableDatagramProcessing will be ignored and default to disabling Datagram inspection.",
+    "rootDefinitionId": "device_vendor_msft_defender_configuration_allowdatagramprocessingonwinserver",
+    "name": "AllowDatagramProcessingOnWinServer"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_defender_configuration_disablednsovertcpparsing_0",
     "applicability": {
+      "minimumSupportedVersion": "10.0.14393",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "1.3",
+      "technologies": "mdm,microsoftSense",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
       "windowsSkus": [
         "windowsEnterprise",
         "windowsProfessional",
@@ -4825,79 +4903,79 @@
         "iotEnterpriseSEval",
         "windowsCPC"
       ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "1.3",
-      "technologies": "mdm,microsoftSense",
-      "description": null,
       "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.14393"
+      "description": null
     },
-    "version": "639211570152152130",
-    "offsetUri": "/Configuration/AllowDatagramProcessingOnWinServer",
-    "name": "AllowDatagramProcessingOnWinServer",
-    "visibility": "settingsCatalog,template",
+    "uxBehavior": "default",
+    "offsetUri": "/Configuration/DisableDnsOverTcpParsing",
+    "id": "device_vendor_msft_defender_configuration_disablednsovertcpparsing",
+    "riskLevel": "low",
     "options": [
       {
-        "itemId": "device_vendor_msft_defender_configuration_allowdatagramprocessingonwinserver_1",
-        "dependedOnBy": [],
-        "description": "Datagram processing on Windows Server is enabled.",
+        "displayName": "DNS over TCP parsing is disabled",
+        "description": "DNS over TCP parsing is disabled",
+        "name": "DNS over TCP parsing is disabled",
         "dependentOn": [],
-        "name": "Datagram processing on Windows Server is enabled.",
         "optionValue": {
           "value": 1,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Datagram processing on Windows Server is enabled."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_defender_configuration_disablednsovertcpparsing_1"
       },
       {
-        "itemId": "device_vendor_msft_defender_configuration_allowdatagramprocessingonwinserver_0",
-        "dependedOnBy": [],
-        "description": "Datagram processing on Windows Server is disabled.",
+        "displayName": "DNS over TCP parsing is enabled",
+        "description": "DNS over TCP parsing is enabled",
+        "name": "DNS over TCP parsing is enabled",
         "dependentOn": [],
-        "name": "Datagram processing on Windows Server is disabled.",
         "optionValue": {
           "value": 0,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Datagram processing on Windows Server is disabled."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_defender_configuration_disablednsovertcpparsing_0"
       }
     ],
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/windows/client-management/mdm/Defender-csp/"
-    ],
-    "riskLevel": "low",
-    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
-    "uxBehavior": "default",
-    "defaultOptionId": "device_vendor_msft_defender_configuration_allowdatagramprocessingonwinserver_0",
-    "accessTypes": "add,delete,get,replace",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_defender_configuration_allowdatagramprocessingonwinserver"
-  },
-  {
-    "description": "This setting disables DNS over TCP Parsing for Network Protection.",
-    "displayName": "Disable Dns Over Tcp Parsing",
-    "rootDefinitionId": "device_vendor_msft_defender_configuration_disablednsovertcpparsing",
-    "baseUri": "./Vendor/MSFT/Defender",
-    "referredSettingInformationList": [],
     "occurrence": {
-      "minDeviceOccurrence": 1,
-      "maxDeviceOccurrence": 1
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 1
     },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
     "keywords": [
       "Disable Dns Over Tcp Parsing",
       "Defender"
     ],
+    "infoUrls": [
+      "https://docs.microsoft.com/windows/client-management/mdm/Defender-csp/"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
+    "version": "639217359099772352",
+    "accessTypes": "add,delete,get,replace",
+    "displayName": "Disable Dns Over Tcp Parsing",
+    "settingUsage": "configuration",
+    "baseUri": "./Vendor/MSFT/Defender",
     "helpText": "",
+    "description": "This setting disables DNS over TCP Parsing for Network Protection.",
+    "rootDefinitionId": "device_vendor_msft_defender_configuration_disablednsovertcpparsing",
+    "name": "DisableDnsOverTcpParsing"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_defender_configuration_disablehttpparsing_0",
     "applicability": {
+      "minimumSupportedVersion": "10.0.14393",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "1.3",
+      "technologies": "mdm,microsoftSense",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
       "windowsSkus": [
         "windowsEnterprise",
         "windowsProfessional",
@@ -4910,79 +4988,79 @@
         "iotEnterpriseSEval",
         "windowsCPC"
       ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "1.3",
-      "technologies": "mdm,microsoftSense",
-      "description": null,
       "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.14393"
+      "description": null
     },
-    "version": "639211570152152130",
-    "offsetUri": "/Configuration/DisableDnsOverTcpParsing",
-    "name": "DisableDnsOverTcpParsing",
-    "visibility": "settingsCatalog,template",
+    "uxBehavior": "default",
+    "offsetUri": "/Configuration/DisableHttpParsing",
+    "id": "device_vendor_msft_defender_configuration_disablehttpparsing",
+    "riskLevel": "low",
     "options": [
       {
-        "itemId": "device_vendor_msft_defender_configuration_disablednsovertcpparsing_1",
-        "dependedOnBy": [],
-        "description": "DNS over TCP parsing is disabled",
+        "displayName": "HTTP parsing is disabled",
+        "description": "HTTP parsing is disabled",
+        "name": "HTTP parsing is disabled",
         "dependentOn": [],
-        "name": "DNS over TCP parsing is disabled",
         "optionValue": {
           "value": 1,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "DNS over TCP parsing is disabled"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_defender_configuration_disablehttpparsing_1"
       },
       {
-        "itemId": "device_vendor_msft_defender_configuration_disablednsovertcpparsing_0",
-        "dependedOnBy": [],
-        "description": "DNS over TCP parsing is enabled",
+        "displayName": "HTTP parsing is enabled",
+        "description": "HTTP parsing is enabled",
+        "name": "HTTP parsing is enabled",
         "dependentOn": [],
-        "name": "DNS over TCP parsing is enabled",
         "optionValue": {
           "value": 0,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "DNS over TCP parsing is enabled"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_defender_configuration_disablehttpparsing_0"
       }
     ],
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/windows/client-management/mdm/Defender-csp/"
-    ],
-    "riskLevel": "low",
-    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
-    "uxBehavior": "default",
-    "defaultOptionId": "device_vendor_msft_defender_configuration_disablednsovertcpparsing_0",
-    "accessTypes": "add,delete,get,replace",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_defender_configuration_disablednsovertcpparsing"
-  },
-  {
-    "description": "This setting disables HTTP Parsing for Network Protection.",
-    "displayName": "Disable Http Parsing",
-    "rootDefinitionId": "device_vendor_msft_defender_configuration_disablehttpparsing",
-    "baseUri": "./Vendor/MSFT/Defender",
-    "referredSettingInformationList": [],
     "occurrence": {
-      "minDeviceOccurrence": 1,
-      "maxDeviceOccurrence": 1
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 1
     },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
     "keywords": [
       "Disable Http Parsing",
       "Defender"
     ],
+    "infoUrls": [
+      "https://docs.microsoft.com/windows/client-management/mdm/Defender-csp/"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
+    "version": "639217359099772352",
+    "accessTypes": "add,delete,get,replace",
+    "displayName": "Disable Http Parsing",
+    "settingUsage": "configuration",
+    "baseUri": "./Vendor/MSFT/Defender",
     "helpText": "",
+    "description": "This setting disables HTTP Parsing for Network Protection.",
+    "rootDefinitionId": "device_vendor_msft_defender_configuration_disablehttpparsing",
+    "name": "DisableHttpParsing"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_defender_configuration_disablesshparsing_0",
     "applicability": {
+      "minimumSupportedVersion": "10.0.14393",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "1.3",
+      "technologies": "mdm,microsoftSense",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
       "windowsSkus": [
         "windowsEnterprise",
         "windowsProfessional",
@@ -4995,79 +5073,79 @@
         "iotEnterpriseSEval",
         "windowsCPC"
       ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "1.3",
-      "technologies": "mdm,microsoftSense",
-      "description": null,
       "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.14393"
+      "description": null
     },
-    "version": "639211570152152130",
-    "offsetUri": "/Configuration/DisableHttpParsing",
-    "name": "DisableHttpParsing",
-    "visibility": "settingsCatalog,template",
+    "uxBehavior": "default",
+    "offsetUri": "/Configuration/DisableSshParsing",
+    "id": "device_vendor_msft_defender_configuration_disablesshparsing",
+    "riskLevel": "low",
     "options": [
       {
-        "itemId": "device_vendor_msft_defender_configuration_disablehttpparsing_1",
-        "dependedOnBy": [],
-        "description": "HTTP parsing is disabled",
+        "displayName": "SSH parsing is disabled",
+        "description": "SSH parsing is disabled",
+        "name": "SSH parsing is disabled",
         "dependentOn": [],
-        "name": "HTTP parsing is disabled",
         "optionValue": {
           "value": 1,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "HTTP parsing is disabled"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_defender_configuration_disablesshparsing_1"
       },
       {
-        "itemId": "device_vendor_msft_defender_configuration_disablehttpparsing_0",
-        "dependedOnBy": [],
-        "description": "HTTP parsing is enabled",
+        "displayName": "SSH parsing is enabled",
+        "description": "SSH parsing is enabled",
+        "name": "SSH parsing is enabled",
         "dependentOn": [],
-        "name": "HTTP parsing is enabled",
         "optionValue": {
           "value": 0,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "HTTP parsing is enabled"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_defender_configuration_disablesshparsing_0"
       }
     ],
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/windows/client-management/mdm/Defender-csp/"
-    ],
-    "riskLevel": "low",
-    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
-    "uxBehavior": "default",
-    "defaultOptionId": "device_vendor_msft_defender_configuration_disablehttpparsing_0",
-    "accessTypes": "add,delete,get,replace",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_defender_configuration_disablehttpparsing"
-  },
-  {
-    "description": "This setting disables SSH Parsing for Network Protection.",
-    "displayName": "Disable Ssh Parsing",
-    "rootDefinitionId": "device_vendor_msft_defender_configuration_disablesshparsing",
-    "baseUri": "./Vendor/MSFT/Defender",
-    "referredSettingInformationList": [],
     "occurrence": {
-      "minDeviceOccurrence": 1,
-      "maxDeviceOccurrence": 1
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 1
     },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
     "keywords": [
       "Disable Ssh Parsing",
       "Defender"
     ],
+    "infoUrls": [
+      "https://docs.microsoft.com/windows/client-management/mdm/Defender-csp/"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
+    "version": "639217359099772352",
+    "accessTypes": "add,delete,get,replace",
+    "displayName": "Disable Ssh Parsing",
+    "settingUsage": "configuration",
+    "baseUri": "./Vendor/MSFT/Defender",
     "helpText": "",
+    "description": "This setting disables SSH Parsing for Network Protection.",
+    "rootDefinitionId": "device_vendor_msft_defender_configuration_disablesshparsing",
+    "name": "DisableSshParsing"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_defender_configuration_disabletlsparsing_0",
     "applicability": {
+      "minimumSupportedVersion": "10.0.14393",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "1.3",
+      "technologies": "mdm,microsoftSense",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
       "windowsSkus": [
         "windowsEnterprise",
         "windowsProfessional",
@@ -5080,79 +5158,79 @@
         "iotEnterpriseSEval",
         "windowsCPC"
       ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "1.3",
-      "technologies": "mdm,microsoftSense",
-      "description": null,
       "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.14393"
+      "description": null
     },
-    "version": "639211570152152130",
-    "offsetUri": "/Configuration/DisableSshParsing",
-    "name": "DisableSshParsing",
-    "visibility": "settingsCatalog,template",
+    "uxBehavior": "default",
+    "offsetUri": "/Configuration/DisableTlsParsing",
+    "id": "device_vendor_msft_defender_configuration_disabletlsparsing",
+    "riskLevel": "low",
     "options": [
       {
-        "itemId": "device_vendor_msft_defender_configuration_disablesshparsing_1",
-        "dependedOnBy": [],
-        "description": "SSH parsing is disabled",
+        "displayName": "TLS parsing is disabled",
+        "description": "TLS parsing is disabled",
+        "name": "TLS parsing is disabled",
         "dependentOn": [],
-        "name": "SSH parsing is disabled",
         "optionValue": {
           "value": 1,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "SSH parsing is disabled"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_defender_configuration_disabletlsparsing_1"
       },
       {
-        "itemId": "device_vendor_msft_defender_configuration_disablesshparsing_0",
-        "dependedOnBy": [],
-        "description": "SSH parsing is enabled",
+        "displayName": "TLS parsing is enabled",
+        "description": "TLS parsing is enabled",
+        "name": "TLS parsing is enabled",
         "dependentOn": [],
-        "name": "SSH parsing is enabled",
         "optionValue": {
           "value": 0,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "SSH parsing is enabled"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_defender_configuration_disabletlsparsing_0"
       }
     ],
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/windows/client-management/mdm/Defender-csp/"
-    ],
-    "riskLevel": "low",
-    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
-    "uxBehavior": "default",
-    "defaultOptionId": "device_vendor_msft_defender_configuration_disablesshparsing_0",
-    "accessTypes": "add,delete,get,replace",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_defender_configuration_disablesshparsing"
-  },
-  {
-    "description": "This setting disables TLS Parsing for Network Protection.",
-    "displayName": "Disable Tls Parsing",
-    "rootDefinitionId": "device_vendor_msft_defender_configuration_disabletlsparsing",
-    "baseUri": "./Vendor/MSFT/Defender",
-    "referredSettingInformationList": [],
     "occurrence": {
-      "minDeviceOccurrence": 1,
-      "maxDeviceOccurrence": 1
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 1
     },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
     "keywords": [
       "Disable Tls Parsing",
       "Defender"
     ],
+    "infoUrls": [
+      "https://docs.microsoft.com/windows/client-management/mdm/Defender-csp/"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
+    "version": "639217359099772352",
+    "accessTypes": "add,delete,get,replace",
+    "displayName": "Disable Tls Parsing",
+    "settingUsage": "configuration",
+    "baseUri": "./Vendor/MSFT/Defender",
     "helpText": "",
+    "description": "This setting disables TLS Parsing for Network Protection.",
+    "rootDefinitionId": "device_vendor_msft_defender_configuration_disabletlsparsing",
+    "name": "DisableTlsParsing"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_defender_configuration_enablednssinkhole_1",
     "applicability": {
+      "minimumSupportedVersion": "88.8.88888",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "1.3",
+      "technologies": "mdm,microsoftSense",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
       "windowsSkus": [
         "windowsEnterprise",
         "windowsProfessional",
@@ -5165,79 +5243,79 @@
         "iotEnterpriseSEval",
         "windowsCPC"
       ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "1.3",
-      "technologies": "mdm,microsoftSense",
-      "description": null,
       "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.14393"
+      "description": null
     },
-    "version": "639211570152152130",
-    "offsetUri": "/Configuration/DisableTlsParsing",
-    "name": "DisableTlsParsing",
-    "visibility": "settingsCatalog,template",
+    "uxBehavior": "default",
+    "offsetUri": "/Configuration/EnableDnsSinkhole",
+    "id": "device_vendor_msft_defender_configuration_enablednssinkhole",
+    "riskLevel": "low",
     "options": [
       {
-        "itemId": "device_vendor_msft_defender_configuration_disabletlsparsing_1",
-        "dependedOnBy": [],
-        "description": "TLS parsing is disabled",
+        "displayName": "DNS Sinkhole is disabled",
+        "description": "DNS Sinkhole is disabled",
+        "name": "DNS Sinkhole is disabled",
         "dependentOn": [],
-        "name": "TLS parsing is disabled",
-        "optionValue": {
-          "value": 1,
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
-        },
-        "helpText": null,
-        "displayName": "TLS parsing is disabled"
-      },
-      {
-        "itemId": "device_vendor_msft_defender_configuration_disabletlsparsing_0",
-        "dependedOnBy": [],
-        "description": "TLS parsing is enabled",
-        "dependentOn": [],
-        "name": "TLS parsing is enabled",
         "optionValue": {
           "value": 0,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "TLS parsing is enabled"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_defender_configuration_enablednssinkhole_0"
+      },
+      {
+        "displayName": "DNS Sinkhole is enabled",
+        "description": "DNS Sinkhole is enabled",
+        "name": "DNS Sinkhole is enabled",
+        "dependentOn": [],
+        "optionValue": {
+          "value": 1,
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_defender_configuration_enablednssinkhole_1"
       }
     ],
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/windows/client-management/mdm/Defender-csp/"
-    ],
-    "riskLevel": "low",
-    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
-    "uxBehavior": "default",
-    "defaultOptionId": "device_vendor_msft_defender_configuration_disabletlsparsing_0",
-    "accessTypes": "add,delete,get,replace",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_defender_configuration_disabletlsparsing"
-  },
-  {
-    "description": "This setting is deprecated and no longer has impact on devices. This setting enables the DNS Sinkhole feature for Network Protection, respecting the value of EnableNetworkProtection for block vs audit, does nothing in inspect mode.",
-    "displayName": "[Deprecated] Enable Dns Sinkhole",
-    "rootDefinitionId": "device_vendor_msft_defender_configuration_enablednssinkhole",
-    "baseUri": "./Vendor/MSFT/Defender",
-    "referredSettingInformationList": [],
     "occurrence": {
-      "minDeviceOccurrence": 1,
-      "maxDeviceOccurrence": 1
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 1
     },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
     "keywords": [
       "Enable Dns Sinkhole",
       "Defender"
     ],
+    "infoUrls": [
+      "https://docs.microsoft.com/windows/client-management/mdm/Defender-csp/"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
+    "version": "639217359099772352",
+    "accessTypes": "add,delete,get,replace",
+    "displayName": "[Deprecated] Enable Dns Sinkhole",
+    "settingUsage": "configuration",
+    "baseUri": "./Vendor/MSFT/Defender",
     "helpText": "",
+    "description": "This setting is deprecated and no longer has impact on devices. This setting enables the DNS Sinkhole feature for Network Protection, respecting the value of EnableNetworkProtection for block vs audit, does nothing in inspect mode.",
+    "rootDefinitionId": "device_vendor_msft_defender_configuration_enablednssinkhole",
+    "name": "EnableDnsSinkhole"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_defender_configuration_engineupdateschannel_0",
     "applicability": {
+      "minimumSupportedVersion": "10.0.14393",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "1.3",
+      "technologies": "mdm,microsoftSense",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
       "windowsSkus": [
         "windowsEnterprise",
         "windowsProfessional",
@@ -5250,79 +5328,135 @@
         "iotEnterpriseSEval",
         "windowsCPC"
       ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "1.3",
-      "technologies": "mdm,microsoftSense",
-      "description": null,
       "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "88.8.88888"
+      "description": null
     },
-    "version": "639211570152152130",
-    "offsetUri": "/Configuration/EnableDnsSinkhole",
-    "name": "EnableDnsSinkhole",
-    "visibility": "settingsCatalog,template",
+    "uxBehavior": "default",
+    "offsetUri": "/Configuration/EngineUpdatesChannel",
+    "id": "device_vendor_msft_defender_configuration_engineupdateschannel",
+    "riskLevel": "low",
     "options": [
       {
-        "itemId": "device_vendor_msft_defender_configuration_enablednssinkhole_0",
-        "dependedOnBy": [],
-        "description": "DNS Sinkhole is disabled",
+        "displayName": "Not configured (Default). The device will stay up to date automatically during the gradual release cycle. Suitable for most devices.",
+        "description": "Not configured (Default). The device will stay up to date automatically during the gradual release cycle. Suitable for most devices.",
+        "name": "Not configured (Default). The device will stay up to date automatically during the gradual release cycle. Suitable for most devices.",
         "dependentOn": [],
-        "name": "DNS Sinkhole is disabled",
         "optionValue": {
           "value": 0,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "DNS Sinkhole is disabled"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_defender_configuration_engineupdateschannel_0"
       },
       {
-        "itemId": "device_vendor_msft_defender_configuration_enablednssinkhole_1",
-        "dependedOnBy": [],
-        "description": "DNS Sinkhole is enabled",
+        "displayName": "Beta Channel: Devices set to this channel will be the first to receive new updates. Select Beta Channel to participate in identifying and reporting issues to Microsoft. Devices in the Windows Insider Program are subscribed to this channel by default. For use in (manual) test environments only and a limited number of devices.",
+        "description": "Beta Channel: Devices set to this channel will be the first to receive new updates. Select Beta Channel to participate in identifying and reporting issues to Microsoft. Devices in the Windows Insider Program are subscribed to this channel by default. For use in (manual) test environments only and a limited number of devices.",
+        "name": "Beta Channel: Devices set to this channel will be the first to receive new updates. Select Beta Channel to participate in identifying and reporting issues to Microsoft. Devices in the Windows Insider Program are subscribed to this channel by default. For use in (manual) test environments only and a limited number of devices.",
         "dependentOn": [],
-        "name": "DNS Sinkhole is enabled",
         "optionValue": {
-          "value": 1,
+          "value": 2,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "DNS Sinkhole is enabled"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_defender_configuration_engineupdateschannel_2"
+      },
+      {
+        "displayName": "Current Channel (Preview): Devices set to this channel will be offered updates earliest during the monthly gradual release cycle. Suggested for pre-production/validation environments.",
+        "description": "Current Channel (Preview): Devices set to this channel will be offered updates earliest during the monthly gradual release cycle. Suggested for pre-production/validation environments.",
+        "name": "Current Channel (Preview): Devices set to this channel will be offered updates earliest during the monthly gradual release cycle. Suggested for pre-production/validation environments.",
+        "dependentOn": [],
+        "optionValue": {
+          "value": 3,
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_defender_configuration_engineupdateschannel_3"
+      },
+      {
+        "displayName": "Current Channel (Staged): Devices will be offered updates after the monthly gradual release cycle. Suggested to apply to a small, representative part of your production population (~10%).",
+        "description": "Current Channel (Staged): Devices will be offered updates after the monthly gradual release cycle. Suggested to apply to a small, representative part of your production population (~10%).",
+        "name": "Current Channel (Staged): Devices will be offered updates after the monthly gradual release cycle. Suggested to apply to a small, representative part of your production population (~10%).",
+        "dependentOn": [],
+        "optionValue": {
+          "value": 4,
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_defender_configuration_engineupdateschannel_4"
+      },
+      {
+        "displayName": "Current Channel (Broad): Devices will be offered updates only after the gradual release cycle completes. Suggested to apply to a broad set of devices in your production population (~10-100%).",
+        "description": "Current Channel (Broad): Devices will be offered updates only after the gradual release cycle completes. Suggested to apply to a broad set of devices in your production population (~10-100%).",
+        "name": "Current Channel (Broad): Devices will be offered updates only after the gradual release cycle completes. Suggested to apply to a broad set of devices in your production population (~10-100%).",
+        "dependentOn": [],
+        "optionValue": {
+          "value": 5,
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_defender_configuration_engineupdateschannel_5"
+      },
+      {
+        "displayName": "Critical - Time delay: Devices will be offered updates with a 48-hour delay. Suggested for critical environments only.",
+        "description": "Critical - Time delay: Devices will be offered updates with a 48-hour delay. Suggested for critical environments only.",
+        "name": "Critical - Time delay: Devices will be offered updates with a 48-hour delay. Suggested for critical environments only.",
+        "dependentOn": [],
+        "optionValue": {
+          "value": 6,
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_defender_configuration_engineupdateschannel_6"
       }
     ],
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/windows/client-management/mdm/Defender-csp/"
-    ],
-    "riskLevel": "low",
-    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
-    "uxBehavior": "default",
-    "defaultOptionId": "device_vendor_msft_defender_configuration_enablednssinkhole_1",
-    "accessTypes": "add,delete,get,replace",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_defender_configuration_enablednssinkhole"
-  },
-  {
-    "description": "[to be deprecated] Enable this policy to specify when devices receive Microsoft Defender engine updates during the monthly gradual rollout.",
-    "displayName": "Engine Updates Channel",
-    "rootDefinitionId": "device_vendor_msft_defender_configuration_engineupdateschannel",
-    "baseUri": "./Vendor/MSFT/Defender",
-    "referredSettingInformationList": [],
     "occurrence": {
-      "minDeviceOccurrence": 1,
-      "maxDeviceOccurrence": 1
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 1
     },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
     "keywords": [
       "Engine Updates Channel",
       "Defender"
     ],
+    "infoUrls": [
+      "https://docs.microsoft.com/windows/client-management/mdm/Defender-csp/"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
+    "version": "639217359099772352",
+    "accessTypes": "add,delete,get,replace",
+    "displayName": "Engine Updates Channel",
+    "settingUsage": "configuration",
+    "baseUri": "./Vendor/MSFT/Defender",
     "helpText": "",
+    "description": "[to be deprecated] Enable this policy to specify when devices receive Microsoft Defender engine updates during the monthly gradual rollout.",
+    "rootDefinitionId": "device_vendor_msft_defender_configuration_engineupdateschannel",
+    "name": "EngineUpdatesChannel"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_defender_configuration_meteredconnectionupdates_0",
     "applicability": {
+      "minimumSupportedVersion": "10.0.14393",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "1.3",
+      "technologies": "mdm,microsoftSense",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
       "windowsSkus": [
         "windowsEnterprise",
         "windowsProfessional",
@@ -5335,220 +5469,79 @@
         "iotEnterpriseSEval",
         "windowsCPC"
       ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "1.3",
-      "technologies": "mdm,microsoftSense",
-      "description": null,
       "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.14393"
+      "description": null
     },
-    "version": "639211570152152130",
-    "offsetUri": "/Configuration/EngineUpdatesChannel",
-    "name": "EngineUpdatesChannel",
-    "visibility": "settingsCatalog,template",
+    "uxBehavior": "toggle",
+    "offsetUri": "/Configuration/MeteredConnectionUpdates",
+    "id": "device_vendor_msft_defender_configuration_meteredconnectionupdates",
+    "riskLevel": "low",
     "options": [
       {
-        "itemId": "device_vendor_msft_defender_configuration_engineupdateschannel_0",
-        "dependedOnBy": [],
-        "description": "Not configured (Default). The device will stay up to date automatically during the gradual release cycle. Suitable for most devices.",
+        "displayName": "Allowed",
+        "description": "Allowed",
+        "name": "Allowed",
         "dependentOn": [],
-        "name": "Not configured (Default). The device will stay up to date automatically during the gradual release cycle. Suitable for most devices.",
+        "optionValue": {
+          "value": 1,
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_defender_configuration_meteredconnectionupdates_1"
+      },
+      {
+        "displayName": "Not Allowed",
+        "description": "Not Allowed",
+        "name": "Not Allowed",
+        "dependentOn": [],
         "optionValue": {
           "value": 0,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Not configured (Default). The device will stay up to date automatically during the gradual release cycle. Suitable for most devices."
-      },
-      {
-        "itemId": "device_vendor_msft_defender_configuration_engineupdateschannel_2",
         "dependedOnBy": [],
-        "description": "Beta Channel: Devices set to this channel will be the first to receive new updates. Select Beta Channel to participate in identifying and reporting issues to Microsoft. Devices in the Windows Insider Program are subscribed to this channel by default. For use in (manual) test environments only and a limited number of devices.",
-        "dependentOn": [],
-        "name": "Beta Channel: Devices set to this channel will be the first to receive new updates. Select Beta Channel to participate in identifying and reporting issues to Microsoft. Devices in the Windows Insider Program are subscribed to this channel by default. For use in (manual) test environments only and a limited number of devices.",
-        "optionValue": {
-          "value": 2,
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Beta Channel: Devices set to this channel will be the first to receive new updates. Select Beta Channel to participate in identifying and reporting issues to Microsoft. Devices in the Windows Insider Program are subscribed to this channel by default. For use in (manual) test environments only and a limited number of devices."
-      },
-      {
-        "itemId": "device_vendor_msft_defender_configuration_engineupdateschannel_3",
-        "dependedOnBy": [],
-        "description": "Current Channel (Preview): Devices set to this channel will be offered updates earliest during the monthly gradual release cycle. Suggested for pre-production/validation environments.",
-        "dependentOn": [],
-        "name": "Current Channel (Preview): Devices set to this channel will be offered updates earliest during the monthly gradual release cycle. Suggested for pre-production/validation environments.",
-        "optionValue": {
-          "value": 3,
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Current Channel (Preview): Devices set to this channel will be offered updates earliest during the monthly gradual release cycle. Suggested for pre-production/validation environments."
-      },
-      {
-        "itemId": "device_vendor_msft_defender_configuration_engineupdateschannel_4",
-        "dependedOnBy": [],
-        "description": "Current Channel (Staged): Devices will be offered updates after the monthly gradual release cycle. Suggested to apply to a small, representative part of your production population (~10%).",
-        "dependentOn": [],
-        "name": "Current Channel (Staged): Devices will be offered updates after the monthly gradual release cycle. Suggested to apply to a small, representative part of your production population (~10%).",
-        "optionValue": {
-          "value": 4,
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Current Channel (Staged): Devices will be offered updates after the monthly gradual release cycle. Suggested to apply to a small, representative part of your production population (~10%)."
-      },
-      {
-        "itemId": "device_vendor_msft_defender_configuration_engineupdateschannel_5",
-        "dependedOnBy": [],
-        "description": "Current Channel (Broad): Devices will be offered updates only after the gradual release cycle completes. Suggested to apply to a broad set of devices in your production population (~10-100%).",
-        "dependentOn": [],
-        "name": "Current Channel (Broad): Devices will be offered updates only after the gradual release cycle completes. Suggested to apply to a broad set of devices in your production population (~10-100%).",
-        "optionValue": {
-          "value": 5,
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Current Channel (Broad): Devices will be offered updates only after the gradual release cycle completes. Suggested to apply to a broad set of devices in your production population (~10-100%)."
-      },
-      {
-        "itemId": "device_vendor_msft_defender_configuration_engineupdateschannel_6",
-        "dependedOnBy": [],
-        "description": "Critical - Time delay: Devices will be offered updates with a 48-hour delay. Suggested for critical environments only.",
-        "dependentOn": [],
-        "name": "Critical - Time delay: Devices will be offered updates with a 48-hour delay. Suggested for critical environments only.",
-        "optionValue": {
-          "value": 6,
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Critical - Time delay: Devices will be offered updates with a 48-hour delay. Suggested for critical environments only."
+        "itemId": "device_vendor_msft_defender_configuration_meteredconnectionupdates_0"
       }
     ],
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/windows/client-management/mdm/Defender-csp/"
-    ],
-    "riskLevel": "low",
-    "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
-    "uxBehavior": "default",
-    "defaultOptionId": "device_vendor_msft_defender_configuration_engineupdateschannel_0",
-    "accessTypes": "add,delete,get,replace",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_defender_configuration_engineupdateschannel"
-  },
-  {
-    "description": "Allow managed devices to update through metered connections. Default is 0 - not allowed, 1 - allowed",
-    "displayName": "Metered Connection Updates",
-    "rootDefinitionId": "device_vendor_msft_defender_configuration_meteredconnectionupdates",
-    "baseUri": "./Vendor/MSFT/Defender",
-    "referredSettingInformationList": [],
     "occurrence": {
-      "minDeviceOccurrence": 1,
-      "maxDeviceOccurrence": 1
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 1
     },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
     "keywords": [
       "Metered Connection Updates",
       "Defender"
     ],
-    "helpText": "",
-    "applicability": {
-      "windowsSkus": [
-        "windowsEnterprise",
-        "windowsProfessional",
-        "windowsHome",
-        "windowsEducation",
-        "windowsMultiSession",
-        "iotEnterprise",
-        "windowsCloudN",
-        "windows11SE",
-        "iotEnterpriseSEval",
-        "windowsCPC"
-      ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "1.3",
-      "technologies": "mdm,microsoftSense",
-      "description": null,
-      "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
-      "requiredAzureAdTrustType": "none",
-      "platform": "windows10",
-      "minimumSupportedVersion": "10.0.14393"
-    },
-    "version": "639211570152152130",
-    "offsetUri": "/Configuration/MeteredConnectionUpdates",
-    "name": "MeteredConnectionUpdates",
-    "visibility": "settingsCatalog,template",
-    "options": [
-      {
-        "itemId": "device_vendor_msft_defender_configuration_meteredconnectionupdates_1",
-        "dependedOnBy": [],
-        "description": "Allowed",
-        "dependentOn": [],
-        "name": "Allowed",
-        "optionValue": {
-          "value": 1,
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Allowed"
-      },
-      {
-        "itemId": "device_vendor_msft_defender_configuration_meteredconnectionupdates_0",
-        "dependedOnBy": [],
-        "description": "Not Allowed",
-        "dependentOn": [],
-        "name": "Not Allowed",
-        "optionValue": {
-          "value": 0,
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Not Allowed"
-      }
-    ],
-    "settingUsage": "configuration",
     "infoUrls": [
       "https://docs.microsoft.com/windows/client-management/mdm/Defender-csp/"
     ],
-    "riskLevel": "low",
+    "referredSettingInformationList": [],
     "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
-    "uxBehavior": "toggle",
-    "defaultOptionId": "device_vendor_msft_defender_configuration_meteredconnectionupdates_0",
+    "version": "639217359099772352",
     "accessTypes": "add,delete,get,replace",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_defender_configuration_meteredconnectionupdates"
+    "displayName": "Metered Connection Updates",
+    "settingUsage": "configuration",
+    "baseUri": "./Vendor/MSFT/Defender",
+    "helpText": "",
+    "description": "Allow managed devices to update through metered connections. Default is 0 - not allowed, 1 - allowed",
+    "rootDefinitionId": "device_vendor_msft_defender_configuration_meteredconnectionupdates",
+    "name": "MeteredConnectionUpdates"
   },
   {
-    "description": "[to be deprecated] Enable this policy to specify when devices receive Microsoft Defender platform updates during the monthly gradual rollout.",
-    "displayName": "Platform Updates Channel",
-    "rootDefinitionId": "device_vendor_msft_defender_configuration_platformupdateschannel",
-    "baseUri": "./Vendor/MSFT/Defender",
-    "referredSettingInformationList": [],
-    "occurrence": {
-      "minDeviceOccurrence": 1,
-      "maxDeviceOccurrence": 1
-    },
-    "keywords": [
-      "Platform Updates Channel",
-      "Defender"
-    ],
-    "helpText": "",
+    "defaultOptionId": "device_vendor_msft_defender_configuration_platformupdateschannel_0",
     "applicability": {
+      "minimumSupportedVersion": "10.0.14393",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "1.3",
+      "technologies": "mdm,microsoftSense",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
       "windowsSkus": [
         "windowsEnterprise",
         "windowsProfessional",
@@ -5561,135 +5554,135 @@
         "iotEnterpriseSEval",
         "windowsCPC"
       ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "1.3",
-      "technologies": "mdm,microsoftSense",
-      "description": null,
       "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.14393"
+      "description": null
     },
-    "version": "639211570152152130",
+    "uxBehavior": "default",
     "offsetUri": "/Configuration/PlatformUpdatesChannel",
-    "name": "PlatformUpdatesChannel",
-    "visibility": "settingsCatalog,template",
+    "id": "device_vendor_msft_defender_configuration_platformupdateschannel",
+    "riskLevel": "low",
     "options": [
       {
-        "itemId": "device_vendor_msft_defender_configuration_platformupdateschannel_0",
-        "dependedOnBy": [],
+        "displayName": "Not configured (Default). The device will stay up to date automatically during the gradual release cycle. Suitable for most devices.",
         "description": "Not configured (Default). The device will stay up to date automatically during the gradual release cycle. Suitable for most devices.",
-        "dependentOn": [],
         "name": "Not configured (Default). The device will stay up to date automatically during the gradual release cycle. Suitable for most devices.",
+        "dependentOn": [],
         "optionValue": {
           "value": 0,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Not configured (Default). The device will stay up to date automatically during the gradual release cycle. Suitable for most devices."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_defender_configuration_platformupdateschannel_0"
       },
       {
-        "itemId": "device_vendor_msft_defender_configuration_platformupdateschannel_2",
-        "dependedOnBy": [],
+        "displayName": "Beta Channel: Devices set to this channel will be the first to receive new updates. Select Beta Channel to participate in identifying and reporting issues to Microsoft. Devices in the Windows Insider Program are subscribed to this channel by default. For use in (manual) test environments only and a limited number of devices.",
         "description": "Beta Channel: Devices set to this channel will be the first to receive new updates. Select Beta Channel to participate in identifying and reporting issues to Microsoft. Devices in the Windows Insider Program are subscribed to this channel by default. For use in (manual) test environments only and a limited number of devices.",
-        "dependentOn": [],
         "name": "Beta Channel: Devices set to this channel will be the first to receive new updates. Select Beta Channel to participate in identifying and reporting issues to Microsoft. Devices in the Windows Insider Program are subscribed to this channel by default. For use in (manual) test environments only and a limited number of devices.",
+        "dependentOn": [],
         "optionValue": {
           "value": 2,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Beta Channel: Devices set to this channel will be the first to receive new updates. Select Beta Channel to participate in identifying and reporting issues to Microsoft. Devices in the Windows Insider Program are subscribed to this channel by default. For use in (manual) test environments only and a limited number of devices."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_defender_configuration_platformupdateschannel_2"
       },
       {
-        "itemId": "device_vendor_msft_defender_configuration_platformupdateschannel_3",
-        "dependedOnBy": [],
+        "displayName": "Current Channel (Preview): Devices set to this channel will be offered updates earliest during the monthly gradual release cycle. Suggested for pre-production/validation environments.",
         "description": "Current Channel (Preview): Devices set to this channel will be offered updates earliest during the monthly gradual release cycle. Suggested for pre-production/validation environments.",
-        "dependentOn": [],
         "name": "Current Channel (Preview): Devices set to this channel will be offered updates earliest during the monthly gradual release cycle. Suggested for pre-production/validation environments.",
+        "dependentOn": [],
         "optionValue": {
           "value": 3,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Current Channel (Preview): Devices set to this channel will be offered updates earliest during the monthly gradual release cycle. Suggested for pre-production/validation environments."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_defender_configuration_platformupdateschannel_3"
       },
       {
-        "itemId": "device_vendor_msft_defender_configuration_platformupdateschannel_4",
-        "dependedOnBy": [],
+        "displayName": "Current Channel (Staged): Devices will be offered updates after the monthly gradual release cycle. Suggested to apply to a small, representative part of your production population (~10%).",
         "description": "Current Channel (Staged): Devices will be offered updates after the monthly gradual release cycle. Suggested to apply to a small, representative part of your production population (~10%).",
-        "dependentOn": [],
         "name": "Current Channel (Staged): Devices will be offered updates after the monthly gradual release cycle. Suggested to apply to a small, representative part of your production population (~10%).",
+        "dependentOn": [],
         "optionValue": {
           "value": 4,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Current Channel (Staged): Devices will be offered updates after the monthly gradual release cycle. Suggested to apply to a small, representative part of your production population (~10%)."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_defender_configuration_platformupdateschannel_4"
       },
       {
-        "itemId": "device_vendor_msft_defender_configuration_platformupdateschannel_5",
-        "dependedOnBy": [],
+        "displayName": "Current Channel (Broad): Devices will be offered updates only after the gradual release cycle completes. Suggested to apply to a broad set of devices in your production population (~10-100%).",
         "description": "Current Channel (Broad): Devices will be offered updates only after the gradual release cycle completes. Suggested to apply to a broad set of devices in your production population (~10-100%).",
-        "dependentOn": [],
         "name": "Current Channel (Broad): Devices will be offered updates only after the gradual release cycle completes. Suggested to apply to a broad set of devices in your production population (~10-100%).",
+        "dependentOn": [],
         "optionValue": {
           "value": 5,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Current Channel (Broad): Devices will be offered updates only after the gradual release cycle completes. Suggested to apply to a broad set of devices in your production population (~10-100%)."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_defender_configuration_platformupdateschannel_5"
       },
       {
-        "itemId": "device_vendor_msft_defender_configuration_platformupdateschannel_6",
-        "dependedOnBy": [],
+        "displayName": "Critical - Time delay: Devices will be offered updates with a 48-hour delay. Suggested for critical environments only.",
         "description": "Critical - Time delay: Devices will be offered updates with a 48-hour delay. Suggested for critical environments only.",
-        "dependentOn": [],
         "name": "Critical - Time delay: Devices will be offered updates with a 48-hour delay. Suggested for critical environments only.",
+        "dependentOn": [],
         "optionValue": {
           "value": 6,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Critical - Time delay: Devices will be offered updates with a 48-hour delay. Suggested for critical environments only."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_defender_configuration_platformupdateschannel_6"
       }
     ],
-    "settingUsage": "configuration",
+    "occurrence": {
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 1
+    },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
+    "keywords": [
+      "Platform Updates Channel",
+      "Defender"
+    ],
     "infoUrls": [
       "https://docs.microsoft.com/windows/client-management/mdm/Defender-csp/"
     ],
-    "riskLevel": "low",
+    "referredSettingInformationList": [],
     "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
-    "uxBehavior": "default",
-    "defaultOptionId": "device_vendor_msft_defender_configuration_platformupdateschannel_0",
+    "version": "639217359099772352",
     "accessTypes": "add,delete,get,replace",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_defender_configuration_platformupdateschannel"
+    "displayName": "Platform Updates Channel",
+    "settingUsage": "configuration",
+    "baseUri": "./Vendor/MSFT/Defender",
+    "helpText": "",
+    "description": "[to be deprecated] Enable this policy to specify when devices receive Microsoft Defender platform updates during the monthly gradual rollout.",
+    "rootDefinitionId": "device_vendor_msft_defender_configuration_platformupdateschannel",
+    "name": "PlatformUpdatesChannel"
   },
   {
-    "description": "Enable this policy to specify when devices receive Microsoft Defender security intelligence updates during the daily gradual rollout.",
-    "displayName": "Security Intelligence Updates Channel",
-    "rootDefinitionId": "device_vendor_msft_defender_configuration_securityintelligenceupdateschannel",
-    "baseUri": "./Vendor/MSFT/Defender",
-    "referredSettingInformationList": [],
-    "occurrence": {
-      "minDeviceOccurrence": 1,
-      "maxDeviceOccurrence": 1
-    },
-    "keywords": [
-      "Security Intelligence Updates Channel",
-      "Defender"
-    ],
-    "helpText": "",
+    "defaultOptionId": "device_vendor_msft_defender_configuration_securityintelligenceupdateschannel_0",
     "applicability": {
+      "minimumSupportedVersion": "10.0.14393",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "1.3",
+      "technologies": "mdm,microsoftSense",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
       "windowsSkus": [
         "windowsEnterprise",
         "windowsProfessional",
@@ -5702,93 +5695,93 @@
         "iotEnterpriseSEval",
         "windowsCPC"
       ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "1.3",
-      "technologies": "mdm,microsoftSense",
-      "description": null,
       "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.14393"
+      "description": null
     },
-    "version": "639211570152152130",
+    "uxBehavior": "default",
     "offsetUri": "/Configuration/SecurityIntelligenceUpdatesChannel",
-    "name": "SecurityIntelligenceUpdatesChannel",
-    "visibility": "settingsCatalog,template",
+    "id": "device_vendor_msft_defender_configuration_securityintelligenceupdateschannel",
+    "riskLevel": "low",
     "options": [
       {
-        "itemId": "device_vendor_msft_defender_configuration_securityintelligenceupdateschannel_0",
-        "dependedOnBy": [],
+        "displayName": "Not configured (Default). Microsoft will either assign the device to Current Channel (Broad) or a beta channel early in the gradual release cycle. The channel selected by Microsoft might be one that receives updates early during the gradual release cycle, which may not be suitable for devices in a production or critical environment",
         "description": "Not configured (Default). Microsoft will either assign the device to Current Channel (Broad) or a beta channel early in the gradual release cycle. The channel selected by Microsoft might be one that receives updates early during the gradual release cycle, which may not be suitable for devices in a production or critical environment",
-        "dependentOn": [],
         "name": "Not configured (Default). Microsoft will either assign the device to Current Channel (Broad) or a beta channel early in the gradual release cycle. The channel selected by Microsoft might be one that receives updates early during the gradual release cycle, which may not be suitable for devices in a production or critical environment",
+        "dependentOn": [],
         "optionValue": {
           "value": 0,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Not configured (Default). Microsoft will either assign the device to Current Channel (Broad) or a beta channel early in the gradual release cycle. The channel selected by Microsoft might be one that receives updates early during the gradual release cycle, which may not be suitable for devices in a production or critical environment"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_defender_configuration_securityintelligenceupdateschannel_0"
       },
       {
-        "itemId": "device_vendor_msft_defender_configuration_securityintelligenceupdateschannel_4",
-        "dependedOnBy": [],
+        "displayName": "Current Channel (Staged): Same as Current Channel (Broad).",
         "description": "Current Channel (Staged): Same as Current Channel (Broad).",
-        "dependentOn": [],
         "name": "Current Channel (Staged): Same as Current Channel (Broad).",
+        "dependentOn": [],
         "optionValue": {
           "value": 4,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Current Channel (Staged): Same as Current Channel (Broad)."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_defender_configuration_securityintelligenceupdateschannel_4"
       },
       {
-        "itemId": "device_vendor_msft_defender_configuration_securityintelligenceupdateschannel_5",
-        "dependedOnBy": [],
+        "displayName": "Current Channel (Broad): Devices will be offered updates only after the gradual release cycle completes. Suggested to apply to a broad set of devices in all populations, including production.",
         "description": "Current Channel (Broad): Devices will be offered updates only after the gradual release cycle completes. Suggested to apply to a broad set of devices in all populations, including production.",
-        "dependentOn": [],
         "name": "Current Channel (Broad): Devices will be offered updates only after the gradual release cycle completes. Suggested to apply to a broad set of devices in all populations, including production.",
+        "dependentOn": [],
         "optionValue": {
           "value": 5,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Current Channel (Broad): Devices will be offered updates only after the gradual release cycle completes. Suggested to apply to a broad set of devices in all populations, including production."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_defender_configuration_securityintelligenceupdateschannel_5"
       }
     ],
-    "settingUsage": "configuration",
+    "occurrence": {
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 1
+    },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
+    "keywords": [
+      "Security Intelligence Updates Channel",
+      "Defender"
+    ],
     "infoUrls": [
       "https://docs.microsoft.com/windows/client-management/mdm/Defender-csp/"
     ],
-    "riskLevel": "low",
+    "referredSettingInformationList": [],
     "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
-    "uxBehavior": "default",
-    "defaultOptionId": "device_vendor_msft_defender_configuration_securityintelligenceupdateschannel_0",
+    "version": "639217359099772352",
     "accessTypes": "add,delete,get,replace",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_defender_configuration_securityintelligenceupdateschannel"
+    "displayName": "Security Intelligence Updates Channel",
+    "settingUsage": "configuration",
+    "baseUri": "./Vendor/MSFT/Defender",
+    "helpText": "",
+    "description": "Enable this policy to specify when devices receive Microsoft Defender security intelligence updates during the daily gradual rollout.",
+    "rootDefinitionId": "device_vendor_msft_defender_configuration_securityintelligenceupdateschannel",
+    "name": "SecurityIntelligenceUpdatesChannel"
   },
   {
-    "description": "In Microsoft Defender Antivirus, randomize the start time of the scan to any interval from 0 to 23 hours. This can be useful in virtual machines or VDI deployments.",
-    "displayName": "Randomize Schedule Task Times",
-    "rootDefinitionId": "device_vendor_msft_defender_configuration_randomizescheduletasktimes",
-    "baseUri": "./Vendor/MSFT/Defender",
-    "referredSettingInformationList": [],
-    "occurrence": {
-      "minDeviceOccurrence": 1,
-      "maxDeviceOccurrence": 1
-    },
-    "keywords": [
-      "Randomize Schedule Task Times",
-      "Defender"
-    ],
-    "helpText": "",
+    "defaultOptionId": "device_vendor_msft_defender_configuration_randomizescheduletasktimes_1",
     "applicability": {
+      "minimumSupportedVersion": "10.0.14393",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "1.3",
+      "technologies": "mdm,microsoftSense",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
       "windowsSkus": [
         "windowsEnterprise",
         "windowsProfessional",
@@ -5801,128 +5794,135 @@
         "iotEnterpriseSEval",
         "windowsCPC"
       ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "1.3",
-      "technologies": "mdm,microsoftSense",
-      "description": null,
       "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.14393"
+      "description": null
     },
-    "version": "639211570152152130",
+    "uxBehavior": "default",
     "offsetUri": "/Configuration/RandomizeScheduleTaskTimes",
-    "name": "RandomizeScheduleTaskTimes",
-    "visibility": "settingsCatalog,template",
+    "id": "device_vendor_msft_defender_configuration_randomizescheduletasktimes",
+    "riskLevel": "low",
     "options": [
       {
-        "itemId": "device_vendor_msft_defender_configuration_randomizescheduletasktimes_1",
-        "dependedOnBy": [],
+        "displayName": "Widen or narrow the randomization period for scheduled scans. Specify a randomization window of between 1 and 23 hours by using the setting SchedulerRandomizationTime.",
         "description": "Widen or narrow the randomization period for scheduled scans. Specify a randomization window of between 1 and 23 hours by using the setting SchedulerRandomizationTime.",
-        "dependentOn": [],
         "name": "Widen or narrow the randomization period for scheduled scans. Specify a randomization window of between 1 and 23 hours by using the setting SchedulerRandomizationTime.",
+        "dependentOn": [],
         "optionValue": {
           "value": 1,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Widen or narrow the randomization period for scheduled scans. Specify a randomization window of between 1 and 23 hours by using the setting SchedulerRandomizationTime."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_defender_configuration_randomizescheduletasktimes_1"
       },
       {
-        "itemId": "device_vendor_msft_defender_configuration_randomizescheduletasktimes_0",
-        "dependedOnBy": [],
+        "displayName": "Scheduled tasks will not be randomized.",
         "description": "Scheduled tasks will not be randomized.",
-        "dependentOn": [],
         "name": "Scheduled tasks will not be randomized.",
+        "dependentOn": [],
         "optionValue": {
           "value": 0,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Scheduled tasks will not be randomized."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_defender_configuration_randomizescheduletasktimes_0"
       }
     ],
-    "settingUsage": "configuration",
+    "occurrence": {
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 1
+    },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
+    "keywords": [
+      "Randomize Schedule Task Times",
+      "Defender"
+    ],
     "infoUrls": [
       "https://docs.microsoft.com/windows/client-management/mdm/Defender-csp/"
     ],
-    "riskLevel": "low",
+    "referredSettingInformationList": [],
     "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
-    "uxBehavior": "default",
-    "defaultOptionId": "device_vendor_msft_defender_configuration_randomizescheduletasktimes_1",
+    "version": "639217359099772352",
     "accessTypes": "add,delete,get,replace",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_defender_configuration_randomizescheduletasktimes"
+    "displayName": "Randomize Schedule Task Times",
+    "settingUsage": "configuration",
+    "baseUri": "./Vendor/MSFT/Defender",
+    "helpText": "",
+    "description": "In Microsoft Defender Antivirus, randomize the start time of the scan to any interval from 0 to 23 hours. This can be useful in virtual machines or VDI deployments.",
+    "rootDefinitionId": "device_vendor_msft_defender_configuration_randomizescheduletasktimes",
+    "name": "RandomizeScheduleTaskTimes"
   },
   {
-    "description": "This setting allows you to configure the scheduler randomization in hours. The randomization interval is [1 - 23] hours. For more information on the randomization effect please check the RandomizeScheduleTaskTimes setting.",
-    "displayName": "Scheduler Randomization Time",
-    "rootDefinitionId": "device_vendor_msft_defender_configuration_schedulerrandomizationtime",
-    "baseUri": "./Vendor/MSFT/Defender",
-    "referredSettingInformationList": [],
+    "applicability": {
+      "minimumSupportedVersion": "10.0.14393",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "1.3",
+      "technologies": "mdm,microsoftSense",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
+      "windowsSkus": [
+        "windowsEnterprise",
+        "windowsProfessional",
+        "windowsHome",
+        "windowsEducation",
+        "windowsMultiSession",
+        "iotEnterprise",
+        "windowsCloudN",
+        "windows11SE",
+        "iotEnterpriseSEval",
+        "windowsCPC"
+      ],
+      "deviceMode": "none",
+      "requiredAzureAdTrustType": "none",
+      "platform": "windows10",
+      "description": null
+    },
     "defaultValue": {
       "value": 4,
       "settingValueTemplateReference": null,
       "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
     },
+    "uxBehavior": "default",
+    "offsetUri": "/Configuration/SchedulerRandomizationTime",
+    "dependentOn": [],
+    "dependedOnBy": [],
+    "id": "device_vendor_msft_defender_configuration_schedulerrandomizationtime",
+    "riskLevel": "low",
     "occurrence": {
-      "minDeviceOccurrence": 1,
-      "maxDeviceOccurrence": 1
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 1
     },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationSimpleSettingDefinition",
+    "visibility": "settingsCatalog,template",
     "keywords": [
       "Scheduler Randomization Time",
       "Defender"
     ],
-    "helpText": "",
-    "applicability": {
-      "windowsSkus": [
-        "windowsEnterprise",
-        "windowsProfessional",
-        "windowsHome",
-        "windowsEducation",
-        "windowsMultiSession",
-        "iotEnterprise",
-        "windowsCloudN",
-        "windows11SE",
-        "iotEnterpriseSEval",
-        "windowsCPC"
-      ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "1.3",
-      "technologies": "mdm,microsoftSense",
-      "description": null,
-      "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
-      "requiredAzureAdTrustType": "none",
-      "platform": "windows10",
-      "minimumSupportedVersion": "10.0.14393"
-    },
-    "version": "639211570152152130",
-    "offsetUri": "/Configuration/SchedulerRandomizationTime",
-    "name": "SchedulerRandomizationTime",
-    "visibility": "settingsCatalog,template",
-    "settingUsage": "configuration",
     "infoUrls": [
       "https://docs.microsoft.com/windows/client-management/mdm/Defender-csp/"
     ],
-    "riskLevel": "low",
+    "referredSettingInformationList": [],
     "categoryId": "e8400c82-34c8-4d6e-bbf9-85220f3205ea",
-    "uxBehavior": "default",
-    "dependedOnBy": [],
+    "version": "639217359099772352",
     "accessTypes": "add,delete,get,replace",
+    "displayName": "Scheduler Randomization Time",
+    "settingUsage": "configuration",
+    "baseUri": "./Vendor/MSFT/Defender",
     "valueDefinition": {
-      "maximumValue": 23,
       "minimumValue": 1,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValueDefinition"
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValueDefinition",
+      "maximumValue": 23
     },
-    "dependentOn": [],
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationSimpleSettingDefinition",
-    "id": "device_vendor_msft_defender_configuration_schedulerrandomizationtime"
+    "helpText": "",
+    "description": "This setting allows you to configure the scheduler randomization in hours. The randomization interval is [1 - 23] hours. For more information on the randomization effect please check the RandomizeScheduleTaskTimes setting.",
+    "rootDefinitionId": "device_vendor_msft_defender_configuration_schedulerrandomizationtime",
+    "name": "SchedulerRandomizationTime"
   }
 ]
 ```

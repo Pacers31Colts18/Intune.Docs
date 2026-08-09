@@ -18,7 +18,7 @@
 
 [**Assignments**](./Assignments/WIN_D_CISL1_WindowsUpdate_PROD.md)
 
-**Report Generated:** 08/08/2026 04:15:22
+**Report Generated:** 08/09/2026 04:22:49
 
 ---
 
@@ -33,18 +33,18 @@
 
 ```json
 {
-  "itemId": "device_vendor_msft_policy_config_update_allowautoupdate_2",
-  "dependedOnBy": [],
+  "displayName": "Auto install and restart. Updates are downloaded automatically on non-metered networks and installed during \"Automatic Maintenance\" when the device is not in use and is not running on battery power. If automatic maintenance is unable to install updates for two days, Windows Update will install updates right away. If a restart is required, then the device is automatically restarted when the device is not actively being used. This is the default behavior for unmanaged devices. Devices are updated quickly, but it increases the risk of accidental data loss caused by an application that does not shutdown properly on restart.",
   "description": "Auto install and restart. Updates are downloaded automatically on non-metered networks and installed during \"Automatic Maintenance\" when the device is not in use and is not running on battery power. If automatic maintenance is unable to install updates for two days, Windows Update will install updates right away. If a restart is required, then the device is automatically restarted when the device is not actively being used. This is the default behavior for unmanaged devices. Devices are updated quickly, but it increases the risk of accidental data loss caused by an application that does not shutdown properly on restart.",
-  "dependentOn": [],
   "name": "Auto install and restart. Updates are downloaded automatically on non-metered networks and installed during \"Automatic Maintenance\" when the device is not in use and is not running on battery power. If automatic maintenance is unable to install updates for two days, Windows Update will install updates right away. If a restart is required, then the device is automatically restarted when the device is not actively being used. This is the default behavior for unmanaged devices. Devices are updated quickly, but it increases the risk of accidental data loss caused by an application that does not shutdown properly on restart.",
+  "dependentOn": [],
   "optionValue": {
     "value": 2,
     "settingValueTemplateReference": null,
     "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
   },
   "helpText": null,
-  "displayName": "Auto install and restart. Updates are downloaded automatically on non-metered networks and installed during \"Automatic Maintenance\" when the device is not in use and is not running on battery power. If automatic maintenance is unable to install updates for two days, Windows Update will install updates right away. If a restart is required, then the device is automatically restarted when the device is not actively being used. This is the default behavior for unmanaged devices. Devices are updated quickly, but it increases the risk of accidental data loss caused by an application that does not shutdown properly on restart."
+  "dependedOnBy": [],
+  "itemId": "device_vendor_msft_policy_config_update_allowautoupdate_2"
 }
 ```
 
@@ -58,18 +58,18 @@
 
 ```json
 {
-  "itemId": "device_vendor_msft_policy_config_update_setdisablepauseuxaccess_1",
-  "dependedOnBy": [],
+  "displayName": "Block",
   "description": "Enable",
-  "dependentOn": [],
   "name": "Enable",
+  "dependentOn": [],
   "optionValue": {
     "value": 1,
     "settingValueTemplateReference": null,
     "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
   },
   "helpText": null,
-  "displayName": "Block"
+  "dependedOnBy": [],
+  "itemId": "device_vendor_msft_policy_config_update_setdisablepauseuxaccess_1"
 }
 ```
 
@@ -115,18 +115,18 @@
 
 ```json
 {
-  "itemId": "device_vendor_msft_policy_config_update_managepreviewbuilds_0",
-  "dependedOnBy": [],
+  "displayName": "Disable Preview builds",
   "description": "Disable Preview builds",
-  "dependentOn": [],
   "name": "Disable Preview builds",
+  "dependentOn": [],
   "optionValue": {
     "value": 0,
     "settingValueTemplateReference": null,
     "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
   },
   "helpText": null,
-  "displayName": "Disable Preview builds"
+  "dependedOnBy": [],
+  "itemId": "device_vendor_msft_policy_config_update_managepreviewbuilds_0"
 }
 ```
 
@@ -140,18 +140,18 @@
 
 ```json
 {
-  "itemId": "device_vendor_msft_policy_config_update_scheduledinstallday_0",
-  "dependedOnBy": [],
+  "displayName": "Every day",
   "description": "Every day",
-  "dependentOn": [],
   "name": "Every day",
+  "dependentOn": [],
   "optionValue": {
     "value": 0,
     "settingValueTemplateReference": null,
     "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
   },
   "helpText": null,
-  "displayName": "Every day"
+  "dependedOnBy": [],
+  "itemId": "device_vendor_msft_policy_config_update_scheduledinstallday_0"
 }
 ```
 
@@ -159,22 +159,14 @@
 ```json
 [
   {
-    "description": "Enables the IT admin to manage automatic update behavior to scan, download, and install updates. Supported operations are Get and Replace. Important. This option should be used only for systems under regulatory compliance, as you will not get security updates as well. If the policy is not configured, end-users get the default behavior (Auto install and restart).",
-    "displayName": "Allow Auto Update",
-    "rootDefinitionId": "device_vendor_msft_policy_config_update_allowautoupdate",
-    "baseUri": "./Device/Vendor/MSFT/Policy",
-    "referredSettingInformationList": [],
-    "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": 1
-    },
-    "keywords": [
-      "Allow Auto Update",
-      "Update",
-      "Windows Update For Business"
-    ],
-    "helpText": "",
+    "defaultOptionId": "device_vendor_msft_policy_config_update_allowautoupdate_2",
     "applicability": {
+      "minimumSupportedVersion": "10.0.10240",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "1.0",
+      "technologies": "mdm",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
       "windowsSkus": [
         "windowsEnterprise",
         "windowsProfessional",
@@ -186,136 +178,136 @@
         "iotEnterpriseSEval",
         "windowsCPC"
       ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "1.0",
-      "technologies": "mdm",
-      "description": null,
       "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.10240"
+      "description": null
     },
-    "version": "639211570152152130",
+    "uxBehavior": "default",
     "offsetUri": "/Config/Update/AllowAutoUpdate",
-    "name": "AllowAutoUpdate",
-    "visibility": "settingsCatalog,template",
+    "id": "device_vendor_msft_policy_config_update_allowautoupdate",
+    "riskLevel": "low",
     "options": [
       {
-        "itemId": "device_vendor_msft_policy_config_update_allowautoupdate_0",
-        "dependedOnBy": [],
+        "displayName": "Notify the user before downloading the update. This policy is used by the enterprise who wants to enable the end-users to manage data usage. With this option users are notified when there are updates that apply to the device and are ready for download. Users can download and install the updates from the Windows Update control panel.",
         "description": "Notify the user before downloading the update. This policy is used by the enterprise who wants to enable the end-users to manage data usage. With this option users are notified when there are updates that apply to the device and are ready for download. Users can download and install the updates from the Windows Update control panel.",
-        "dependentOn": [],
         "name": "Notify the user before downloading the update. This policy is used by the enterprise who wants to enable the end-users to manage data usage. With this option users are notified when there are updates that apply to the device and are ready for download. Users can download and install the updates from the Windows Update control panel.",
+        "dependentOn": [],
         "optionValue": {
           "value": 0,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Notify the user before downloading the update. This policy is used by the enterprise who wants to enable the end-users to manage data usage. With this option users are notified when there are updates that apply to the device and are ready for download. Users can download and install the updates from the Windows Update control panel."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_update_allowautoupdate_0"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_update_allowautoupdate_1",
-        "dependedOnBy": [],
+        "displayName": "Auto install the update and then notify the user to schedule a device restart. Updates are downloaded automatically on non-metered networks and installed during \"Automatic Maintenance\" when the device is not in use and is not running on battery power. If automatic maintenance is unable to install updates for two days, Windows Update will install updates immediately. If the installation requires a restart, the end-user is prompted to schedule the restart time. The end-user has up to seven days to schedule the restart and after that, a restart of the device is forced. Enabling the end-user to control the start time reduces the risk of accidental data loss caused by applications that do not shutdown properly on restart.",
         "description": "Auto install the update and then notify the user to schedule a device restart. Updates are downloaded automatically on non-metered networks and installed during \"Automatic Maintenance\" when the device is not in use and is not running on battery power. If automatic maintenance is unable to install updates for two days, Windows Update will install updates immediately. If the installation requires a restart, the end-user is prompted to schedule the restart time. The end-user has up to seven days to schedule the restart and after that, a restart of the device is forced. Enabling the end-user to control the start time reduces the risk of accidental data loss caused by applications that do not shutdown properly on restart.",
-        "dependentOn": [],
         "name": "Auto install the update and then notify the user to schedule a device restart. Updates are downloaded automatically on non-metered networks and installed during \"Automatic Maintenance\" when the device is not in use and is not running on battery power. If automatic maintenance is unable to install updates for two days, Windows Update will install updates immediately. If the installation requires a restart, the end-user is prompted to schedule the restart time. After the update is installed, if the user has not scheduled a restart, the device will attempt to restart automatically. The user will be notified about the scheduled restart and can reschedule it if the proposed time is inconvenient. Enabling the end-user to control the start time reduces the risk of accidental data loss caused by applications that do not shutdown properly on restart.",
+        "dependentOn": [],
         "optionValue": {
           "value": 1,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Auto install the update and then notify the user to schedule a device restart. Updates are downloaded automatically on non-metered networks and installed during \"Automatic Maintenance\" when the device is not in use and is not running on battery power. If automatic maintenance is unable to install updates for two days, Windows Update will install updates immediately. If the installation requires a restart, the end-user is prompted to schedule the restart time. The end-user has up to seven days to schedule the restart and after that, a restart of the device is forced. Enabling the end-user to control the start time reduces the risk of accidental data loss caused by applications that do not shutdown properly on restart."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_update_allowautoupdate_1"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_update_allowautoupdate_2",
-        "dependedOnBy": [],
+        "displayName": "Auto install and restart. Updates are downloaded automatically on non-metered networks and installed during \"Automatic Maintenance\" when the device is not in use and is not running on battery power. If automatic maintenance is unable to install updates for two days, Windows Update will install updates right away. If a restart is required, then the device is automatically restarted when the device is not actively being used. This is the default behavior for unmanaged devices. Devices are updated quickly, but it increases the risk of accidental data loss caused by an application that does not shutdown properly on restart.",
         "description": "Auto install and restart. Updates are downloaded automatically on non-metered networks and installed during \"Automatic Maintenance\" when the device is not in use and is not running on battery power. If automatic maintenance is unable to install updates for two days, Windows Update will install updates right away. If a restart is required, then the device is automatically restarted when the device is not actively being used. This is the default behavior for unmanaged devices. Devices are updated quickly, but it increases the risk of accidental data loss caused by an application that does not shutdown properly on restart.",
-        "dependentOn": [],
         "name": "Auto install and restart. Updates are downloaded automatically on non-metered networks and installed during \"Automatic Maintenance\" when the device is not in use and is not running on battery power. If automatic maintenance is unable to install updates for two days, Windows Update will install updates right away. If a restart is required, then the device is automatically restarted when the device is not actively being used. This is the default behavior for unmanaged devices. Devices are updated quickly, but it increases the risk of accidental data loss caused by an application that does not shutdown properly on restart.",
+        "dependentOn": [],
         "optionValue": {
           "value": 2,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Auto install and restart. Updates are downloaded automatically on non-metered networks and installed during \"Automatic Maintenance\" when the device is not in use and is not running on battery power. If automatic maintenance is unable to install updates for two days, Windows Update will install updates right away. If a restart is required, then the device is automatically restarted when the device is not actively being used. This is the default behavior for unmanaged devices. Devices are updated quickly, but it increases the risk of accidental data loss caused by an application that does not shutdown properly on restart."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_update_allowautoupdate_2"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_update_allowautoupdate_3",
-        "dependedOnBy": [],
+        "displayName": "Auto install and restart at a specified time. The IT specifies the installation day and time. If no day and time are specified, the default is 3 AM daily. Automatic installation happens at this time and device restart happens after a 15-minute countdown. If the user is logged in when Windows is ready to restart, the user can interrupt the 15-minute countdown to delay the restart.",
         "description": "Auto install and restart at a specified time. The IT specifies the installation day and time. If no day and time are specified, the default is 3 AM daily. Automatic installation happens at this time and device restart happens after a 15-minute countdown. If the user is logged in when Windows is ready to restart, the user can interrupt the 15-minute countdown to delay the restart.",
-        "dependentOn": [],
         "name": "Auto install and restart at a specified time. The IT specifies the installation day and time. If no day and time are specified, the default is 3 AM daily. Automatic installation happens at this time and device restart happens after a 15-minute countdown. If the user is logged in when Windows is ready to restart, the user can interrupt the 15-minute countdown to delay the restart.",
+        "dependentOn": [],
         "optionValue": {
           "value": 3,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Auto install and restart at a specified time. The IT specifies the installation day and time. If no day and time are specified, the default is 3 AM daily. Automatic installation happens at this time and device restart happens after a 15-minute countdown. If the user is logged in when Windows is ready to restart, the user can interrupt the 15-minute countdown to delay the restart."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_update_allowautoupdate_3"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_update_allowautoupdate_4",
-        "dependedOnBy": [],
+        "displayName": "Auto install and restart without end-user control. Updates are downloaded automatically on non-metered networks and installed during \"Automatic Maintenance\" when the device is not in use and is not running on battery power. If automatic maintenance is unable to install updates for two days, Windows Update will install updates right away. If a restart is required, then the device is automatically restarted when the device is not actively being used. This setting option also sets the end-user control panel to read-only.",
         "description": "Auto install and restart without end-user control. Updates are downloaded automatically on non-metered networks and installed during \"Automatic Maintenance\" when the device is not in use and is not running on battery power. If automatic maintenance is unable to install updates for two days, Windows Update will install updates right away. If a restart is required, then the device is automatically restarted when the device is not actively being used. This setting option also sets the end-user control panel to read-only.",
-        "dependentOn": [],
         "name": "Auto install and restart without end-user control. Updates are downloaded automatically on non-metered networks and installed during \"Automatic Maintenance\" when the device is not in use and is not running on battery power. If automatic maintenance is unable to install updates for two days, Windows Update will install updates right away. If a restart is required, then the device is automatically restarted when the device is not actively being used. This setting option also sets the end-user control panel to read-only.",
+        "dependentOn": [],
         "optionValue": {
           "value": 4,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Auto install and restart without end-user control. Updates are downloaded automatically on non-metered networks and installed during \"Automatic Maintenance\" when the device is not in use and is not running on battery power. If automatic maintenance is unable to install updates for two days, Windows Update will install updates right away. If a restart is required, then the device is automatically restarted when the device is not actively being used. This setting option also sets the end-user control panel to read-only."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_update_allowautoupdate_4"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_update_allowautoupdate_5",
-        "dependedOnBy": [],
+        "displayName": "Turn off automatic updates.",
         "description": "Turn off automatic updates.",
-        "dependentOn": [],
         "name": "Turn off automatic updates.",
+        "dependentOn": [],
         "optionValue": {
           "value": 5,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Turn off automatic updates."
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_update_allowautoupdate_5"
       }
     ],
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/windows/client-management/mdm/policy-csp-Update#allowautoupdate"
-    ],
-    "riskLevel": "low",
-    "categoryId": "0e6c9053-73d6-4c56-9147-53513f6eefd8",
-    "uxBehavior": "default",
-    "defaultOptionId": "device_vendor_msft_policy_config_update_allowautoupdate_2",
-    "accessTypes": "add,delete,get,replace",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_policy_config_update_allowautoupdate"
-  },
-  {
-    "description": "This policy allows the IT admin to disable the Pause Updates feature. When this policy is enabled, the user cannot access the Pause updates feature. Value type is integer. Default is 0. Supported values 0, 1.",
-    "displayName": "Block \"Pause Updates\" ability",
-    "rootDefinitionId": "device_vendor_msft_policy_config_update_setdisablepauseuxaccess",
-    "baseUri": "./Device/Vendor/MSFT/Policy",
-    "referredSettingInformationList": [],
     "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": 1
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
     },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
     "keywords": [
-      "Set Disable Pause UX Access",
+      "Allow Auto Update",
       "Update",
       "Windows Update For Business"
     ],
+    "infoUrls": [
+      "https://docs.microsoft.com/windows/client-management/mdm/policy-csp-Update#allowautoupdate"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "0e6c9053-73d6-4c56-9147-53513f6eefd8",
+    "version": "639217359099772352",
+    "accessTypes": "add,delete,get,replace",
+    "displayName": "Allow Auto Update",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/Policy",
     "helpText": "",
+    "description": "Enables the IT admin to manage automatic update behavior to scan, download, and install updates. Supported operations are Get and Replace. Important. This option should be used only for systems under regulatory compliance, as you will not get security updates as well. If the policy is not configured, end-users get the default behavior (Auto install and restart).",
+    "rootDefinitionId": "device_vendor_msft_policy_config_update_allowautoupdate",
+    "name": "AllowAutoUpdate"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_policy_config_update_setdisablepauseuxaccess_0",
     "applicability": {
+      "minimumSupportedVersion": "10.0.17763",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "8.0",
+      "technologies": "mdm",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
       "windowsSkus": [
         "windowsEnterprise",
         "windowsProfessional",
@@ -328,85 +320,79 @@
         "iotEnterpriseSEval",
         "windowsCPC"
       ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "8.0",
-      "technologies": "mdm",
-      "description": null,
       "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.17763"
+      "description": null
     },
-    "version": "639211570152152130",
+    "uxBehavior": "toggle",
     "offsetUri": "/Config/Update/SetDisablePauseUXAccess",
-    "name": "SetDisablePauseUXAccess",
-    "visibility": "settingsCatalog,template",
+    "id": "device_vendor_msft_policy_config_update_setdisablepauseuxaccess",
+    "riskLevel": "low",
     "options": [
       {
-        "itemId": "device_vendor_msft_policy_config_update_setdisablepauseuxaccess_1",
-        "dependedOnBy": [],
+        "displayName": "Block",
         "description": "Enable",
-        "dependentOn": [],
         "name": "Enable",
+        "dependentOn": [],
         "optionValue": {
           "value": 1,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Block"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_update_setdisablepauseuxaccess_1"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_update_setdisablepauseuxaccess_0",
-        "dependedOnBy": [],
+        "displayName": "Allow",
         "description": "Disable",
-        "dependentOn": [],
         "name": "Disable",
+        "dependentOn": [],
         "optionValue": {
           "value": 0,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Allow"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_update_setdisablepauseuxaccess_0"
       }
     ],
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/windows/client-management/mdm/policy-csp-Update#setdisablepauseuxaccess"
-    ],
-    "riskLevel": "low",
-    "categoryId": "0e6c9053-73d6-4c56-9147-53513f6eefd8",
-    "uxBehavior": "toggle",
-    "defaultOptionId": "device_vendor_msft_policy_config_update_setdisablepauseuxaccess_0",
-    "accessTypes": "add,delete,get,replace",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_policy_config_update_setdisablepauseuxaccess"
-  },
-  {
-    "description": "Since this policy is not blocked, you will not get a failure message when you use it to configure a Windows 10 Mobile device. However, the policy will not take effect.  Defers Feature Updates for the specified number of days. Supported values are 0-365 days. Important The default maximum number of days to defer an update has been increased from 180 (Windows 10, version 1607) to 365 in Windows 10, version 1703.",
-    "displayName": "Defer Feature Updates Period In Days",
-    "rootDefinitionId": "device_vendor_msft_policy_config_update_deferfeatureupdatesperiodindays",
-    "baseUri": "./Device/Vendor/MSFT/Policy",
-    "referredSettingInformationList": [],
-    "defaultValue": {
-      "value": 0,
-      "settingValueTemplateReference": null,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
-    },
     "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": 1
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
     },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
     "keywords": [
-      "Defer Feature Updates Period In Days",
+      "Set Disable Pause UX Access",
       "Update",
       "Windows Update For Business"
     ],
+    "infoUrls": [
+      "https://docs.microsoft.com/windows/client-management/mdm/policy-csp-Update#setdisablepauseuxaccess"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "0e6c9053-73d6-4c56-9147-53513f6eefd8",
+    "version": "639217359099772352",
+    "accessTypes": "add,delete,get,replace",
+    "displayName": "Block \"Pause Updates\" ability",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/Policy",
     "helpText": "",
+    "description": "This policy allows the IT admin to disable the Pause Updates feature. When this policy is enabled, the user cannot access the Pause updates feature. Value type is integer. Default is 0. Supported values 0, 1.",
+    "rootDefinitionId": "device_vendor_msft_policy_config_update_setdisablepauseuxaccess",
+    "name": "SetDisablePauseUXAccess"
+  },
+  {
     "applicability": {
+      "minimumSupportedVersion": "10.0.14393",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "4.1",
+      "technologies": "mdm",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
       "windowsSkus": [
         "windowsEnterprise",
         "windowsProfessional",
@@ -418,237 +404,243 @@
         "iotEnterpriseSEval",
         "windowsCPC"
       ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "4.1",
-      "technologies": "mdm",
-      "description": null,
       "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.14393"
+      "description": null
     },
-    "version": "639211570152152130",
-    "offsetUri": "/Config/Update/DeferFeatureUpdatesPeriodInDays",
-    "name": "DeferFeatureUpdatesPeriodInDays",
-    "visibility": "settingsCatalog,template",
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/windows/client-management/mdm/policy-csp-Update#deferfeatureupdatesperiodindays"
-    ],
-    "riskLevel": "low",
-    "categoryId": "0e6c9053-73d6-4c56-9147-53513f6eefd8",
-    "uxBehavior": "default",
-    "dependedOnBy": [],
-    "accessTypes": "add,delete,get,replace",
-    "valueDefinition": {
-      "maximumValue": 365,
-      "minimumValue": 0,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValueDefinition"
-    },
-    "dependentOn": [],
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationSimpleSettingDefinition",
-    "id": "device_vendor_msft_policy_config_update_deferfeatureupdatesperiodindays"
-  },
-  {
-    "description": "Defers Quality Updates for the specified number of days. Supported values are 0-30.",
-    "displayName": "Defer Quality Updates Period (Days)",
-    "rootDefinitionId": "device_vendor_msft_policy_config_update_deferqualityupdatesperiodindays",
-    "baseUri": "./Device/Vendor/MSFT/Policy",
-    "referredSettingInformationList": [],
     "defaultValue": {
       "value": 0,
       "settingValueTemplateReference": null,
       "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
     },
+    "uxBehavior": "default",
+    "offsetUri": "/Config/Update/DeferFeatureUpdatesPeriodInDays",
+    "dependentOn": [],
+    "dependedOnBy": [],
+    "id": "device_vendor_msft_policy_config_update_deferfeatureupdatesperiodindays",
+    "riskLevel": "low",
     "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": 1
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
     },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationSimpleSettingDefinition",
+    "visibility": "settingsCatalog,template",
+    "keywords": [
+      "Defer Feature Updates Period In Days",
+      "Update",
+      "Windows Update For Business"
+    ],
+    "infoUrls": [
+      "https://docs.microsoft.com/windows/client-management/mdm/policy-csp-Update#deferfeatureupdatesperiodindays"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "0e6c9053-73d6-4c56-9147-53513f6eefd8",
+    "version": "639217359099772352",
+    "accessTypes": "add,delete,get,replace",
+    "displayName": "Defer Feature Updates Period In Days",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/Policy",
+    "valueDefinition": {
+      "minimumValue": 0,
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValueDefinition",
+      "maximumValue": 365
+    },
+    "helpText": "",
+    "description": "Since this policy is not blocked, you will not get a failure message when you use it to configure a Windows 10 Mobile device. However, the policy will not take effect.  Defers Feature Updates for the specified number of days. Supported values are 0-365 days. Important The default maximum number of days to defer an update has been increased from 180 (Windows 10, version 1607) to 365 in Windows 10, version 1703.",
+    "rootDefinitionId": "device_vendor_msft_policy_config_update_deferfeatureupdatesperiodindays",
+    "name": "DeferFeatureUpdatesPeriodInDays"
+  },
+  {
+    "applicability": {
+      "minimumSupportedVersion": "10.0.14393",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "4.1",
+      "technologies": "mdm",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
+      "windowsSkus": [
+        "windowsEnterprise",
+        "windowsProfessional",
+        "windowsEducation",
+        "holographicForBusiness",
+        "windowsMultiSession",
+        "iotEnterprise",
+        "windowsCloudN",
+        "windows11SE",
+        "iotEnterpriseSEval",
+        "windowsCPC"
+      ],
+      "deviceMode": "none",
+      "requiredAzureAdTrustType": "none",
+      "platform": "windows10",
+      "description": null
+    },
+    "defaultValue": {
+      "value": 0,
+      "settingValueTemplateReference": null,
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
+    },
+    "uxBehavior": "default",
+    "offsetUri": "/Config/Update/DeferQualityUpdatesPeriodInDays",
+    "dependentOn": [],
+    "dependedOnBy": [],
+    "id": "device_vendor_msft_policy_config_update_deferqualityupdatesperiodindays",
+    "riskLevel": "low",
+    "occurrence": {
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
+    },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationSimpleSettingDefinition",
+    "visibility": "settingsCatalog,template",
     "keywords": [
       "DeferQualityUpdatesPeriodInDays",
       "Update",
       "Defer Quality Updates Period",
       "Windows Update For Business"
     ],
+    "infoUrls": [
+      "https://docs.microsoft.com/windows/client-management/mdm/policy-csp-Update#deferqualityupdatesperiodindays"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "0e6c9053-73d6-4c56-9147-53513f6eefd8",
+    "version": "639217359099772352",
+    "accessTypes": "add,delete,get,replace",
+    "displayName": "Defer Quality Updates Period (Days)",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/Policy",
+    "valueDefinition": {
+      "minimumValue": 0,
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValueDefinition",
+      "maximumValue": 30
+    },
     "helpText": "",
+    "description": "Defers Quality Updates for the specified number of days. Supported values are 0-30.",
+    "rootDefinitionId": "device_vendor_msft_policy_config_update_deferqualityupdatesperiodindays",
+    "name": "DeferQualityUpdatesPeriodInDays"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_policy_config_update_managepreviewbuilds_3",
     "applicability": {
+      "minimumSupportedVersion": "10.0.16299",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "6.0",
+      "technologies": "mdm",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
       "windowsSkus": [
         "windowsEnterprise",
         "windowsProfessional",
         "windowsEducation",
         "holographicForBusiness",
-        "windowsMultiSession",
         "iotEnterprise",
         "windowsCloudN",
         "windows11SE",
         "iotEnterpriseSEval",
         "windowsCPC"
       ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "4.1",
-      "technologies": "mdm",
-      "description": null,
       "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.14393"
+      "description": null
     },
-    "version": "639211570152152130",
-    "offsetUri": "/Config/Update/DeferQualityUpdatesPeriodInDays",
-    "name": "DeferQualityUpdatesPeriodInDays",
-    "visibility": "settingsCatalog,template",
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/windows/client-management/mdm/policy-csp-Update#deferqualityupdatesperiodindays"
-    ],
-    "riskLevel": "low",
-    "categoryId": "0e6c9053-73d6-4c56-9147-53513f6eefd8",
     "uxBehavior": "default",
-    "dependedOnBy": [],
-    "accessTypes": "add,delete,get,replace",
-    "valueDefinition": {
-      "maximumValue": 30,
-      "minimumValue": 0,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValueDefinition"
-    },
-    "dependentOn": [],
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationSimpleSettingDefinition",
-    "id": "device_vendor_msft_policy_config_update_deferqualityupdatesperiodindays"
-  },
-  {
-    "description": "Used to manage Windows 10 Insider Preview builds. Value type is integer.",
-    "displayName": "Manage Preview Builds",
-    "rootDefinitionId": "device_vendor_msft_policy_config_update_managepreviewbuilds",
-    "baseUri": "./Device/Vendor/MSFT/Policy",
-    "referredSettingInformationList": [],
+    "offsetUri": "/Config/Update/ManagePreviewBuilds",
+    "id": "device_vendor_msft_policy_config_update_managepreviewbuilds",
+    "riskLevel": "low",
+    "options": [
+      {
+        "displayName": "Disable Preview builds",
+        "description": "Disable Preview builds",
+        "name": "Disable Preview builds",
+        "dependentOn": [],
+        "optionValue": {
+          "value": 0,
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_update_managepreviewbuilds_0"
+      },
+      {
+        "displayName": "Disable Preview builds once the next release is public",
+        "description": "Disable Preview builds once the next release is public",
+        "name": "Disable Preview builds once the next release is public",
+        "dependentOn": [],
+        "optionValue": {
+          "value": 1,
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_update_managepreviewbuilds_1"
+      },
+      {
+        "displayName": "Enable Preview builds",
+        "description": "Enable Preview builds",
+        "name": "Enable Preview builds",
+        "dependentOn": [],
+        "optionValue": {
+          "value": 2,
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_update_managepreviewbuilds_2"
+      },
+      {
+        "displayName": "Preview builds is left to user selection",
+        "description": "Preview builds is left to user selection",
+        "name": "Preview builds is left to user selection",
+        "dependentOn": [],
+        "optionValue": {
+          "value": 3,
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_update_managepreviewbuilds_3"
+      }
+    ],
     "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": 1
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
     },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
     "keywords": [
       "Manage Preview Builds",
       "Update",
       "Windows Update For Business"
     ],
-    "helpText": "",
-    "applicability": {
-      "windowsSkus": [
-        "windowsEnterprise",
-        "windowsProfessional",
-        "windowsEducation",
-        "holographicForBusiness",
-        "iotEnterprise",
-        "windowsCloudN",
-        "windows11SE",
-        "iotEnterpriseSEval",
-        "windowsCPC"
-      ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "6.0",
-      "technologies": "mdm",
-      "description": null,
-      "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
-      "requiredAzureAdTrustType": "none",
-      "platform": "windows10",
-      "minimumSupportedVersion": "10.0.16299"
-    },
-    "version": "639211570152152130",
-    "offsetUri": "/Config/Update/ManagePreviewBuilds",
-    "name": "ManagePreviewBuilds",
-    "visibility": "settingsCatalog,template",
-    "options": [
-      {
-        "itemId": "device_vendor_msft_policy_config_update_managepreviewbuilds_0",
-        "dependedOnBy": [],
-        "description": "Disable Preview builds",
-        "dependentOn": [],
-        "name": "Disable Preview builds",
-        "optionValue": {
-          "value": 0,
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Disable Preview builds"
-      },
-      {
-        "itemId": "device_vendor_msft_policy_config_update_managepreviewbuilds_1",
-        "dependedOnBy": [],
-        "description": "Disable Preview builds once the next release is public",
-        "dependentOn": [],
-        "name": "Disable Preview builds once the next release is public",
-        "optionValue": {
-          "value": 1,
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Disable Preview builds once the next release is public"
-      },
-      {
-        "itemId": "device_vendor_msft_policy_config_update_managepreviewbuilds_2",
-        "dependedOnBy": [],
-        "description": "Enable Preview builds",
-        "dependentOn": [],
-        "name": "Enable Preview builds",
-        "optionValue": {
-          "value": 2,
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Enable Preview builds"
-      },
-      {
-        "itemId": "device_vendor_msft_policy_config_update_managepreviewbuilds_3",
-        "dependedOnBy": [],
-        "description": "Preview builds is left to user selection",
-        "dependentOn": [],
-        "name": "Preview builds is left to user selection",
-        "optionValue": {
-          "value": 3,
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Preview builds is left to user selection"
-      }
-    ],
-    "settingUsage": "configuration",
     "infoUrls": [
       "https://docs.microsoft.com/windows/client-management/mdm/policy-csp-Update#managepreviewbuilds"
     ],
-    "riskLevel": "low",
+    "referredSettingInformationList": [],
     "categoryId": "0e6c9053-73d6-4c56-9147-53513f6eefd8",
-    "uxBehavior": "default",
-    "defaultOptionId": "device_vendor_msft_policy_config_update_managepreviewbuilds_3",
+    "version": "639217359099772352",
     "accessTypes": "add,delete,get,replace",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_policy_config_update_managepreviewbuilds"
+    "displayName": "Manage Preview Builds",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/Policy",
+    "helpText": "",
+    "description": "Used to manage Windows 10 Insider Preview builds. Value type is integer.",
+    "rootDefinitionId": "device_vendor_msft_policy_config_update_managepreviewbuilds",
+    "name": "ManagePreviewBuilds"
   },
   {
-    "description": "Enables the IT admin to schedule the day of the update installation. The data type is a integer. Supported operations are Add, Delete, Get, and Replace.",
-    "displayName": "Scheduled Install Day",
-    "rootDefinitionId": "device_vendor_msft_policy_config_update_scheduledinstallday",
-    "baseUri": "./Device/Vendor/MSFT/Policy",
-    "referredSettingInformationList": [],
-    "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": 1
-    },
-    "keywords": [
-      "Scheduled Install Day",
-      "Update",
-      "Windows Update For Business"
-    ],
-    "helpText": "",
+    "defaultOptionId": "device_vendor_msft_policy_config_update_scheduledinstallday_0",
     "applicability": {
+      "minimumSupportedVersion": "10.0.10240",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "1.0",
+      "technologies": "mdm",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
       "windowsSkus": [
         "windowsEnterprise",
         "windowsProfessional",
@@ -660,146 +652,154 @@
         "iotEnterpriseSEval",
         "windowsCPC"
       ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "1.0",
-      "technologies": "mdm",
-      "description": null,
       "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.10240"
+      "description": null
     },
-    "version": "639211570152152130",
+    "uxBehavior": "default",
     "offsetUri": "/Config/Update/ScheduledInstallDay",
-    "name": "ScheduledInstallDay",
-    "visibility": "settingsCatalog,template",
+    "id": "device_vendor_msft_policy_config_update_scheduledinstallday",
+    "riskLevel": "low",
     "options": [
       {
-        "itemId": "device_vendor_msft_policy_config_update_scheduledinstallday_0",
-        "dependedOnBy": [],
+        "displayName": "Every day",
         "description": "Every day",
-        "dependentOn": [],
         "name": "Every day",
+        "dependentOn": [],
         "optionValue": {
           "value": 0,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Every day"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_update_scheduledinstallday_0"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_update_scheduledinstallday_1",
-        "dependedOnBy": [],
+        "displayName": "Sunday",
         "description": "Sunday",
-        "dependentOn": [],
         "name": "Sunday",
+        "dependentOn": [],
         "optionValue": {
           "value": 1,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Sunday"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_update_scheduledinstallday_1"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_update_scheduledinstallday_2",
-        "dependedOnBy": [],
+        "displayName": "Monday",
         "description": "Monday",
-        "dependentOn": [],
         "name": "Monday",
+        "dependentOn": [],
         "optionValue": {
           "value": 2,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Monday"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_update_scheduledinstallday_2"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_update_scheduledinstallday_3",
-        "dependedOnBy": [],
+        "displayName": "Tuesday",
         "description": "Tuesday",
-        "dependentOn": [],
         "name": "Tuesday",
+        "dependentOn": [],
         "optionValue": {
           "value": 3,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Tuesday"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_update_scheduledinstallday_3"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_update_scheduledinstallday_4",
-        "dependedOnBy": [],
+        "displayName": "Wednesday",
         "description": "Wednesday",
-        "dependentOn": [],
         "name": "Wednesday",
+        "dependentOn": [],
         "optionValue": {
           "value": 4,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Wednesday"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_update_scheduledinstallday_4"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_update_scheduledinstallday_5",
-        "dependedOnBy": [],
+        "displayName": "Thursday",
         "description": "Thursday",
-        "dependentOn": [],
         "name": "Thursday",
+        "dependentOn": [],
         "optionValue": {
           "value": 5,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Thursday"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_update_scheduledinstallday_5"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_update_scheduledinstallday_6",
-        "dependedOnBy": [],
+        "displayName": "Friday",
         "description": "Friday",
-        "dependentOn": [],
         "name": "Friday",
+        "dependentOn": [],
         "optionValue": {
           "value": 6,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Friday"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_update_scheduledinstallday_6"
       },
       {
-        "itemId": "device_vendor_msft_policy_config_update_scheduledinstallday_7",
-        "dependedOnBy": [],
+        "displayName": "Saturday",
         "description": "Saturday",
-        "dependentOn": [],
         "name": "Saturday",
+        "dependentOn": [],
         "optionValue": {
           "value": 7,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Saturday"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_policy_config_update_scheduledinstallday_7"
       }
     ],
-    "settingUsage": "configuration",
+    "occurrence": {
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
+    },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
+    "keywords": [
+      "Scheduled Install Day",
+      "Update",
+      "Windows Update For Business"
+    ],
     "infoUrls": [
       "https://docs.microsoft.com/windows/client-management/mdm/policy-csp-Update#scheduledinstallday"
     ],
-    "riskLevel": "low",
+    "referredSettingInformationList": [],
     "categoryId": "0e6c9053-73d6-4c56-9147-53513f6eefd8",
-    "uxBehavior": "default",
-    "defaultOptionId": "device_vendor_msft_policy_config_update_scheduledinstallday_0",
+    "version": "639217359099772352",
     "accessTypes": "add,delete,get,replace",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_policy_config_update_scheduledinstallday"
+    "displayName": "Scheduled Install Day",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/Policy",
+    "helpText": "",
+    "description": "Enables the IT admin to schedule the day of the update installation. The data type is a integer. Supported operations are Add, Delete, Get, and Replace.",
+    "rootDefinitionId": "device_vendor_msft_policy_config_update_scheduledinstallday",
+    "name": "ScheduledInstallDay"
   }
 ]
 ```

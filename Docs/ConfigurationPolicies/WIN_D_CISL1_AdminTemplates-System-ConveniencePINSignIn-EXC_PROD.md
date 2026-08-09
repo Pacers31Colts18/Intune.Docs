@@ -10,7 +10,7 @@
 
 [**Assignments**](./Assignments/WIN_D_CISL1_AdminTemplates-System-ConveniencePINSignIn-EXC_PROD.md)
 
-**Report Generated:** 08/08/2026 04:15:17
+**Report Generated:** 08/09/2026 04:22:45
 
 ---
 
@@ -33,43 +33,32 @@ To configure Windows Hello for Business, use the Administrative Template policie
 
 ```json
 {
-  "itemId": "device_vendor_msft_policy_config_credentialproviders_allowpinlogon_1",
-  "dependedOnBy": [],
+  "displayName": "Enabled",
   "description": null,
-  "dependentOn": [],
   "name": "Enabled",
+  "dependentOn": [],
   "optionValue": {
     "value": 1,
     "settingValueTemplateReference": null,
     "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
   },
   "helpText": null,
-  "displayName": "Enabled"
+  "dependedOnBy": [],
+  "itemId": "device_vendor_msft_policy_config_credentialproviders_allowpinlogon_1"
 }
 ```
 
 ## Setting Definition
 ```json
 {
-  "description": "This policy setting allows you to control whether a domain user can sign in using a convenience PIN.\n\nIf you enable this policy setting, a domain user can set up and sign in with a convenience PIN.\n\nIf you disable or don't configure this policy setting, a domain user can't set up and use a convenience PIN.\n\nNote: The user's domain password will be cached in the system vault when using this feature.\n\nTo configure Windows Hello for Business, use the Administrative Template policies under Windows Hello for Business.",
-  "displayName": "Turn on convenience PIN sign-in",
-  "rootDefinitionId": "device_vendor_msft_policy_config_credentialproviders_allowpinlogon",
-  "baseUri": "./Device/Vendor/MSFT/Policy",
-  "referredSettingInformationList": [],
-  "occurrence": {
-    "minDeviceOccurrence": 0,
-    "maxDeviceOccurrence": 1
-  },
-  "keywords": [
-    "AllowDomainPINLogon",
-    "Turn on convenience PIN sign-in",
-    "\\System\\Logon",
-    "Administrative Templates\\System\\Logon",
-    "Logon",
-    ""
-  ],
-  "helpText": "",
+  "defaultOptionId": "device_vendor_msft_policy_config_credentialproviders_allowpinlogon_0",
   "applicability": {
+    "minimumSupportedVersion": "10.0.15063",
+    "maximumSupportedVersion": null,
+    "configurationServiceProviderVersion": "5.0",
+    "technologies": "mdm",
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+    "requiresAzureAd": false,
     "windowsSkus": [
       "windowsEnterprise",
       "windowsProfessional",
@@ -80,62 +69,73 @@ To configure Windows Hello for Business, use the Administrative Template policie
       "windows11SE",
       "iotEnterpriseSEval"
     ],
-    "maximumSupportedVersion": null,
-    "configurationServiceProviderVersion": "5.0",
-    "technologies": "mdm",
-    "description": null,
     "deviceMode": "none",
-    "requiresAzureAd": false,
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
     "requiredAzureAdTrustType": "none",
     "platform": "windows10",
-    "minimumSupportedVersion": "10.0.15063"
+    "description": null
   },
-  "version": "639211570152152130",
+  "uxBehavior": "toggle",
   "offsetUri": "/Config/CredentialProviders/AllowPINLogon",
-  "name": "AllowDomainPINLogon",
-  "visibility": "settingsCatalog,template",
+  "id": "device_vendor_msft_policy_config_credentialproviders_allowpinlogon",
+  "riskLevel": "low",
   "options": [
     {
-      "itemId": "device_vendor_msft_policy_config_credentialproviders_allowpinlogon_0",
-      "dependedOnBy": [],
+      "displayName": "Disabled",
       "description": null,
-      "dependentOn": [],
       "name": "Disabled",
+      "dependentOn": [],
       "optionValue": {
         "value": 0,
         "settingValueTemplateReference": null,
         "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
       },
       "helpText": null,
-      "displayName": "Disabled"
+      "dependedOnBy": [],
+      "itemId": "device_vendor_msft_policy_config_credentialproviders_allowpinlogon_0"
     },
     {
-      "itemId": "device_vendor_msft_policy_config_credentialproviders_allowpinlogon_1",
-      "dependedOnBy": [],
+      "displayName": "Enabled",
       "description": null,
-      "dependentOn": [],
       "name": "Enabled",
+      "dependentOn": [],
       "optionValue": {
         "value": 1,
         "settingValueTemplateReference": null,
         "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
       },
       "helpText": null,
-      "displayName": "Enabled"
+      "dependedOnBy": [],
+      "itemId": "device_vendor_msft_policy_config_credentialproviders_allowpinlogon_1"
     }
   ],
-  "settingUsage": "configuration",
+  "occurrence": {
+    "maxDeviceOccurrence": 1,
+    "minDeviceOccurrence": 0
+  },
+  "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+  "visibility": "settingsCatalog,template",
+  "keywords": [
+    "AllowDomainPINLogon",
+    "Turn on convenience PIN sign-in",
+    "\\System\\Logon",
+    "Administrative Templates\\System\\Logon",
+    "Logon",
+    ""
+  ],
   "infoUrls": [
     "https://docs.microsoft.com/windows/client-management/mdm/policy-csp-credentialproviders#credentialproviders-allowpinlogon"
   ],
-  "riskLevel": "low",
+  "referredSettingInformationList": [],
   "categoryId": "3334730b-b9f7-4c99-bde8-57f6b2cd826f",
-  "uxBehavior": "toggle",
-  "defaultOptionId": "device_vendor_msft_policy_config_credentialproviders_allowpinlogon_0",
+  "version": "639217359099772352",
   "accessTypes": "add,delete,get,replace",
-  "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-  "id": "device_vendor_msft_policy_config_credentialproviders_allowpinlogon"
+  "displayName": "Turn on convenience PIN sign-in",
+  "settingUsage": "configuration",
+  "baseUri": "./Device/Vendor/MSFT/Policy",
+  "helpText": "",
+  "description": "This policy setting allows you to control whether a domain user can sign in using a convenience PIN.\n\nIf you enable this policy setting, a domain user can set up and sign in with a convenience PIN.\n\nIf you disable or don't configure this policy setting, a domain user can't set up and use a convenience PIN.\n\nNote: The user's domain password will be cached in the system vault when using this feature.\n\nTo configure Windows Hello for Business, use the Administrative Template policies under Windows Hello for Business.",
+  "rootDefinitionId": "device_vendor_msft_policy_config_credentialproviders_allowpinlogon",
+  "name": "AllowDomainPINLogon"
 }
 ```
 

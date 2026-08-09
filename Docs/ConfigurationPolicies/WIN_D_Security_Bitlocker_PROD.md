@@ -10,7 +10,7 @@
 
 [**Assignments**](./Assignments/WIN_D_Security_Bitlocker_PROD.md)
 
-**Report Generated:** 08/08/2026 04:15:23
+**Report Generated:** 08/09/2026 04:22:50
 
 ---
 
@@ -34,63 +34,63 @@ If you disable this policy setting, users cannot use BitLocker on removable disk
 
 ```json
 {
-  "itemId": "device_vendor_msft_bitlocker_removabledrivesconfigurebde_1",
-  "dependedOnBy": [
-    {
-      "required": true,
-      "dependedOnBy": "device_vendor_msft_bitlocker_removabledrivesconfigurebde_rdvallowbde_name"
-    },
-    {
-      "required": true,
-      "dependedOnBy": "device_vendor_msft_bitlocker_removabledrivesconfigurebde_rdvdisablebde_name"
-    }
-  ],
+  "displayName": "Enabled",
   "description": null,
-  "dependentOn": [],
   "name": "Enabled",
+  "dependentOn": [],
   "optionValue": {
     "value": 1,
     "settingValueTemplateReference": null,
     "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
   },
   "helpText": null,
-  "displayName": "Enabled"
+  "dependedOnBy": [
+    {
+      "dependedOnBy": "device_vendor_msft_bitlocker_removabledrivesconfigurebde_rdvallowbde_name",
+      "required": true
+    },
+    {
+      "dependedOnBy": "device_vendor_msft_bitlocker_removabledrivesconfigurebde_rdvdisablebde_name",
+      "required": true
+    }
+  ],
+  "itemId": "device_vendor_msft_bitlocker_removabledrivesconfigurebde_1"
 }
 ```
 
 #### device_vendor_msft_bitlocker_removabledrivesconfigurebde_rdvallowbde_name
 ```json
 {
+  "settingInstanceTemplateReference": null,
+  "auditRuleInformation": null,
+  "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+  "settingDefinitionId": "device_vendor_msft_bitlocker_removabledrivesconfigurebde_rdvallowbde_name",
   "choiceSettingValue": {
     "value": "device_vendor_msft_bitlocker_removabledrivesconfigurebde_rdvallowbde_name_1",
-    "children": [],
     "settingValueTemplateReference": {
       "settingValueTemplateId": "3a3ef51b-01c4-4f3b-9e63-5e41d351428b",
       "useTemplateDefault": false
-    }
-  },
-  "settingInstanceTemplateReference": null,
-  "auditRuleInformation": null,
-  "settingDefinitionId": "device_vendor_msft_bitlocker_removabledrivesconfigurebde_rdvallowbde_name",
-  "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance"
+    },
+    "children": []
+  }
 }
 ```
 
 #### device_vendor_msft_bitlocker_removabledrivesconfigurebde_rdvdisablebde_name
 ```json
 {
+  "settingInstanceTemplateReference": null,
+  "auditRuleInformation": null,
+  "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+  "settingDefinitionId": "device_vendor_msft_bitlocker_removabledrivesconfigurebde_rdvdisablebde_name",
   "choiceSettingValue": {
     "value": "device_vendor_msft_bitlocker_removabledrivesconfigurebde_rdvdisablebde_name_1",
-    "children": [],
     "settingValueTemplateReference": {
       "settingValueTemplateId": "3a3ef51b-01c4-4f3b-9e63-5e41d351428b",
       "useTemplateDefault": false
-    }
-  },
-  "settingInstanceTemplateReference": null,
-  "auditRuleInformation": null,
-  "settingDefinitionId": "device_vendor_msft_bitlocker_removabledrivesconfigurebde_rdvdisablebde_name",
-  "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance"
+    },
+    "children": []
+  }
 }
 ```
 
@@ -111,18 +111,18 @@ If you disable this policy setting, users cannot use BitLocker on removable disk
 
 ```json
 {
-  "itemId": "device_vendor_msft_bitlocker_requiredeviceencryption_1",
-  "dependedOnBy": [],
+  "displayName": "Enabled",
   "description": null,
-  "dependentOn": [],
   "name": "Enabled",
+  "dependentOn": [],
   "optionValue": {
     "value": 1,
     "settingValueTemplateReference": null,
     "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
   },
   "helpText": null,
-  "displayName": "Enabled"
+  "dependedOnBy": [],
+  "itemId": "device_vendor_msft_bitlocker_requiredeviceencryption_1"
 }
 ```
 
@@ -148,18 +148,18 @@ If you disable this policy setting, users cannot use BitLocker on removable disk
 
 ```json
 {
-  "itemId": "device_vendor_msft_bitlocker_configurerecoverypasswordrotation_2",
-  "dependedOnBy": [],
+  "displayName": "Refresh on for both Entra ID-joined and hybrid-joined devices",
   "description": "Refresh on for both Entra ID-joined and hybrid-joined devices",
-  "dependentOn": [],
   "name": "Refresh on for both Entra ID-joined and hybrid-joined devices",
+  "dependentOn": [],
   "optionValue": {
     "value": 2,
     "settingValueTemplateReference": null,
     "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
   },
   "helpText": null,
-  "displayName": "Refresh on for both Entra ID-joined and hybrid-joined devices"
+  "dependedOnBy": [],
+  "itemId": "device_vendor_msft_bitlocker_configurerecoverypasswordrotation_2"
 }
 ```
 
@@ -176,6 +176,10 @@ If you disable this policy setting, users cannot use BitLocker on removable disk
 #### device_vendor_msft_bitlocker_identificationfield_secidentificationfield
 ```json
 {
+  "settingInstanceTemplateReference": null,
+  "auditRuleInformation": null,
+  "@odata.type": "#microsoft.graph.deviceManagementConfigurationSimpleSettingInstance",
+  "settingDefinitionId": "device_vendor_msft_bitlocker_identificationfield_secidentificationfield",
   "simpleSettingValue": {
     "value": "State_of_Minnesota",
     "settingValueTemplateReference": {
@@ -183,17 +187,17 @@ If you disable this policy setting, users cannot use BitLocker on removable disk
       "useTemplateDefault": false
     },
     "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
-  },
-  "settingInstanceTemplateReference": null,
-  "auditRuleInformation": null,
-  "settingDefinitionId": "device_vendor_msft_bitlocker_identificationfield_secidentificationfield",
-  "@odata.type": "#microsoft.graph.deviceManagementConfigurationSimpleSettingInstance"
+  }
 }
 ```
 
 #### device_vendor_msft_bitlocker_identificationfield_identificationfield
 ```json
 {
+  "settingInstanceTemplateReference": null,
+  "auditRuleInformation": null,
+  "@odata.type": "#microsoft.graph.deviceManagementConfigurationSimpleSettingInstance",
+  "settingDefinitionId": "device_vendor_msft_bitlocker_identificationfield_identificationfield",
   "simpleSettingValue": {
     "value": "State_of_Minnesota",
     "settingValueTemplateReference": {
@@ -201,11 +205,7 @@ If you disable this policy setting, users cannot use BitLocker on removable disk
       "useTemplateDefault": false
     },
     "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
-  },
-  "settingInstanceTemplateReference": null,
-  "auditRuleInformation": null,
-  "settingDefinitionId": "device_vendor_msft_bitlocker_identificationfield_identificationfield",
-  "@odata.type": "#microsoft.graph.deviceManagementConfigurationSimpleSettingInstance"
+  }
 }
 ```
 
@@ -237,129 +237,129 @@ Note: If you want to require the use of a startup PIN and a USB flash drive, you
 
 ```json
 {
-  "itemId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_1",
-  "dependedOnBy": [
-    {
-      "required": true,
-      "dependedOnBy": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configurenontpmstartupkeyusage_name"
-    },
-    {
-      "required": true,
-      "dependedOnBy": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configuretpmstartupkeyusagedropdown_name"
-    },
-    {
-      "required": true,
-      "dependedOnBy": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configurepinusagedropdown_name"
-    },
-    {
-      "required": true,
-      "dependedOnBy": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configuretpmpinkeyusagedropdown_name"
-    },
-    {
-      "required": true,
-      "dependedOnBy": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configuretpmusagedropdown_name"
-    }
-  ],
+  "displayName": "Enabled",
   "description": null,
-  "dependentOn": [],
   "name": "Enabled",
+  "dependentOn": [],
   "optionValue": {
     "value": 1,
     "settingValueTemplateReference": null,
     "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
   },
   "helpText": null,
-  "displayName": "Enabled"
+  "dependedOnBy": [
+    {
+      "dependedOnBy": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configurenontpmstartupkeyusage_name",
+      "required": true
+    },
+    {
+      "dependedOnBy": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configuretpmstartupkeyusagedropdown_name",
+      "required": true
+    },
+    {
+      "dependedOnBy": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configurepinusagedropdown_name",
+      "required": true
+    },
+    {
+      "dependedOnBy": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configuretpmpinkeyusagedropdown_name",
+      "required": true
+    },
+    {
+      "dependedOnBy": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configuretpmusagedropdown_name",
+      "required": true
+    }
+  ],
+  "itemId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_1"
 }
 ```
 
 #### device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configuretpmpinkeyusagedropdown_name
 ```json
 {
+  "settingInstanceTemplateReference": null,
+  "auditRuleInformation": null,
+  "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+  "settingDefinitionId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configuretpmpinkeyusagedropdown_name",
   "choiceSettingValue": {
     "value": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configuretpmpinkeyusagedropdown_name_0",
-    "children": [],
     "settingValueTemplateReference": {
       "settingValueTemplateId": "f742e25d-2f09-41f7-9556-6af75960f42b",
       "useTemplateDefault": false
-    }
-  },
-  "settingInstanceTemplateReference": null,
-  "auditRuleInformation": null,
-  "settingDefinitionId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configuretpmpinkeyusagedropdown_name",
-  "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance"
+    },
+    "children": []
+  }
 }
 ```
 
 #### device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configuretpmstartupkeyusagedropdown_name
 ```json
 {
+  "settingInstanceTemplateReference": null,
+  "auditRuleInformation": null,
+  "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+  "settingDefinitionId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configuretpmstartupkeyusagedropdown_name",
   "choiceSettingValue": {
     "value": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configuretpmstartupkeyusagedropdown_name_0",
-    "children": [],
     "settingValueTemplateReference": {
       "settingValueTemplateId": "f742e25d-2f09-41f7-9556-6af75960f42b",
       "useTemplateDefault": false
-    }
-  },
-  "settingInstanceTemplateReference": null,
-  "auditRuleInformation": null,
-  "settingDefinitionId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configuretpmstartupkeyusagedropdown_name",
-  "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance"
+    },
+    "children": []
+  }
 }
 ```
 
 #### device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configurepinusagedropdown_name
 ```json
 {
+  "settingInstanceTemplateReference": null,
+  "auditRuleInformation": null,
+  "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+  "settingDefinitionId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configurepinusagedropdown_name",
   "choiceSettingValue": {
     "value": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configurepinusagedropdown_name_0",
-    "children": [],
     "settingValueTemplateReference": {
       "settingValueTemplateId": "f742e25d-2f09-41f7-9556-6af75960f42b",
       "useTemplateDefault": false
-    }
-  },
-  "settingInstanceTemplateReference": null,
-  "auditRuleInformation": null,
-  "settingDefinitionId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configurepinusagedropdown_name",
-  "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance"
+    },
+    "children": []
+  }
 }
 ```
 
 #### device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configuretpmusagedropdown_name
 ```json
 {
+  "settingInstanceTemplateReference": null,
+  "auditRuleInformation": null,
+  "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+  "settingDefinitionId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configuretpmusagedropdown_name",
   "choiceSettingValue": {
     "value": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configuretpmusagedropdown_name_1",
-    "children": [],
     "settingValueTemplateReference": {
       "settingValueTemplateId": "f742e25d-2f09-41f7-9556-6af75960f42b",
       "useTemplateDefault": false
-    }
-  },
-  "settingInstanceTemplateReference": null,
-  "auditRuleInformation": null,
-  "settingDefinitionId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configuretpmusagedropdown_name",
-  "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance"
+    },
+    "children": []
+  }
 }
 ```
 
 #### device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configurenontpmstartupkeyusage_name
 ```json
 {
+  "settingInstanceTemplateReference": null,
+  "auditRuleInformation": null,
+  "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+  "settingDefinitionId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configurenontpmstartupkeyusage_name",
   "choiceSettingValue": {
     "value": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configurenontpmstartupkeyusage_name_0",
-    "children": [],
     "settingValueTemplateReference": {
       "settingValueTemplateId": "f742e25d-2f09-41f7-9556-6af75960f42b",
       "useTemplateDefault": false
-    }
-  },
-  "settingInstanceTemplateReference": null,
-  "auditRuleInformation": null,
-  "settingDefinitionId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configurenontpmstartupkeyusage_name",
-  "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance"
+    },
+    "children": []
+  }
 }
 ```
 
@@ -392,41 +392,41 @@ If you disable or do not configure this policy setting, the BitLocker setup wiza
 
 ```json
 {
-  "itemId": "device_vendor_msft_bitlocker_fixeddrivesencryptiontype_1",
-  "dependedOnBy": [
-    {
-      "required": true,
-      "dependedOnBy": "device_vendor_msft_bitlocker_fixeddrivesencryptiontype_fdvencryptiontypedropdown_name"
-    }
-  ],
+  "displayName": "Enabled",
   "description": null,
-  "dependentOn": [],
   "name": "Enabled",
+  "dependentOn": [],
   "optionValue": {
     "value": 1,
     "settingValueTemplateReference": null,
     "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
   },
   "helpText": null,
-  "displayName": "Enabled"
+  "dependedOnBy": [
+    {
+      "dependedOnBy": "device_vendor_msft_bitlocker_fixeddrivesencryptiontype_fdvencryptiontypedropdown_name",
+      "required": true
+    }
+  ],
+  "itemId": "device_vendor_msft_bitlocker_fixeddrivesencryptiontype_1"
 }
 ```
 
 #### device_vendor_msft_bitlocker_fixeddrivesencryptiontype_fdvencryptiontypedropdown_name
 ```json
 {
+  "settingInstanceTemplateReference": null,
+  "auditRuleInformation": null,
+  "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+  "settingDefinitionId": "device_vendor_msft_bitlocker_fixeddrivesencryptiontype_fdvencryptiontypedropdown_name",
   "choiceSettingValue": {
     "value": "device_vendor_msft_bitlocker_fixeddrivesencryptiontype_fdvencryptiontypedropdown_name_2",
-    "children": [],
     "settingValueTemplateReference": {
       "settingValueTemplateId": "bdc82022-1c59-49a3-ac69-50e329650297",
       "useTemplateDefault": false
-    }
-  },
-  "settingInstanceTemplateReference": null,
-  "auditRuleInformation": null,
-  "settingDefinitionId": "device_vendor_msft_bitlocker_fixeddrivesencryptiontype_fdvencryptiontypedropdown_name",
-  "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance"
+    },
+    "children": []
+  }
 }
 ```
 
@@ -460,193 +460,69 @@ If you disable or do not configure this policy setting, the BitLocker setup wiza
 ```json
 [
   {
-    "description": "This policy setting controls the use of BitLocker on removable data drives. This policy setting is applied when you turn on BitLocker.\r\n\r\nWhen this policy setting is enabled you can select property settings that control how users can configure BitLocker. Choose \"Allow users to apply BitLocker protection on removable data drives\" to permit the user to run the BitLocker setup wizard on a removable data drive. Choose \"Allow users to suspend and decrypt BitLocker on removable data drives\" to permit the user to remove BitLocker Drive encryption from the drive or suspend the encryption while maintenance is performed. Consult the BitLocker Drive Encryption Deployment Guide on Microsoft TechNet for more information on suspending BitLocker protection.\r\n\r\nIf you do not configure this policy setting, users can use BitLocker on removable disk drives.\r\n\r\nIf you disable this policy setting, users cannot use BitLocker on removable disk drives.\r\n\r\n      \n ",
-    "displayName": "Control use of BitLocker on removable drives",
-    "rootDefinitionId": "device_vendor_msft_bitlocker_removabledrivesconfigurebde",
-    "baseUri": "./Device/Vendor/MSFT/BitLocker",
-    "referredSettingInformationList": [],
-    "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": 1
-    },
-    "keywords": [
-      "RDVConfigureBDE",
-      "Control use of BitLocker on removable drives",
-      "\\Windows Components\\BitLocker Drive Encryption\\Removable Data Drives",
-      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Removable Data Drives",
-      "Removable Data Drives"
-    ],
-    "helpText": "",
+    "defaultOptionId": "device_vendor_msft_bitlocker_removabledrivesconfigurebde_0",
     "applicability": {
-      "windowsSkus": [],
+      "minimumSupportedVersion": "10.0.19041.1202",
       "maximumSupportedVersion": null,
       "configurationServiceProviderVersion": "5.0",
       "technologies": "mdm",
-      "description": null,
-      "deviceMode": "none",
-      "requiresAzureAd": false,
       "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
+      "windowsSkus": [],
+      "deviceMode": "none",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.19041.1202"
+      "description": null
     },
-    "version": "639211570152152130",
+    "uxBehavior": "toggle",
     "offsetUri": "/RemovableDrivesConfigureBDE",
-    "name": "RDVConfigureBDE",
-    "visibility": "settingsCatalog,template",
+    "id": "device_vendor_msft_bitlocker_removabledrivesconfigurebde",
+    "riskLevel": "low",
     "options": [
       {
-        "itemId": "device_vendor_msft_bitlocker_removabledrivesconfigurebde_0",
-        "dependedOnBy": [],
+        "displayName": "Disabled",
         "description": null,
-        "dependentOn": [],
         "name": "Disabled",
+        "dependentOn": [],
         "optionValue": {
           "value": 0,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Disabled"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_removabledrivesconfigurebde_0"
       },
       {
-        "itemId": "device_vendor_msft_bitlocker_removabledrivesconfigurebde_1",
+        "displayName": "Enabled",
+        "description": null,
+        "name": "Enabled",
+        "dependentOn": [],
+        "optionValue": {
+          "value": 1,
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
+        },
+        "helpText": null,
         "dependedOnBy": [
           {
-            "required": true,
-            "dependedOnBy": "device_vendor_msft_bitlocker_removabledrivesconfigurebde_rdvallowbde_name"
+            "dependedOnBy": "device_vendor_msft_bitlocker_removabledrivesconfigurebde_rdvallowbde_name",
+            "required": true
           },
           {
-            "required": true,
-            "dependedOnBy": "device_vendor_msft_bitlocker_removabledrivesconfigurebde_rdvdisablebde_name"
+            "dependedOnBy": "device_vendor_msft_bitlocker_removabledrivesconfigurebde_rdvdisablebde_name",
+            "required": true
           }
         ],
-        "description": null,
-        "dependentOn": [],
-        "name": "Enabled",
-        "optionValue": {
-          "value": 1,
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Enabled"
+        "itemId": "device_vendor_msft_bitlocker_removabledrivesconfigurebde_1"
       }
     ],
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/windows/client-management/mdm/BitLocker-csp/"
-    ],
-    "riskLevel": "low",
-    "categoryId": "8e6b8d0c-faf6-41e6-8e31-4389a5470caf",
-    "uxBehavior": "toggle",
-    "defaultOptionId": "device_vendor_msft_bitlocker_removabledrivesconfigurebde_0",
-    "accessTypes": "add,delete,get,replace",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_bitlocker_removabledrivesconfigurebde"
-  },
-  {
-    "description": "This policy setting allows you to configure the encryption type used by BitLocker Drive Encryption. This policy setting is applied when you turn on BitLocker. Changing the encryption type has no effect if the drive is already encrypted or if encryption is in progress. Choose full encryption to require that the entire drive be encrypted when BitLocker is turned on. Choose used space only encryption to require that only the portion of the drive used to store data is encrypted when BitLocker is turned on.\r\n\r\nIf you enable this policy setting the encryption type that BitLocker will use to encrypt drives is defined by this policy and the encryption type option will not be presented in the BitLocker setup wizard.\r\n\r\nIf you disable or do not configure this policy setting, the BitLocker setup wizard will ask the user to select the encryption type before turning on BitLocker.\r\n\r\n      \n ",
-    "displayName": "Enforce drive encryption type on removable data drives",
-    "rootDefinitionId": "device_vendor_msft_bitlocker_removabledrivesconfigurebde",
-    "baseUri": "./Device/Vendor/MSFT/BitLocker",
-    "referredSettingInformationList": [],
     "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": 1
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 1
     },
-    "keywords": [
-      "RDVEncryptionType_Name",
-      "Enforce drive encryption type on removable data drives",
-      "\\Windows Components\\BitLocker Drive Encryption\\Removable Data Drives",
-      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Removable Data Drives",
-      "Removable Data Drives"
-    ],
-    "helpText": "",
-    "applicability": {
-      "windowsSkus": [],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "5.0",
-      "technologies": "mdm",
-      "description": null,
-      "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
-      "requiredAzureAdTrustType": "none",
-      "platform": "windows10",
-      "minimumSupportedVersion": "10.0.19041.1202"
-    },
-    "version": "639211570152152130",
-    "offsetUri": "/RemovableDrivesEncryptionType",
-    "name": "RDVEncryptionType_Name",
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
     "visibility": "settingsCatalog,template",
-    "options": [
-      {
-        "itemId": "device_vendor_msft_bitlocker_removabledrivesencryptiontype_0",
-        "dependedOnBy": [],
-        "description": null,
-        "dependentOn": [
-          {
-            "dependentOn": "device_vendor_msft_bitlocker_removabledrivesconfigurebde_rdvallowbde_name_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_removabledrivesconfigurebde_rdvallowbde_name"
-          }
-        ],
-        "name": "Disabled",
-        "optionValue": {
-          "value": 0,
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Disabled"
-      },
-      {
-        "itemId": "device_vendor_msft_bitlocker_removabledrivesencryptiontype_1",
-        "dependedOnBy": [
-          {
-            "required": true,
-            "dependedOnBy": "device_vendor_msft_bitlocker_removabledrivesencryptiontype_rdvencryptiontypedropdown_name"
-          }
-        ],
-        "description": null,
-        "dependentOn": [
-          {
-            "dependentOn": "device_vendor_msft_bitlocker_removabledrivesconfigurebde_rdvallowbde_name_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_removabledrivesconfigurebde_rdvallowbde_name"
-          }
-        ],
-        "name": "Enabled",
-        "optionValue": {
-          "value": 1,
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Enabled"
-      }
-    ],
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/windows/client-management/mdm/BitLocker-csp/"
-    ],
-    "riskLevel": "low",
-    "categoryId": "8e6b8d0c-faf6-41e6-8e31-4389a5470caf",
-    "uxBehavior": "toggle",
-    "defaultOptionId": "device_vendor_msft_bitlocker_removabledrivesencryptiontype_0",
-    "accessTypes": "add,delete,get,replace",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_bitlocker_removabledrivesencryptiontype"
-  },
-  {
-    "description": "",
-    "displayName": "Allow users to apply BitLocker protection on removable data drives",
-    "rootDefinitionId": "device_vendor_msft_bitlocker_removabledrivesconfigurebde",
-    "baseUri": "./Device/Vendor/MSFT/BitLocker",
-    "referredSettingInformationList": [],
-    "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": null
-    },
     "keywords": [
       "RDVConfigureBDE",
       "Control use of BitLocker on removable drives",
@@ -654,89 +530,91 @@ If you disable or do not configure this policy setting, the BitLocker setup wiza
       "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Removable Data Drives",
       "Removable Data Drives"
     ],
+    "infoUrls": [
+      "https://docs.microsoft.com/windows/client-management/mdm/BitLocker-csp/"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "8e6b8d0c-faf6-41e6-8e31-4389a5470caf",
+    "version": "639217359099772352",
+    "accessTypes": "add,delete,get,replace",
+    "displayName": "Control use of BitLocker on removable drives",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/BitLocker",
     "helpText": "",
+    "description": "This policy setting controls the use of BitLocker on removable data drives. This policy setting is applied when you turn on BitLocker.\r\n\r\nWhen this policy setting is enabled you can select property settings that control how users can configure BitLocker. Choose \"Allow users to apply BitLocker protection on removable data drives\" to permit the user to run the BitLocker setup wizard on a removable data drive. Choose \"Allow users to suspend and decrypt BitLocker on removable data drives\" to permit the user to remove BitLocker Drive encryption from the drive or suspend the encryption while maintenance is performed. Consult the BitLocker Drive Encryption Deployment Guide on Microsoft TechNet for more information on suspending BitLocker protection.\r\n\r\nIf you do not configure this policy setting, users can use BitLocker on removable disk drives.\r\n\r\nIf you disable this policy setting, users cannot use BitLocker on removable disk drives.\r\n\r\n      \n ",
+    "rootDefinitionId": "device_vendor_msft_bitlocker_removabledrivesconfigurebde",
+    "name": "RDVConfigureBDE"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_bitlocker_removabledrivesencryptiontype_0",
     "applicability": {
-      "windowsSkus": [],
+      "minimumSupportedVersion": "10.0.19041.1202",
       "maximumSupportedVersion": null,
       "configurationServiceProviderVersion": "5.0",
       "technologies": "mdm",
-      "description": null,
-      "deviceMode": "none",
-      "requiresAzureAd": false,
       "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
+      "windowsSkus": [],
+      "deviceMode": "none",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.19041.1202"
+      "description": null
     },
-    "version": "639211570152152130",
-    "offsetUri": "/RemovableDrivesConfigureBDE",
-    "name": "RDVAllowBDE_Name",
-    "visibility": "settingsCatalog,template",
+    "uxBehavior": "toggle",
+    "offsetUri": "/RemovableDrivesEncryptionType",
+    "id": "device_vendor_msft_bitlocker_removabledrivesencryptiontype",
+    "riskLevel": "low",
     "options": [
       {
-        "itemId": "device_vendor_msft_bitlocker_removabledrivesconfigurebde_rdvallowbde_name_0",
-        "dependedOnBy": [],
+        "displayName": "Disabled",
         "description": null,
+        "name": "Disabled",
         "dependentOn": [
           {
-            "dependentOn": "device_vendor_msft_bitlocker_removabledrivesconfigurebde_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_removabledrivesconfigurebde"
+            "parentSettingId": "device_vendor_msft_bitlocker_removabledrivesconfigurebde_rdvallowbde_name",
+            "dependentOn": "device_vendor_msft_bitlocker_removabledrivesconfigurebde_rdvallowbde_name_1"
           }
         ],
-        "name": "False",
         "optionValue": {
           "value": 0,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "False"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_removabledrivesencryptiontype_0"
       },
       {
-        "itemId": "device_vendor_msft_bitlocker_removabledrivesconfigurebde_rdvallowbde_name_1",
-        "dependedOnBy": [
-          {
-            "required": false,
-            "dependedOnBy": "device_vendor_msft_bitlocker_removabledrivesencryptiontype"
-          }
-        ],
+        "displayName": "Enabled",
         "description": null,
+        "name": "Enabled",
         "dependentOn": [
           {
-            "dependentOn": "device_vendor_msft_bitlocker_removabledrivesconfigurebde_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_removabledrivesconfigurebde"
+            "parentSettingId": "device_vendor_msft_bitlocker_removabledrivesconfigurebde_rdvallowbde_name",
+            "dependentOn": "device_vendor_msft_bitlocker_removabledrivesconfigurebde_rdvallowbde_name_1"
           }
         ],
-        "name": "True",
         "optionValue": {
           "value": 1,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "True"
+        "dependedOnBy": [
+          {
+            "dependedOnBy": "device_vendor_msft_bitlocker_removabledrivesencryptiontype_rdvencryptiontypedropdown_name",
+            "required": true
+          }
+        ],
+        "itemId": "device_vendor_msft_bitlocker_removabledrivesencryptiontype_1"
       }
     ],
-    "settingUsage": "configuration",
-    "infoUrls": [],
-    "riskLevel": "low",
-    "categoryId": "8e6b8d0c-faf6-41e6-8e31-4389a5470caf",
-    "uxBehavior": "toggle",
-    "defaultOptionId": "device_vendor_msft_bitlocker_removabledrivesconfigurebde_rdvallowbde_name_1",
-    "accessTypes": "none",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_bitlocker_removabledrivesconfigurebde_rdvallowbde_name"
-  },
-  {
-    "description": "",
-    "displayName": "Select the encryption type:",
-    "rootDefinitionId": "device_vendor_msft_bitlocker_removabledrivesconfigurebde",
-    "baseUri": "./Device/Vendor/MSFT/BitLocker",
-    "referredSettingInformationList": [],
     "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": null
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 1
     },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
     "keywords": [
       "RDVEncryptionType_Name",
       "Enforce drive encryption type on removable data drives",
@@ -744,103 +622,280 @@ If you disable or do not configure this policy setting, the BitLocker setup wiza
       "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Removable Data Drives",
       "Removable Data Drives"
     ],
+    "infoUrls": [
+      "https://docs.microsoft.com/windows/client-management/mdm/BitLocker-csp/"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "8e6b8d0c-faf6-41e6-8e31-4389a5470caf",
+    "version": "639217359099772352",
+    "accessTypes": "add,delete,get,replace",
+    "displayName": "Enforce drive encryption type on removable data drives",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/BitLocker",
     "helpText": "",
+    "description": "This policy setting allows you to configure the encryption type used by BitLocker Drive Encryption. This policy setting is applied when you turn on BitLocker. Changing the encryption type has no effect if the drive is already encrypted or if encryption is in progress. Choose full encryption to require that the entire drive be encrypted when BitLocker is turned on. Choose used space only encryption to require that only the portion of the drive used to store data is encrypted when BitLocker is turned on.\r\n\r\nIf you enable this policy setting the encryption type that BitLocker will use to encrypt drives is defined by this policy and the encryption type option will not be presented in the BitLocker setup wizard.\r\n\r\nIf you disable or do not configure this policy setting, the BitLocker setup wizard will ask the user to select the encryption type before turning on BitLocker.\r\n\r\n      \n ",
+    "rootDefinitionId": "device_vendor_msft_bitlocker_removabledrivesconfigurebde",
+    "name": "RDVEncryptionType_Name"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_bitlocker_removabledrivesconfigurebde_rdvallowbde_name_1",
     "applicability": {
-      "windowsSkus": [],
+      "minimumSupportedVersion": "10.0.19041.1202",
       "maximumSupportedVersion": null,
       "configurationServiceProviderVersion": "5.0",
       "technologies": "mdm",
-      "description": null,
-      "deviceMode": "none",
-      "requiresAzureAd": false,
       "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
+      "windowsSkus": [],
+      "deviceMode": "none",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.19041.1202"
+      "description": null
     },
-    "version": "639211570152152130",
-    "offsetUri": "/RemovableDrivesEncryptionType",
-    "name": "RDVEncryptionTypeDropDown_Name",
-    "visibility": "settingsCatalog,template",
+    "uxBehavior": "toggle",
+    "offsetUri": "/RemovableDrivesConfigureBDE",
+    "id": "device_vendor_msft_bitlocker_removabledrivesconfigurebde_rdvallowbde_name",
+    "riskLevel": "low",
     "options": [
       {
-        "itemId": "device_vendor_msft_bitlocker_removabledrivesencryptiontype_rdvencryptiontypedropdown_name_0",
-        "dependedOnBy": [],
+        "displayName": "False",
         "description": null,
+        "name": "False",
         "dependentOn": [
           {
-            "dependentOn": "device_vendor_msft_bitlocker_removabledrivesencryptiontype_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_removabledrivesencryptiontype"
+            "parentSettingId": "device_vendor_msft_bitlocker_removabledrivesconfigurebde",
+            "dependentOn": "device_vendor_msft_bitlocker_removabledrivesconfigurebde_1"
           }
         ],
+        "optionValue": {
+          "value": 0,
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_removabledrivesconfigurebde_rdvallowbde_name_0"
+      },
+      {
+        "displayName": "True",
+        "description": null,
+        "name": "True",
+        "dependentOn": [
+          {
+            "parentSettingId": "device_vendor_msft_bitlocker_removabledrivesconfigurebde",
+            "dependentOn": "device_vendor_msft_bitlocker_removabledrivesconfigurebde_1"
+          }
+        ],
+        "optionValue": {
+          "value": 1,
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [
+          {
+            "dependedOnBy": "device_vendor_msft_bitlocker_removabledrivesencryptiontype",
+            "required": false
+          }
+        ],
+        "itemId": "device_vendor_msft_bitlocker_removabledrivesconfigurebde_rdvallowbde_name_1"
+      }
+    ],
+    "occurrence": {
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 1
+    },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
+    "keywords": [
+      "RDVConfigureBDE",
+      "Control use of BitLocker on removable drives",
+      "\\Windows Components\\BitLocker Drive Encryption\\Removable Data Drives",
+      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Removable Data Drives",
+      "Removable Data Drives"
+    ],
+    "infoUrls": [],
+    "referredSettingInformationList": [],
+    "categoryId": "8e6b8d0c-faf6-41e6-8e31-4389a5470caf",
+    "version": "639217359099772352",
+    "accessTypes": "none",
+    "displayName": "Allow users to apply BitLocker protection on removable data drives",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/BitLocker",
+    "helpText": "",
+    "description": "",
+    "rootDefinitionId": "device_vendor_msft_bitlocker_removabledrivesconfigurebde",
+    "name": "RDVAllowBDE_Name"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_bitlocker_removabledrivesencryptiontype_rdvencryptiontypedropdown_name_0",
+    "applicability": {
+      "minimumSupportedVersion": "10.0.19041.1202",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "5.0",
+      "technologies": "mdm",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
+      "windowsSkus": [],
+      "deviceMode": "none",
+      "requiredAzureAdTrustType": "none",
+      "platform": "windows10",
+      "description": null
+    },
+    "uxBehavior": "default",
+    "offsetUri": "/RemovableDrivesEncryptionType",
+    "id": "device_vendor_msft_bitlocker_removabledrivesencryptiontype_rdvencryptiontypedropdown_name",
+    "riskLevel": "low",
+    "options": [
+      {
+        "displayName": "Allow user to choose (default)",
+        "description": null,
         "name": "Allow user to choose (default)",
+        "dependentOn": [
+          {
+            "parentSettingId": "device_vendor_msft_bitlocker_removabledrivesencryptiontype",
+            "dependentOn": "device_vendor_msft_bitlocker_removabledrivesencryptiontype_1"
+          }
+        ],
         "optionValue": {
           "value": "0",
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
         },
         "helpText": null,
-        "displayName": "Allow user to choose (default)"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_removabledrivesencryptiontype_rdvencryptiontypedropdown_name_0"
       },
       {
-        "itemId": "device_vendor_msft_bitlocker_removabledrivesencryptiontype_rdvencryptiontypedropdown_name_1",
-        "dependedOnBy": [],
+        "displayName": "Full encryption",
         "description": null,
+        "name": "Full encryption",
         "dependentOn": [
           {
-            "dependentOn": "device_vendor_msft_bitlocker_removabledrivesencryptiontype_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_removabledrivesencryptiontype"
+            "parentSettingId": "device_vendor_msft_bitlocker_removabledrivesencryptiontype",
+            "dependentOn": "device_vendor_msft_bitlocker_removabledrivesencryptiontype_1"
           }
         ],
-        "name": "Full encryption",
         "optionValue": {
           "value": "1",
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
         },
         "helpText": null,
-        "displayName": "Full encryption"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_removabledrivesencryptiontype_rdvencryptiontypedropdown_name_1"
       },
       {
-        "itemId": "device_vendor_msft_bitlocker_removabledrivesencryptiontype_rdvencryptiontypedropdown_name_2",
-        "dependedOnBy": [],
+        "displayName": "Used Space Only encryption",
         "description": null,
+        "name": "Used Space Only encryption",
         "dependentOn": [
           {
-            "dependentOn": "device_vendor_msft_bitlocker_removabledrivesencryptiontype_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_removabledrivesencryptiontype"
+            "parentSettingId": "device_vendor_msft_bitlocker_removabledrivesencryptiontype",
+            "dependentOn": "device_vendor_msft_bitlocker_removabledrivesencryptiontype_1"
           }
         ],
-        "name": "Used Space Only encryption",
         "optionValue": {
           "value": "2",
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
         },
         "helpText": null,
-        "displayName": "Used Space Only encryption"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_removabledrivesencryptiontype_rdvencryptiontypedropdown_name_2"
       }
     ],
-    "settingUsage": "configuration",
-    "infoUrls": [],
-    "riskLevel": "low",
-    "categoryId": "8e6b8d0c-faf6-41e6-8e31-4389a5470caf",
-    "uxBehavior": "default",
-    "defaultOptionId": "device_vendor_msft_bitlocker_removabledrivesencryptiontype_rdvencryptiontypedropdown_name_0",
-    "accessTypes": "none",
+    "occurrence": {
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 1
+    },
     "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_bitlocker_removabledrivesencryptiontype_rdvencryptiontypedropdown_name"
+    "visibility": "settingsCatalog,template",
+    "keywords": [
+      "RDVEncryptionType_Name",
+      "Enforce drive encryption type on removable data drives",
+      "\\Windows Components\\BitLocker Drive Encryption\\Removable Data Drives",
+      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Removable Data Drives",
+      "Removable Data Drives"
+    ],
+    "infoUrls": [],
+    "referredSettingInformationList": [],
+    "categoryId": "8e6b8d0c-faf6-41e6-8e31-4389a5470caf",
+    "version": "639217359099772352",
+    "accessTypes": "none",
+    "displayName": "Select the encryption type:",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/BitLocker",
+    "helpText": "",
+    "description": "",
+    "rootDefinitionId": "device_vendor_msft_bitlocker_removabledrivesconfigurebde",
+    "name": "RDVEncryptionTypeDropDown_Name"
   },
   {
-    "description": "",
-    "displayName": "Allow users to suspend and decrypt BitLocker protection on removable data drives",
-    "rootDefinitionId": "device_vendor_msft_bitlocker_removabledrivesconfigurebde",
-    "baseUri": "./Device/Vendor/MSFT/BitLocker",
-    "referredSettingInformationList": [],
-    "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": null
+    "defaultOptionId": "device_vendor_msft_bitlocker_removabledrivesconfigurebde_rdvdisablebde_name_1",
+    "applicability": {
+      "minimumSupportedVersion": "10.0.19041.1202",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "5.0",
+      "technologies": "mdm",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
+      "windowsSkus": [],
+      "deviceMode": "none",
+      "requiredAzureAdTrustType": "none",
+      "platform": "windows10",
+      "description": null
     },
+    "uxBehavior": "toggle",
+    "offsetUri": "/RemovableDrivesConfigureBDE",
+    "id": "device_vendor_msft_bitlocker_removabledrivesconfigurebde_rdvdisablebde_name",
+    "riskLevel": "low",
+    "options": [
+      {
+        "displayName": "False",
+        "description": null,
+        "name": "False",
+        "dependentOn": [
+          {
+            "parentSettingId": "device_vendor_msft_bitlocker_removabledrivesconfigurebde",
+            "dependentOn": "device_vendor_msft_bitlocker_removabledrivesconfigurebde_1"
+          }
+        ],
+        "optionValue": {
+          "value": 0,
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_removabledrivesconfigurebde_rdvdisablebde_name_0"
+      },
+      {
+        "displayName": "True",
+        "description": null,
+        "name": "True",
+        "dependentOn": [
+          {
+            "parentSettingId": "device_vendor_msft_bitlocker_removabledrivesconfigurebde",
+            "dependentOn": "device_vendor_msft_bitlocker_removabledrivesconfigurebde_1"
+          }
+        ],
+        "optionValue": {
+          "value": 1,
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_removabledrivesconfigurebde_rdvdisablebde_name_1"
+      }
+    ],
+    "occurrence": {
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 1
+    },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
     "keywords": [
       "RDVConfigureBDE",
       "Control use of BitLocker on removable drives",
@@ -848,173 +903,111 @@ If you disable or do not configure this policy setting, the BitLocker setup wiza
       "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Removable Data Drives",
       "Removable Data Drives"
     ],
+    "infoUrls": [],
+    "referredSettingInformationList": [],
+    "categoryId": "8e6b8d0c-faf6-41e6-8e31-4389a5470caf",
+    "version": "639217359099772352",
+    "accessTypes": "none",
+    "displayName": "Allow users to suspend and decrypt BitLocker protection on removable data drives",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/BitLocker",
     "helpText": "",
+    "description": "",
+    "rootDefinitionId": "device_vendor_msft_bitlocker_removabledrivesconfigurebde",
+    "name": "RDVDisableBDE_Name"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_bitlocker_requiredeviceencryption_0",
     "applicability": {
-      "windowsSkus": [],
+      "minimumSupportedVersion": "10.0.15063",
       "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "5.0",
+      "configurationServiceProviderVersion": "1.0",
       "technologies": "mdm",
-      "description": null,
-      "deviceMode": "none",
-      "requiresAzureAd": false,
       "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
+      "windowsSkus": [
+        "windowsEnterprise",
+        "windowsProfessional",
+        "windowsEducation",
+        "windowsMultiSession",
+        "iotEnterprise",
+        "windowsCloudN",
+        "windows11SE",
+        "iotEnterpriseSEval"
+      ],
+      "deviceMode": "none",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.19041.1202"
+      "description": null
     },
-    "version": "639211570152152130",
-    "offsetUri": "/RemovableDrivesConfigureBDE",
-    "name": "RDVDisableBDE_Name",
-    "visibility": "settingsCatalog,template",
+    "uxBehavior": "toggle",
+    "offsetUri": "/RequireDeviceEncryption",
+    "id": "device_vendor_msft_bitlocker_requiredeviceencryption",
+    "riskLevel": "low",
     "options": [
       {
-        "itemId": "device_vendor_msft_bitlocker_removabledrivesconfigurebde_rdvdisablebde_name_0",
-        "dependedOnBy": [],
+        "displayName": "Disabled",
         "description": null,
-        "dependentOn": [
-          {
-            "dependentOn": "device_vendor_msft_bitlocker_removabledrivesconfigurebde_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_removabledrivesconfigurebde"
-          }
-        ],
-        "name": "False",
+        "name": "Disabled",
+        "dependentOn": [],
         "optionValue": {
           "value": 0,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "False"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_requiredeviceencryption_0"
       },
       {
-        "itemId": "device_vendor_msft_bitlocker_removabledrivesconfigurebde_rdvdisablebde_name_1",
-        "dependedOnBy": [],
+        "displayName": "Enabled",
         "description": null,
-        "dependentOn": [
-          {
-            "dependentOn": "device_vendor_msft_bitlocker_removabledrivesconfigurebde_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_removabledrivesconfigurebde"
-          }
-        ],
-        "name": "True",
+        "name": "Enabled",
+        "dependentOn": [],
         "optionValue": {
           "value": 1,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "True"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_requiredeviceencryption_1"
       }
     ],
-    "settingUsage": "configuration",
-    "infoUrls": [],
-    "riskLevel": "low",
-    "categoryId": "8e6b8d0c-faf6-41e6-8e31-4389a5470caf",
-    "uxBehavior": "toggle",
-    "defaultOptionId": "device_vendor_msft_bitlocker_removabledrivesconfigurebde_rdvdisablebde_name_1",
-    "accessTypes": "none",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_bitlocker_removabledrivesconfigurebde_rdvdisablebde_name"
-  },
-  {
-    "description": "Allows the Admin to require encryption to be turned on using BitLocker\\Device Encryption.\n                         The format is integer.\n                         Sample value for this node to enable this policy:\n                         1\n\n                         Disabling the policy will not turn off the encryption on the system drive. But will stop prompting the user to turn it on.\n                         If you want to disable this policy use the following SyncML:\n                         101./Device/Vendor/MSFT/BitLocker/RequireDeviceEncryptionint0",
-    "displayName": "Require Device Encryption",
-    "rootDefinitionId": "device_vendor_msft_bitlocker_requiredeviceencryption",
-    "baseUri": "./Device/Vendor/MSFT/BitLocker",
-    "referredSettingInformationList": [],
     "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": 1
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
     },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
     "keywords": [
       "Require Device Encryption",
       "BitLocker"
     ],
-    "helpText": "",
-    "applicability": {
-      "windowsSkus": [
-        "windowsEnterprise",
-        "windowsProfessional",
-        "windowsEducation",
-        "windowsMultiSession",
-        "iotEnterprise",
-        "windowsCloudN",
-        "windows11SE",
-        "iotEnterpriseSEval"
-      ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "1.0",
-      "technologies": "mdm",
-      "description": null,
-      "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
-      "requiredAzureAdTrustType": "none",
-      "platform": "windows10",
-      "minimumSupportedVersion": "10.0.15063"
-    },
-    "version": "639211570152152130",
-    "offsetUri": "/RequireDeviceEncryption",
-    "name": "RequireDeviceEncryption",
-    "visibility": "settingsCatalog,template",
-    "options": [
-      {
-        "itemId": "device_vendor_msft_bitlocker_requiredeviceencryption_0",
-        "dependedOnBy": [],
-        "description": null,
-        "dependentOn": [],
-        "name": "Disabled",
-        "optionValue": {
-          "value": 0,
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Disabled"
-      },
-      {
-        "itemId": "device_vendor_msft_bitlocker_requiredeviceencryption_1",
-        "dependedOnBy": [],
-        "description": null,
-        "dependentOn": [],
-        "name": "Enabled",
-        "optionValue": {
-          "value": 1,
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Enabled"
-      }
-    ],
-    "settingUsage": "configuration",
     "infoUrls": [
       "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp"
     ],
-    "riskLevel": "low",
+    "referredSettingInformationList": [],
     "categoryId": "0a1347d2-90c0-407a-baa0-e4859260532a",
-    "uxBehavior": "toggle",
-    "defaultOptionId": "device_vendor_msft_bitlocker_requiredeviceencryption_0",
+    "version": "639217359099772352",
     "accessTypes": "add,delete,get,replace",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_bitlocker_requiredeviceencryption"
+    "displayName": "Require Device Encryption",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/BitLocker",
+    "helpText": "",
+    "description": "Allows the Admin to require encryption to be turned on using BitLocker\\Device Encryption.\n                         The format is integer.\n                         Sample value for this node to enable this policy:\n                         1\n\n                         Disabling the policy will not turn off the encryption on the system drive. But will stop prompting the user to turn it on.\n                         If you want to disable this policy use the following SyncML:\n                         101./Device/Vendor/MSFT/BitLocker/RequireDeviceEncryptionint0",
+    "rootDefinitionId": "device_vendor_msft_bitlocker_requiredeviceencryption",
+    "name": "RequireDeviceEncryption"
   },
   {
-    "description": " Allows Admin to configure Numeric Recovery Password Rotation upon use for OS and fixed drives on Entra ID and Hybrid domain joined devices.\n                          When not configured, Rotation is turned on by default for Entra ID only and off on Hybrid. The Policy will be effective only when \n                          Active Directory back up for recovery password is configured to required.\n                          For OS drive: Turn on \"Do not enable Bitlocker until recovery information is stored to AD DS for operating system drives\"\n                          For Fixed drives: Turn on \"Do not enable Bitlocker until recovery information is stored to AD DS for fixed data drives\"\n                       \n                          Supported Values: 0 - Numeric Recovery Passwords rotation OFF.\n                                            1 - Numeric Recovery Passwords Rotation upon use ON for Entra ID joined devices. Default value\n                                            2 - Numeric Recovery Passwords Rotation upon use ON for both Entra ID and Hybrid devices\n                         \n                         If you want to disable this policy use the following SyncML:\n \n                         112./Device/Vendor/MSFT/BitLocker/ConfigureRecoveryPasswordRotationint0",
-    "displayName": "Configure Recovery Password Rotation",
-    "rootDefinitionId": "device_vendor_msft_bitlocker_configurerecoverypasswordrotation",
-    "baseUri": "./Device/Vendor/MSFT/BitLocker",
-    "referredSettingInformationList": [],
-    "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": 1
-    },
-    "keywords": [
-      "Configure Recovery Password Rotation",
-      "BitLocker"
-    ],
-    "helpText": "",
+    "defaultOptionId": "device_vendor_msft_bitlocker_configurerecoverypasswordrotation_0",
     "applicability": {
+      "minimumSupportedVersion": "10.0.18363",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "5.0",
+      "technologies": "mdm",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
       "windowsSkus": [
         "windowsEnterprise",
         "windowsProfessional",
@@ -1025,2739 +1018,2722 @@ If you disable or do not configure this policy setting, the BitLocker setup wiza
         "windows11SE",
         "iotEnterpriseSEval"
       ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "5.0",
-      "technologies": "mdm",
-      "description": null,
       "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.18363"
+      "description": null
     },
-    "version": "639211570152152130",
+    "uxBehavior": "default",
     "offsetUri": "/ConfigureRecoveryPasswordRotation",
-    "name": "ConfigureRecoveryPasswordRotation",
-    "visibility": "settingsCatalog,template",
+    "id": "device_vendor_msft_bitlocker_configurerecoverypasswordrotation",
+    "riskLevel": "low",
     "options": [
       {
-        "itemId": "device_vendor_msft_bitlocker_configurerecoverypasswordrotation_0",
-        "dependedOnBy": [],
+        "displayName": "Refresh off (default)",
         "description": "Refresh off (default)",
-        "dependentOn": [],
         "name": "Refresh off (default)",
+        "dependentOn": [],
         "optionValue": {
           "value": 0,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Refresh off (default)"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_configurerecoverypasswordrotation_0"
       },
       {
-        "itemId": "device_vendor_msft_bitlocker_configurerecoverypasswordrotation_1",
-        "dependedOnBy": [],
+        "displayName": "Refresh on for Entra ID-joined devices",
         "description": "Refresh on for Entra ID-joined devices",
-        "dependentOn": [],
         "name": "Refresh on for Entra ID-joined devices",
+        "dependentOn": [],
         "optionValue": {
           "value": 1,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Refresh on for Entra ID-joined devices"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_configurerecoverypasswordrotation_1"
       },
       {
-        "itemId": "device_vendor_msft_bitlocker_configurerecoverypasswordrotation_2",
-        "dependedOnBy": [],
+        "displayName": "Refresh on for both Entra ID-joined and hybrid-joined devices",
         "description": "Refresh on for both Entra ID-joined and hybrid-joined devices",
-        "dependentOn": [],
         "name": "Refresh on for both Entra ID-joined and hybrid-joined devices",
+        "dependentOn": [],
         "optionValue": {
           "value": 2,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Refresh on for both Entra ID-joined and hybrid-joined devices"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_configurerecoverypasswordrotation_2"
       }
     ],
-    "settingUsage": "configuration",
+    "occurrence": {
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
+    },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
+    "keywords": [
+      "Configure Recovery Password Rotation",
+      "BitLocker"
+    ],
     "infoUrls": [
       "https://docs.microsoft.com/windows/client-management/mdm/BitLocker-csp/"
     ],
-    "riskLevel": "low",
+    "referredSettingInformationList": [],
     "categoryId": "0a1347d2-90c0-407a-baa0-e4859260532a",
-    "uxBehavior": "default",
-    "defaultOptionId": "device_vendor_msft_bitlocker_configurerecoverypasswordrotation_0",
+    "version": "639217359099772352",
     "accessTypes": "add,delete,get,replace",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_bitlocker_configurerecoverypasswordrotation"
+    "displayName": "Configure Recovery Password Rotation",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/BitLocker",
+    "helpText": "",
+    "description": " Allows Admin to configure Numeric Recovery Password Rotation upon use for OS and fixed drives on Entra ID and Hybrid domain joined devices.\n                          When not configured, Rotation is turned on by default for Entra ID only and off on Hybrid. The Policy will be effective only when \n                          Active Directory back up for recovery password is configured to required.\n                          For OS drive: Turn on \"Do not enable Bitlocker until recovery information is stored to AD DS for operating system drives\"\n                          For Fixed drives: Turn on \"Do not enable Bitlocker until recovery information is stored to AD DS for fixed data drives\"\n                       \n                          Supported Values: 0 - Numeric Recovery Passwords rotation OFF.\n                                            1 - Numeric Recovery Passwords Rotation upon use ON for Entra ID joined devices. Default value\n                                            2 - Numeric Recovery Passwords Rotation upon use ON for both Entra ID and Hybrid devices\n                         \n                         If you want to disable this policy use the following SyncML:\n \n                         112./Device/Vendor/MSFT/BitLocker/ConfigureRecoveryPasswordRotationint0",
+    "rootDefinitionId": "device_vendor_msft_bitlocker_configurerecoverypasswordrotation",
+    "name": "ConfigureRecoveryPasswordRotation"
   },
   {
-    "description": "",
-    "displayName": "Select the encryption method for operating system drives:",
-    "rootDefinitionId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype",
-    "baseUri": "./Device/Vendor/MSFT/BitLocker",
-    "referredSettingInformationList": [],
-    "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": null
-    },
-    "keywords": [
-      "EncryptionMethodWithXts_Name",
-      "Choose drive encryption method and cipher strength (Windows 10 [Version 1511] and later)",
-      "\\Windows Components\\BitLocker Drive Encryption",
-      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption",
-      "BitLocker Drive Encryption"
-    ],
-    "helpText": "",
-    "applicability": {
-      "windowsSkus": [],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "1.0",
-      "technologies": "mdm",
-      "description": null,
-      "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
-      "requiredAzureAdTrustType": "none",
-      "platform": "windows10",
-      "minimumSupportedVersion": "10.0.15063"
-    },
-    "version": "639211570152152130",
-    "offsetUri": "/EncryptionMethodByDriveType",
-    "name": "EncryptionMethodWithXtsOsDropDown_Name",
-    "visibility": "settingsCatalog,template",
-    "options": [
-      {
-        "itemId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_encryptionmethodwithxtsosdropdown_name_3",
-        "dependedOnBy": [],
-        "description": null,
-        "dependentOn": [
-          {
-            "dependentOn": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype"
-          }
-        ],
-        "name": "AES-CBC 128-bit",
-        "optionValue": {
-          "value": "3",
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
-        },
-        "helpText": null,
-        "displayName": "AES-CBC 128-bit"
-      },
-      {
-        "itemId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_encryptionmethodwithxtsosdropdown_name_4",
-        "dependedOnBy": [],
-        "description": null,
-        "dependentOn": [
-          {
-            "dependentOn": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype"
-          }
-        ],
-        "name": "AES-CBC 256-bit",
-        "optionValue": {
-          "value": "4",
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
-        },
-        "helpText": null,
-        "displayName": "AES-CBC 256-bit"
-      },
-      {
-        "itemId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_encryptionmethodwithxtsosdropdown_name_6",
-        "dependedOnBy": [],
-        "description": null,
-        "dependentOn": [
-          {
-            "dependentOn": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype"
-          }
-        ],
-        "name": "XTS-AES 128-bit (default)",
-        "optionValue": {
-          "value": "6",
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
-        },
-        "helpText": null,
-        "displayName": "XTS-AES 128-bit (default)"
-      },
-      {
-        "itemId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_encryptionmethodwithxtsosdropdown_name_7",
-        "dependedOnBy": [],
-        "description": null,
-        "dependentOn": [
-          {
-            "dependentOn": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype"
-          }
-        ],
-        "name": "XTS-AES 256-bit",
-        "optionValue": {
-          "value": "7",
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
-        },
-        "helpText": null,
-        "displayName": "XTS-AES 256-bit"
-      }
-    ],
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp#encryptionmethodbydrivetype"
-    ],
-    "riskLevel": "low",
-    "categoryId": "0d37dddd-6575-485c-92dd-37a3c23edbf9",
-    "uxBehavior": "default",
     "defaultOptionId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_encryptionmethodwithxtsosdropdown_name_6",
-    "accessTypes": "none",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_encryptionmethodwithxtsosdropdown_name"
-  },
-  {
-    "description": "",
-    "displayName": "Select the encryption method for fixed data drives:",
-    "rootDefinitionId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype",
-    "baseUri": "./Device/Vendor/MSFT/BitLocker",
-    "referredSettingInformationList": [],
-    "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": null
-    },
-    "keywords": [
-      "EncryptionMethodWithXts_Name",
-      "Choose drive encryption method and cipher strength (Windows 10 [Version 1511] and later)",
-      "\\Windows Components\\BitLocker Drive Encryption",
-      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption",
-      "BitLocker Drive Encryption"
-    ],
-    "helpText": "",
     "applicability": {
-      "windowsSkus": [],
+      "minimumSupportedVersion": "10.0.15063",
       "maximumSupportedVersion": null,
       "configurationServiceProviderVersion": "1.0",
       "technologies": "mdm",
-      "description": null,
-      "deviceMode": "none",
-      "requiresAzureAd": false,
       "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
+      "windowsSkus": [],
+      "deviceMode": "none",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.15063"
+      "description": null
     },
-    "version": "639211570152152130",
+    "uxBehavior": "default",
     "offsetUri": "/EncryptionMethodByDriveType",
-    "name": "EncryptionMethodWithXtsFdvDropDown_Name",
-    "visibility": "settingsCatalog,template",
+    "id": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_encryptionmethodwithxtsosdropdown_name",
+    "riskLevel": "low",
     "options": [
       {
-        "itemId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_encryptionmethodwithxtsfdvdropdown_name_3",
-        "dependedOnBy": [],
+        "displayName": "AES-CBC 128-bit",
         "description": null,
-        "dependentOn": [
-          {
-            "dependentOn": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype"
-          }
-        ],
         "name": "AES-CBC 128-bit",
+        "dependentOn": [
+          {
+            "parentSettingId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype",
+            "dependentOn": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_1"
+          }
+        ],
         "optionValue": {
           "value": "3",
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
         },
         "helpText": null,
-        "displayName": "AES-CBC 128-bit"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_encryptionmethodwithxtsosdropdown_name_3"
       },
       {
-        "itemId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_encryptionmethodwithxtsfdvdropdown_name_4",
-        "dependedOnBy": [],
+        "displayName": "AES-CBC 256-bit",
         "description": null,
+        "name": "AES-CBC 256-bit",
         "dependentOn": [
           {
-            "dependentOn": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype"
+            "parentSettingId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype",
+            "dependentOn": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_1"
           }
         ],
-        "name": "AES-CBC 256-bit",
         "optionValue": {
           "value": "4",
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
         },
         "helpText": null,
-        "displayName": "AES-CBC 256-bit"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_encryptionmethodwithxtsosdropdown_name_4"
       },
       {
-        "itemId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_encryptionmethodwithxtsfdvdropdown_name_6",
-        "dependedOnBy": [],
+        "displayName": "XTS-AES 128-bit (default)",
         "description": null,
-        "dependentOn": [
-          {
-            "dependentOn": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype"
-          }
-        ],
         "name": "XTS-AES 128-bit (default)",
+        "dependentOn": [
+          {
+            "parentSettingId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype",
+            "dependentOn": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_1"
+          }
+        ],
         "optionValue": {
           "value": "6",
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
         },
         "helpText": null,
-        "displayName": "XTS-AES 128-bit (default)"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_encryptionmethodwithxtsosdropdown_name_6"
       },
       {
-        "itemId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_encryptionmethodwithxtsfdvdropdown_name_7",
-        "dependedOnBy": [],
+        "displayName": "XTS-AES 256-bit",
         "description": null,
+        "name": "XTS-AES 256-bit",
         "dependentOn": [
           {
-            "dependentOn": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype"
+            "parentSettingId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype",
+            "dependentOn": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_1"
           }
         ],
-        "name": "XTS-AES 256-bit",
         "optionValue": {
           "value": "7",
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
         },
         "helpText": null,
-        "displayName": "XTS-AES 256-bit"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_encryptionmethodwithxtsosdropdown_name_7"
       }
     ],
-    "settingUsage": "configuration",
+    "occurrence": {
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
+    },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
+    "keywords": [
+      "EncryptionMethodWithXts_Name",
+      "Choose drive encryption method and cipher strength (Windows 10 [Version 1511] and later)",
+      "\\Windows Components\\BitLocker Drive Encryption",
+      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption",
+      "BitLocker Drive Encryption"
+    ],
     "infoUrls": [
       "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp#encryptionmethodbydrivetype"
     ],
-    "riskLevel": "low",
+    "referredSettingInformationList": [],
     "categoryId": "0d37dddd-6575-485c-92dd-37a3c23edbf9",
-    "uxBehavior": "default",
-    "defaultOptionId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_encryptionmethodwithxtsfdvdropdown_name_6",
+    "version": "639217359099772352",
     "accessTypes": "none",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_encryptionmethodwithxtsfdvdropdown_name"
-  },
-  {
-    "description": "This policy setting allows you to configure the algorithm and cipher strength used by BitLocker Drive Encryption. This policy setting is applied when you turn on BitLocker. Changing the encryption method has no effect if the drive is already encrypted, or if encryption is in progress.\n\nIf you enable this policy setting you will be able to configure an encryption algorithm and key cipher strength for fixed data drives, operating system drives, and removable data drives individually. For fixed and operating system drives, we recommend that you use the XTS-AES algorithm. For removable drives, you should use AES-CBC 128-bit or AES-CBC 256-bit if the drive will be used in other devices that are not running Windows 10 (Version 1511).\n\nIf you disable or do not configure this policy setting, BitLocker will use AES with the same bit strength (128-bit or 256-bit) as the \"Choose drive encryption method and cipher strength (Windows Vista, Windows Server 2008, Windows 7)\" and \"Choose drive encryption method and cipher strength\" policy settings (in that order), if they are set. If none of the policies are set, BitLocker will use the default encryption method of XTS-AES 128-bit or the encryption method specified by the setup script.”\n\n      ",
-    "displayName": "Choose drive encryption method and cipher strength (Windows 10 [Version 1511] and later)",
-    "rootDefinitionId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype",
-    "baseUri": "./Device/Vendor/MSFT/BitLocker",
-    "referredSettingInformationList": [],
-    "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": 1
-    },
-    "keywords": [
-      "EncryptionMethodWithXts_Name",
-      "Choose drive encryption method and cipher strength (Windows 10 [Version 1511] and later)",
-      "\\Windows Components\\BitLocker Drive Encryption",
-      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption",
-      "BitLocker Drive Encryption"
-    ],
-    "helpText": "",
-    "applicability": {
-      "windowsSkus": [],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "1.0",
-      "technologies": "mdm",
-      "description": null,
-      "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
-      "requiredAzureAdTrustType": "none",
-      "platform": "windows10",
-      "minimumSupportedVersion": "10.0.15063"
-    },
-    "version": "639211570152152130",
-    "offsetUri": "/EncryptionMethodByDriveType",
-    "name": "EncryptionMethodWithXts_Name",
-    "visibility": "settingsCatalog,template",
-    "options": [
-      {
-        "itemId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_0",
-        "dependedOnBy": [],
-        "description": null,
-        "dependentOn": [],
-        "name": "Disabled",
-        "optionValue": {
-          "value": 0,
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Disabled"
-      },
-      {
-        "itemId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_1",
-        "dependedOnBy": [
-          {
-            "required": true,
-            "dependedOnBy": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_encryptionmethodwithxtsosdropdown_name"
-          },
-          {
-            "required": true,
-            "dependedOnBy": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_encryptionmethodwithxtsfdvdropdown_name"
-          },
-          {
-            "required": true,
-            "dependedOnBy": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_encryptionmethodwithxtsrdvdropdown_name"
-          }
-        ],
-        "description": null,
-        "dependentOn": [],
-        "name": "Enabled",
-        "optionValue": {
-          "value": 1,
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Enabled"
-      }
-    ],
+    "displayName": "Select the encryption method for operating system drives:",
     "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp#encryptionmethodbydrivetype"
-    ],
-    "riskLevel": "low",
-    "categoryId": "0d37dddd-6575-485c-92dd-37a3c23edbf9",
-    "uxBehavior": "toggle",
-    "defaultOptionId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_0",
-    "accessTypes": "add,delete,get,replace",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype"
+    "baseUri": "./Device/Vendor/MSFT/BitLocker",
+    "helpText": "",
+    "description": "",
+    "rootDefinitionId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype",
+    "name": "EncryptionMethodWithXtsOsDropDown_Name"
   },
   {
-    "description": "",
-    "displayName": "Select the encryption method for removable data drives:",
-    "rootDefinitionId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype",
-    "baseUri": "./Device/Vendor/MSFT/BitLocker",
-    "referredSettingInformationList": [],
-    "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": null
-    },
-    "keywords": [
-      "EncryptionMethodWithXts_Name",
-      "Choose drive encryption method and cipher strength (Windows 10 [Version 1511] and later)",
-      "\\Windows Components\\BitLocker Drive Encryption",
-      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption",
-      "BitLocker Drive Encryption"
-    ],
-    "helpText": "",
+    "defaultOptionId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_encryptionmethodwithxtsfdvdropdown_name_6",
     "applicability": {
-      "windowsSkus": [],
+      "minimumSupportedVersion": "10.0.15063",
       "maximumSupportedVersion": null,
       "configurationServiceProviderVersion": "1.0",
       "technologies": "mdm",
-      "description": null,
-      "deviceMode": "none",
-      "requiresAzureAd": false,
       "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
+      "windowsSkus": [],
+      "deviceMode": "none",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.15063"
+      "description": null
     },
-    "version": "639211570152152130",
+    "uxBehavior": "default",
     "offsetUri": "/EncryptionMethodByDriveType",
-    "name": "EncryptionMethodWithXtsRdvDropDown_Name",
-    "visibility": "settingsCatalog,template",
+    "id": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_encryptionmethodwithxtsfdvdropdown_name",
+    "riskLevel": "low",
     "options": [
       {
-        "itemId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_encryptionmethodwithxtsrdvdropdown_name_3",
-        "dependedOnBy": [],
+        "displayName": "AES-CBC 128-bit",
         "description": null,
+        "name": "AES-CBC 128-bit",
         "dependentOn": [
           {
-            "dependentOn": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype"
+            "parentSettingId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype",
+            "dependentOn": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_1"
           }
         ],
-        "name": "AES-CBC 128-bit  (default)",
         "optionValue": {
           "value": "3",
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
         },
         "helpText": null,
-        "displayName": "AES-CBC 128-bit  (default)"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_encryptionmethodwithxtsfdvdropdown_name_3"
       },
       {
-        "itemId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_encryptionmethodwithxtsrdvdropdown_name_4",
-        "dependedOnBy": [],
+        "displayName": "AES-CBC 256-bit",
         "description": null,
+        "name": "AES-CBC 256-bit",
         "dependentOn": [
           {
-            "dependentOn": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype"
+            "parentSettingId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype",
+            "dependentOn": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_1"
           }
         ],
-        "name": "AES-CBC 256-bit",
         "optionValue": {
           "value": "4",
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
         },
         "helpText": null,
-        "displayName": "AES-CBC 256-bit"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_encryptionmethodwithxtsfdvdropdown_name_4"
       },
       {
-        "itemId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_encryptionmethodwithxtsrdvdropdown_name_6",
-        "dependedOnBy": [],
+        "displayName": "XTS-AES 128-bit (default)",
         "description": null,
+        "name": "XTS-AES 128-bit (default)",
         "dependentOn": [
           {
-            "dependentOn": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype"
+            "parentSettingId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype",
+            "dependentOn": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_1"
           }
         ],
-        "name": "XTS-AES 128-bit",
         "optionValue": {
           "value": "6",
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
         },
         "helpText": null,
-        "displayName": "XTS-AES 128-bit"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_encryptionmethodwithxtsfdvdropdown_name_6"
       },
       {
-        "itemId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_encryptionmethodwithxtsrdvdropdown_name_7",
-        "dependedOnBy": [],
+        "displayName": "XTS-AES 256-bit",
         "description": null,
+        "name": "XTS-AES 256-bit",
         "dependentOn": [
           {
-            "dependentOn": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype"
+            "parentSettingId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype",
+            "dependentOn": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_1"
           }
         ],
-        "name": "XTS-AES 256-bit",
         "optionValue": {
           "value": "7",
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
         },
         "helpText": null,
-        "displayName": "XTS-AES 256-bit"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_encryptionmethodwithxtsfdvdropdown_name_7"
       }
     ],
-    "settingUsage": "configuration",
+    "occurrence": {
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
+    },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
+    "keywords": [
+      "EncryptionMethodWithXts_Name",
+      "Choose drive encryption method and cipher strength (Windows 10 [Version 1511] and later)",
+      "\\Windows Components\\BitLocker Drive Encryption",
+      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption",
+      "BitLocker Drive Encryption"
+    ],
     "infoUrls": [
       "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp#encryptionmethodbydrivetype"
     ],
-    "riskLevel": "low",
+    "referredSettingInformationList": [],
     "categoryId": "0d37dddd-6575-485c-92dd-37a3c23edbf9",
-    "uxBehavior": "default",
+    "version": "639217359099772352",
+    "accessTypes": "none",
+    "displayName": "Select the encryption method for fixed data drives:",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/BitLocker",
+    "helpText": "",
+    "description": "",
+    "rootDefinitionId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype",
+    "name": "EncryptionMethodWithXtsFdvDropDown_Name"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_0",
+    "applicability": {
+      "minimumSupportedVersion": "10.0.15063",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "1.0",
+      "technologies": "mdm",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
+      "windowsSkus": [],
+      "deviceMode": "none",
+      "requiredAzureAdTrustType": "none",
+      "platform": "windows10",
+      "description": null
+    },
+    "uxBehavior": "toggle",
+    "offsetUri": "/EncryptionMethodByDriveType",
+    "id": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype",
+    "riskLevel": "low",
+    "options": [
+      {
+        "displayName": "Disabled",
+        "description": null,
+        "name": "Disabled",
+        "dependentOn": [],
+        "optionValue": {
+          "value": 0,
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_0"
+      },
+      {
+        "displayName": "Enabled",
+        "description": null,
+        "name": "Enabled",
+        "dependentOn": [],
+        "optionValue": {
+          "value": 1,
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [
+          {
+            "dependedOnBy": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_encryptionmethodwithxtsosdropdown_name",
+            "required": true
+          },
+          {
+            "dependedOnBy": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_encryptionmethodwithxtsfdvdropdown_name",
+            "required": true
+          },
+          {
+            "dependedOnBy": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_encryptionmethodwithxtsrdvdropdown_name",
+            "required": true
+          }
+        ],
+        "itemId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_1"
+      }
+    ],
+    "occurrence": {
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
+    },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
+    "keywords": [
+      "EncryptionMethodWithXts_Name",
+      "Choose drive encryption method and cipher strength (Windows 10 [Version 1511] and later)",
+      "\\Windows Components\\BitLocker Drive Encryption",
+      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption",
+      "BitLocker Drive Encryption"
+    ],
+    "infoUrls": [
+      "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp#encryptionmethodbydrivetype"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "0d37dddd-6575-485c-92dd-37a3c23edbf9",
+    "version": "639217359099772352",
+    "accessTypes": "add,delete,get,replace",
+    "displayName": "Choose drive encryption method and cipher strength (Windows 10 [Version 1511] and later)",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/BitLocker",
+    "helpText": "",
+    "description": "This policy setting allows you to configure the algorithm and cipher strength used by BitLocker Drive Encryption. This policy setting is applied when you turn on BitLocker. Changing the encryption method has no effect if the drive is already encrypted, or if encryption is in progress.\n\nIf you enable this policy setting you will be able to configure an encryption algorithm and key cipher strength for fixed data drives, operating system drives, and removable data drives individually. For fixed and operating system drives, we recommend that you use the XTS-AES algorithm. For removable drives, you should use AES-CBC 128-bit or AES-CBC 256-bit if the drive will be used in other devices that are not running Windows 10 (Version 1511).\n\nIf you disable or do not configure this policy setting, BitLocker will use AES with the same bit strength (128-bit or 256-bit) as the \"Choose drive encryption method and cipher strength (Windows Vista, Windows Server 2008, Windows 7)\" and \"Choose drive encryption method and cipher strength\" policy settings (in that order), if they are set. If none of the policies are set, BitLocker will use the default encryption method of XTS-AES 128-bit or the encryption method specified by the setup script.”\n\n      ",
+    "rootDefinitionId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype",
+    "name": "EncryptionMethodWithXts_Name"
+  },
+  {
     "defaultOptionId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_encryptionmethodwithxtsrdvdropdown_name_3",
-    "accessTypes": "none",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_encryptionmethodwithxtsrdvdropdown_name"
-  },
-  {
-    "description": "",
-    "displayName": "BitLocker identification field:",
-    "rootDefinitionId": "device_vendor_msft_bitlocker_identificationfield",
-    "baseUri": "./Device/Vendor/MSFT/BitLocker",
-    "defaultValue": null,
-    "dependedOnBy": [],
-    "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": null
-    },
-    "keywords": [
-      "IdentificationField_Name",
-      "Provide the unique identifiers for your organization",
-      "\\Windows Components\\BitLocker Drive Encryption",
-      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption",
-      "BitLocker Drive Encryption"
-    ],
-    "helpText": "",
     "applicability": {
-      "windowsSkus": [],
+      "minimumSupportedVersion": "10.0.15063",
       "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "5.0",
+      "configurationServiceProviderVersion": "1.0",
       "technologies": "mdm",
-      "description": null,
-      "deviceMode": "none",
-      "requiresAzureAd": false,
       "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
+      "windowsSkus": [],
+      "deviceMode": "none",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.19041.1202"
+      "description": null
     },
-    "version": "639211570152152130",
-    "offsetUri": "/IdentificationField",
-    "name": "IdentificationField",
-    "visibility": "settingsCatalog,template",
-    "settingUsage": "configuration",
-    "infoUrls": [],
-    "riskLevel": "low",
-    "categoryId": "0d37dddd-6575-485c-92dd-37a3c23edbf9",
     "uxBehavior": "default",
-    "referredSettingInformationList": [],
-    "accessTypes": "none",
-    "valueDefinition": {
-      "inputValidationSchema": null,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValueDefinition",
-      "maximumLength": 260,
-      "minimumLength": 0,
-      "fileTypes": [],
-      "isSecret": false,
-      "format": "none"
-    },
-    "dependentOn": [
-      {
-        "dependentOn": "device_vendor_msft_bitlocker_identificationfield_1",
-        "parentSettingId": "device_vendor_msft_bitlocker_identificationfield"
-      }
-    ],
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationSimpleSettingDefinition",
-    "id": "device_vendor_msft_bitlocker_identificationfield_identificationfield"
-  },
-  {
-    "description": "This policy setting allows you to associate unique organizational identifiers to a new drive that is enabled with BitLocker. These identifiers are stored as the identification field and allowed identification field. The identification field allows you to associate a unique organizational identifier to BitLocker-protected drives. This identifier is automatically added to new BitLocker-protected drives and can be updated on existing BitLocker-protected drives using the manage-bde command-line tool. An identification field is required for management of certificate-based data recovery agents on BitLocker-protected drives and for potential updates to the BitLocker To Go Reader. BitLocker will only manage and update data recovery agents when the identification field on the drive matches the value configured in the identification field. In a similar manner, BitLocker will only update the BitLocker To Go Reader when the identification field on the drive matches the value configured for the identification field.\r\n\r\nThe allowed identification field is used in combination with the \"Deny write access to removable drives not protected by BitLocker\" policy setting to help control the use of removable drives in your organization. It is a comma separated list of identification fields from your organization or other external organizations.\r\n\r\nYou can configure the identification fields on existing drives by using manage-bde.exe.\r\n\r\nIf you enable this policy setting, you can configure the identification field on the BitLocker-protected drive and any allowed identification field used by your organization.\r\n\r\nWhen a BitLocker-protected drive is mounted on another BitLocker-enabled computer the identification field and allowed identification field will be used to determine whether the drive is from an outside organization.\r\n\r\nIf you disable or do not configure this policy setting, the identification field is not required.\r\n\r\nNote: Identification fields are required for management of certificate-based data recovery agents on BitLocker-protected drives. BitLocker will only manage and update certificate-based data recovery agents when the identification field is present on a drive and is identical to the value configured on the computer. The identification field can be any value of 260 characters or fewer.\r\n\r\n      \n ",
-    "displayName": "Provide the unique identifiers for your organization",
-    "rootDefinitionId": "device_vendor_msft_bitlocker_identificationfield",
-    "baseUri": "./Device/Vendor/MSFT/BitLocker",
-    "referredSettingInformationList": [],
-    "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": 1
-    },
-    "keywords": [
-      "IdentificationField_Name",
-      "Provide the unique identifiers for your organization",
-      "\\Windows Components\\BitLocker Drive Encryption",
-      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption",
-      "BitLocker Drive Encryption"
-    ],
-    "helpText": "",
-    "applicability": {
-      "windowsSkus": [],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "5.0",
-      "technologies": "mdm",
-      "description": null,
-      "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
-      "requiredAzureAdTrustType": "none",
-      "platform": "windows10",
-      "minimumSupportedVersion": "10.0.19041.1202"
-    },
-    "version": "639211570152152130",
-    "offsetUri": "/IdentificationField",
-    "name": "IdentificationField_Name",
-    "visibility": "settingsCatalog,template",
+    "offsetUri": "/EncryptionMethodByDriveType",
+    "id": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_encryptionmethodwithxtsrdvdropdown_name",
+    "riskLevel": "low",
     "options": [
       {
-        "itemId": "device_vendor_msft_bitlocker_identificationfield_0",
-        "dependedOnBy": [],
+        "displayName": "AES-CBC 128-bit  (default)",
         "description": null,
-        "dependentOn": [],
-        "name": "Disabled",
-        "optionValue": {
-          "value": 0,
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Disabled"
-      },
-      {
-        "itemId": "device_vendor_msft_bitlocker_identificationfield_1",
-        "dependedOnBy": [
-          {
-            "required": true,
-            "dependedOnBy": "device_vendor_msft_bitlocker_identificationfield_identificationfield"
-          },
-          {
-            "required": true,
-            "dependedOnBy": "device_vendor_msft_bitlocker_identificationfield_secidentificationfield"
-          }
-        ],
-        "description": null,
-        "dependentOn": [],
-        "name": "Enabled",
-        "optionValue": {
-          "value": 1,
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Enabled"
-      }
-    ],
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/windows/client-management/mdm/BitLocker-csp/"
-    ],
-    "riskLevel": "low",
-    "categoryId": "0d37dddd-6575-485c-92dd-37a3c23edbf9",
-    "uxBehavior": "toggle",
-    "defaultOptionId": "device_vendor_msft_bitlocker_identificationfield_0",
-    "accessTypes": "add,delete,get,replace",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_bitlocker_identificationfield"
-  },
-  {
-    "description": "",
-    "displayName": "Allowed BitLocker identification field:",
-    "rootDefinitionId": "device_vendor_msft_bitlocker_identificationfield",
-    "baseUri": "./Device/Vendor/MSFT/BitLocker",
-    "defaultValue": null,
-    "dependedOnBy": [],
-    "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": null
-    },
-    "keywords": [
-      "IdentificationField_Name",
-      "Provide the unique identifiers for your organization",
-      "\\Windows Components\\BitLocker Drive Encryption",
-      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption",
-      "BitLocker Drive Encryption"
-    ],
-    "helpText": "",
-    "applicability": {
-      "windowsSkus": [],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "5.0",
-      "technologies": "mdm",
-      "description": null,
-      "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
-      "requiredAzureAdTrustType": "none",
-      "platform": "windows10",
-      "minimumSupportedVersion": "10.0.19041.1202"
-    },
-    "version": "639211570152152130",
-    "offsetUri": "/IdentificationField",
-    "name": "SecIdentificationField",
-    "visibility": "settingsCatalog,template",
-    "settingUsage": "configuration",
-    "infoUrls": [],
-    "riskLevel": "low",
-    "categoryId": "0d37dddd-6575-485c-92dd-37a3c23edbf9",
-    "uxBehavior": "default",
-    "referredSettingInformationList": [],
-    "accessTypes": "none",
-    "valueDefinition": {
-      "inputValidationSchema": null,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValueDefinition",
-      "maximumLength": 260,
-      "minimumLength": 0,
-      "fileTypes": [],
-      "isSecret": false,
-      "format": "none"
-    },
-    "dependentOn": [
-      {
-        "dependentOn": "device_vendor_msft_bitlocker_identificationfield_1",
-        "parentSettingId": "device_vendor_msft_bitlocker_identificationfield"
-      }
-    ],
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationSimpleSettingDefinition",
-    "id": "device_vendor_msft_bitlocker_identificationfield_secidentificationfield"
-  },
-  {
-    "description": "",
-    "displayName": "Select the encryption type:",
-    "rootDefinitionId": "device_vendor_msft_bitlocker_systemdrivesencryptiontype",
-    "baseUri": "./Device/Vendor/MSFT/BitLocker",
-    "referredSettingInformationList": [],
-    "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": null
-    },
-    "keywords": [
-      "OSEncryptionType_Name",
-      "Enforce drive encryption type on operating system drives",
-      "\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
-      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
-      "Operating System Drives"
-    ],
-    "helpText": "",
-    "applicability": {
-      "windowsSkus": [],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "5.0",
-      "technologies": "mdm",
-      "description": null,
-      "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
-      "requiredAzureAdTrustType": "none",
-      "platform": "windows10",
-      "minimumSupportedVersion": "10.0.19041.1202"
-    },
-    "version": "639211570152152130",
-    "offsetUri": "/SystemDrivesEncryptionType",
-    "name": "OSEncryptionTypeDropDown_Name",
-    "visibility": "settingsCatalog,template",
-    "options": [
-      {
-        "itemId": "device_vendor_msft_bitlocker_systemdrivesencryptiontype_osencryptiontypedropdown_name_0",
-        "dependedOnBy": [],
-        "description": null,
+        "name": "AES-CBC 128-bit  (default)",
         "dependentOn": [
           {
-            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesencryptiontype_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesencryptiontype"
+            "parentSettingId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype",
+            "dependentOn": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_1"
           }
         ],
-        "name": "Allow user to choose (default)",
-        "optionValue": {
-          "value": "0",
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Allow user to choose (default)"
-      },
-      {
-        "itemId": "device_vendor_msft_bitlocker_systemdrivesencryptiontype_osencryptiontypedropdown_name_1",
-        "dependedOnBy": [],
-        "description": null,
-        "dependentOn": [
-          {
-            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesencryptiontype_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesencryptiontype"
-          }
-        ],
-        "name": "Full encryption",
-        "optionValue": {
-          "value": "1",
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Full encryption"
-      },
-      {
-        "itemId": "device_vendor_msft_bitlocker_systemdrivesencryptiontype_osencryptiontypedropdown_name_2",
-        "dependedOnBy": [],
-        "description": null,
-        "dependentOn": [
-          {
-            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesencryptiontype_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesencryptiontype"
-          }
-        ],
-        "name": "Used Space Only encryption",
-        "optionValue": {
-          "value": "2",
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Used Space Only encryption"
-      }
-    ],
-    "settingUsage": "configuration",
-    "infoUrls": [],
-    "riskLevel": "low",
-    "categoryId": "acbc98d1-689b-4f9c-9c5a-e6bbf305e654",
-    "uxBehavior": "default",
-    "defaultOptionId": "device_vendor_msft_bitlocker_systemdrivesencryptiontype_osencryptiontypedropdown_name_0",
-    "accessTypes": "none",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_bitlocker_systemdrivesencryptiontype_osencryptiontypedropdown_name"
-  },
-  {
-    "description": "This policy setting allows you to configure the encryption type used by BitLocker Drive Encryption. This policy setting is applied when you turn on BitLocker. Changing the encryption type has no effect if the drive is already encrypted or if encryption is in progress. Choose full encryption to require that the entire drive be encrypted when BitLocker is turned on. Choose used space only encryption to require that only the portion of the drive used to store data is encrypted when BitLocker is turned on.\r\n\r\nIf you enable this policy setting the encryption type that BitLocker will use to encrypt drives is defined by this policy and the encryption type option will not be presented in the BitLocker setup wizard.\r\n\r\nIf you disable or do not configure this policy setting, the BitLocker setup wizard will ask the user to select the encryption type before turning on BitLocker.\r\n\r\n      \n ",
-    "displayName": "Enforce drive encryption type on operating system drives",
-    "rootDefinitionId": "device_vendor_msft_bitlocker_systemdrivesencryptiontype",
-    "baseUri": "./Device/Vendor/MSFT/BitLocker",
-    "referredSettingInformationList": [],
-    "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": 1
-    },
-    "keywords": [
-      "OSEncryptionType_Name",
-      "Enforce drive encryption type on operating system drives",
-      "\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
-      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
-      "Operating System Drives"
-    ],
-    "helpText": "",
-    "applicability": {
-      "windowsSkus": [],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "5.0",
-      "technologies": "mdm",
-      "description": null,
-      "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
-      "requiredAzureAdTrustType": "none",
-      "platform": "windows10",
-      "minimumSupportedVersion": "10.0.19041.1202"
-    },
-    "version": "639211570152152130",
-    "offsetUri": "/SystemDrivesEncryptionType",
-    "name": "OSEncryptionType_Name",
-    "visibility": "settingsCatalog,template",
-    "options": [
-      {
-        "itemId": "device_vendor_msft_bitlocker_systemdrivesencryptiontype_0",
-        "dependedOnBy": [],
-        "description": null,
-        "dependentOn": [],
-        "name": "Disabled",
-        "optionValue": {
-          "value": 0,
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Disabled"
-      },
-      {
-        "itemId": "device_vendor_msft_bitlocker_systemdrivesencryptiontype_1",
-        "dependedOnBy": [
-          {
-            "required": true,
-            "dependedOnBy": "device_vendor_msft_bitlocker_systemdrivesencryptiontype_osencryptiontypedropdown_name"
-          }
-        ],
-        "description": null,
-        "dependentOn": [],
-        "name": "Enabled",
-        "optionValue": {
-          "value": 1,
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Enabled"
-      }
-    ],
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/windows/client-management/mdm/BitLocker-csp/"
-    ],
-    "riskLevel": "low",
-    "categoryId": "acbc98d1-689b-4f9c-9c5a-e6bbf305e654",
-    "uxBehavior": "toggle",
-    "defaultOptionId": "device_vendor_msft_bitlocker_systemdrivesencryptiontype_0",
-    "accessTypes": "add,delete,get,replace",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_bitlocker_systemdrivesencryptiontype"
-  },
-  {
-    "description": "This policy setting allows you to configure whether BitLocker requires additional authentication each time the computer starts and whether you are using BitLocker with or without a Trusted Platform Module (TPM). This policy setting is applied when you turn on BitLocker.\n\nNote: Only one of the additional authentication options can be required at startup, otherwise a policy error occurs.\n\nIf you want to use BitLocker on a computer without a TPM, select the \"Allow BitLocker without a compatible TPM\" check box. In this mode either a password or a USB drive is required for start-up. When using a startup key, the key information used to encrypt the drive is stored on the USB drive, creating a USB key. When the USB key is inserted the access to the drive is authenticated and the drive is accessible. If the USB key is lost or unavailable or if you have forgotten the password then you will need to use one of the BitLocker recovery options to access the drive.\n\nOn a computer with a compatible TPM, four types of authentication methods can be used at startup to provide added protection for encrypted data. When the computer starts, it can use only the TPM for authentication, or it can also require insertion of a USB flash drive containing a startup key, the entry of a 6-digit to 20-digit personal identification number (PIN), or both.\n\nIf you enable this policy setting, users can configure advanced startup options in the BitLocker setup wizard.\n\nIf you disable or do not configure this policy setting, users can configure only basic options on computers with a TPM.\n\nNote: If you want to require the use of a startup PIN and a USB flash drive, you must configure BitLocker settings using the command-line tool manage-bde instead of the BitLocker Drive Encryption setup wizard.\n\n",
-    "displayName": "Require additional authentication at startup",
-    "rootDefinitionId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication",
-    "baseUri": "./Device/Vendor/MSFT/BitLocker",
-    "referredSettingInformationList": [],
-    "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": 1
-    },
-    "keywords": [
-      "ConfigureAdvancedStartup_Name",
-      "Require additional authentication at startup",
-      "\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
-      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
-      "Operating System Drives"
-    ],
-    "helpText": "",
-    "applicability": {
-      "windowsSkus": [],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "1.0",
-      "technologies": "mdm",
-      "description": null,
-      "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
-      "requiredAzureAdTrustType": "none",
-      "platform": "windows10",
-      "minimumSupportedVersion": "10.0.15063"
-    },
-    "version": "639211570152152130",
-    "offsetUri": "/SystemDrivesRequireStartupAuthentication",
-    "name": "ConfigureAdvancedStartup_Name",
-    "visibility": "settingsCatalog,template",
-    "options": [
-      {
-        "itemId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_0",
-        "dependedOnBy": [],
-        "description": null,
-        "dependentOn": [],
-        "name": "Disabled",
-        "optionValue": {
-          "value": 0,
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Disabled"
-      },
-      {
-        "itemId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_1",
-        "dependedOnBy": [
-          {
-            "required": true,
-            "dependedOnBy": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configurenontpmstartupkeyusage_name"
-          },
-          {
-            "required": true,
-            "dependedOnBy": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configuretpmstartupkeyusagedropdown_name"
-          },
-          {
-            "required": true,
-            "dependedOnBy": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configurepinusagedropdown_name"
-          },
-          {
-            "required": true,
-            "dependedOnBy": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configuretpmpinkeyusagedropdown_name"
-          },
-          {
-            "required": true,
-            "dependedOnBy": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configuretpmusagedropdown_name"
-          }
-        ],
-        "description": null,
-        "dependentOn": [],
-        "name": "Enabled",
-        "optionValue": {
-          "value": 1,
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Enabled"
-      }
-    ],
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp"
-    ],
-    "riskLevel": "low",
-    "categoryId": "acbc98d1-689b-4f9c-9c5a-e6bbf305e654",
-    "uxBehavior": "toggle",
-    "defaultOptionId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_0",
-    "accessTypes": "add,delete,get,replace",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication"
-  },
-  {
-    "description": "",
-    "displayName": "Configure TPM startup key:",
-    "rootDefinitionId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication",
-    "baseUri": "./Device/Vendor/MSFT/BitLocker",
-    "referredSettingInformationList": [],
-    "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": null
-    },
-    "keywords": [
-      "ConfigureAdvancedStartup_Name",
-      "Require additional authentication at startup",
-      "\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
-      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
-      "Operating System Drives"
-    ],
-    "helpText": "",
-    "applicability": {
-      "windowsSkus": [],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "1.0",
-      "technologies": "mdm",
-      "description": null,
-      "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
-      "requiredAzureAdTrustType": "none",
-      "platform": "windows10",
-      "minimumSupportedVersion": "10.0.15063"
-    },
-    "version": "639211570152152130",
-    "offsetUri": "/SystemDrivesRequireStartupAuthentication",
-    "name": "ConfigureTPMStartupKeyUsageDropDown_Name",
-    "visibility": "settingsCatalog,template",
-    "options": [
-      {
-        "itemId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configuretpmstartupkeyusagedropdown_name_2",
-        "dependedOnBy": [],
-        "description": null,
-        "dependentOn": [
-          {
-            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication"
-          }
-        ],
-        "name": "Allow startup key with TPM",
-        "optionValue": {
-          "value": "2",
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Allow startup key with TPM"
-      },
-      {
-        "itemId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configuretpmstartupkeyusagedropdown_name_1",
-        "dependedOnBy": [],
-        "description": null,
-        "dependentOn": [
-          {
-            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication"
-          }
-        ],
-        "name": "Require startup key with TPM",
-        "optionValue": {
-          "value": "1",
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Require startup key with TPM"
-      },
-      {
-        "itemId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configuretpmstartupkeyusagedropdown_name_0",
-        "dependedOnBy": [],
-        "description": null,
-        "dependentOn": [
-          {
-            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication"
-          }
-        ],
-        "name": "Do not allow startup key with TPM",
-        "optionValue": {
-          "value": "0",
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Do not allow startup key with TPM"
-      }
-    ],
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp"
-    ],
-    "riskLevel": "low",
-    "categoryId": "acbc98d1-689b-4f9c-9c5a-e6bbf305e654",
-    "uxBehavior": "default",
-    "defaultOptionId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configuretpmstartupkeyusagedropdown_name_2",
-    "accessTypes": "none",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configuretpmstartupkeyusagedropdown_name"
-  },
-  {
-    "description": "",
-    "displayName": "Configure TPM startup key and PIN:",
-    "rootDefinitionId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication",
-    "baseUri": "./Device/Vendor/MSFT/BitLocker",
-    "referredSettingInformationList": [],
-    "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": null
-    },
-    "keywords": [
-      "ConfigureAdvancedStartup_Name",
-      "Require additional authentication at startup",
-      "\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
-      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
-      "Operating System Drives"
-    ],
-    "helpText": "",
-    "applicability": {
-      "windowsSkus": [],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "1.0",
-      "technologies": "mdm",
-      "description": null,
-      "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
-      "requiredAzureAdTrustType": "none",
-      "platform": "windows10",
-      "minimumSupportedVersion": "10.0.15063"
-    },
-    "version": "639211570152152130",
-    "offsetUri": "/SystemDrivesRequireStartupAuthentication",
-    "name": "ConfigureTPMPINKeyUsageDropDown_Name",
-    "visibility": "settingsCatalog,template",
-    "options": [
-      {
-        "itemId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configuretpmpinkeyusagedropdown_name_2",
-        "dependedOnBy": [],
-        "description": null,
-        "dependentOn": [
-          {
-            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication"
-          }
-        ],
-        "name": "Allow startup key and PIN with TPM",
-        "optionValue": {
-          "value": "2",
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Allow startup key and PIN with TPM"
-      },
-      {
-        "itemId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configuretpmpinkeyusagedropdown_name_1",
-        "dependedOnBy": [],
-        "description": null,
-        "dependentOn": [
-          {
-            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication"
-          }
-        ],
-        "name": "Require startup key and PIN with TPM",
-        "optionValue": {
-          "value": "1",
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Require startup key and PIN with TPM"
-      },
-      {
-        "itemId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configuretpmpinkeyusagedropdown_name_0",
-        "dependedOnBy": [],
-        "description": null,
-        "dependentOn": [
-          {
-            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication"
-          }
-        ],
-        "name": "Do not allow startup key and PIN with TPM",
-        "optionValue": {
-          "value": "0",
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Do not allow startup key and PIN with TPM"
-      }
-    ],
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp"
-    ],
-    "riskLevel": "low",
-    "categoryId": "acbc98d1-689b-4f9c-9c5a-e6bbf305e654",
-    "uxBehavior": "default",
-    "defaultOptionId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configuretpmpinkeyusagedropdown_name_2",
-    "accessTypes": "none",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configuretpmpinkeyusagedropdown_name"
-  },
-  {
-    "description": "",
-    "displayName": "Allow BitLocker without a compatible TPM (requires a password or a startup key on a USB flash drive)",
-    "rootDefinitionId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication",
-    "baseUri": "./Device/Vendor/MSFT/BitLocker",
-    "referredSettingInformationList": [],
-    "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": null
-    },
-    "keywords": [
-      "ConfigureAdvancedStartup_Name",
-      "Require additional authentication at startup",
-      "\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
-      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
-      "Operating System Drives"
-    ],
-    "helpText": "",
-    "applicability": {
-      "windowsSkus": [],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "1.0",
-      "technologies": "mdm",
-      "description": null,
-      "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
-      "requiredAzureAdTrustType": "none",
-      "platform": "windows10",
-      "minimumSupportedVersion": "10.0.15063"
-    },
-    "version": "639211570152152130",
-    "offsetUri": "/SystemDrivesRequireStartupAuthentication",
-    "name": "ConfigureNonTPMStartupKeyUsage_Name",
-    "visibility": "settingsCatalog,template",
-    "options": [
-      {
-        "itemId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configurenontpmstartupkeyusage_name_0",
-        "dependedOnBy": [],
-        "description": null,
-        "dependentOn": [
-          {
-            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication"
-          }
-        ],
-        "name": "False",
-        "optionValue": {
-          "value": 0,
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
-        },
-        "helpText": null,
-        "displayName": "False"
-      },
-      {
-        "itemId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configurenontpmstartupkeyusage_name_1",
-        "dependedOnBy": [],
-        "description": null,
-        "dependentOn": [
-          {
-            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication"
-          }
-        ],
-        "name": "True",
-        "optionValue": {
-          "value": 1,
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
-        },
-        "helpText": null,
-        "displayName": "True"
-      }
-    ],
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp"
-    ],
-    "riskLevel": "low",
-    "categoryId": "acbc98d1-689b-4f9c-9c5a-e6bbf305e654",
-    "uxBehavior": "toggle",
-    "defaultOptionId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configurenontpmstartupkeyusage_name_1",
-    "accessTypes": "none",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configurenontpmstartupkeyusage_name"
-  },
-  {
-    "description": "",
-    "displayName": "Configure TPM startup:",
-    "rootDefinitionId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication",
-    "baseUri": "./Device/Vendor/MSFT/BitLocker",
-    "referredSettingInformationList": [],
-    "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": null
-    },
-    "keywords": [
-      "ConfigureAdvancedStartup_Name",
-      "Require additional authentication at startup",
-      "\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
-      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
-      "Operating System Drives"
-    ],
-    "helpText": "",
-    "applicability": {
-      "windowsSkus": [],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "1.0",
-      "technologies": "mdm",
-      "description": null,
-      "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
-      "requiredAzureAdTrustType": "none",
-      "platform": "windows10",
-      "minimumSupportedVersion": "10.0.15063"
-    },
-    "version": "639211570152152130",
-    "offsetUri": "/SystemDrivesRequireStartupAuthentication",
-    "name": "ConfigureTPMUsageDropDown_Name",
-    "visibility": "settingsCatalog,template",
-    "options": [
-      {
-        "itemId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configuretpmusagedropdown_name_2",
-        "dependedOnBy": [],
-        "description": null,
-        "dependentOn": [
-          {
-            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication"
-          }
-        ],
-        "name": "Allow TPM",
-        "optionValue": {
-          "value": "2",
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Allow TPM"
-      },
-      {
-        "itemId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configuretpmusagedropdown_name_1",
-        "dependedOnBy": [],
-        "description": null,
-        "dependentOn": [
-          {
-            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication"
-          }
-        ],
-        "name": "Require TPM",
-        "optionValue": {
-          "value": "1",
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Require TPM"
-      },
-      {
-        "itemId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configuretpmusagedropdown_name_0",
-        "dependedOnBy": [],
-        "description": null,
-        "dependentOn": [
-          {
-            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication"
-          }
-        ],
-        "name": "Do not allow TPM",
-        "optionValue": {
-          "value": "0",
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Do not allow TPM"
-      }
-    ],
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp"
-    ],
-    "riskLevel": "low",
-    "categoryId": "acbc98d1-689b-4f9c-9c5a-e6bbf305e654",
-    "uxBehavior": "default",
-    "defaultOptionId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configuretpmusagedropdown_name_2",
-    "accessTypes": "none",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configuretpmusagedropdown_name"
-  },
-  {
-    "description": "",
-    "displayName": "Configure TPM startup PIN:",
-    "rootDefinitionId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication",
-    "baseUri": "./Device/Vendor/MSFT/BitLocker",
-    "referredSettingInformationList": [],
-    "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": null
-    },
-    "keywords": [
-      "ConfigureAdvancedStartup_Name",
-      "Require additional authentication at startup",
-      "\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
-      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
-      "Operating System Drives"
-    ],
-    "helpText": "",
-    "applicability": {
-      "windowsSkus": [],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "1.0",
-      "technologies": "mdm",
-      "description": null,
-      "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
-      "requiredAzureAdTrustType": "none",
-      "platform": "windows10",
-      "minimumSupportedVersion": "10.0.15063"
-    },
-    "version": "639211570152152130",
-    "offsetUri": "/SystemDrivesRequireStartupAuthentication",
-    "name": "ConfigurePINUsageDropDown_Name",
-    "visibility": "settingsCatalog,template",
-    "options": [
-      {
-        "itemId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configurepinusagedropdown_name_2",
-        "dependedOnBy": [],
-        "description": null,
-        "dependentOn": [
-          {
-            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication"
-          }
-        ],
-        "name": "Allow startup PIN with TPM",
-        "optionValue": {
-          "value": "2",
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Allow startup PIN with TPM"
-      },
-      {
-        "itemId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configurepinusagedropdown_name_1",
-        "dependedOnBy": [],
-        "description": null,
-        "dependentOn": [
-          {
-            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication"
-          }
-        ],
-        "name": "Require startup PIN with TPM",
-        "optionValue": {
-          "value": "1",
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Require startup PIN with TPM"
-      },
-      {
-        "itemId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configurepinusagedropdown_name_0",
-        "dependedOnBy": [],
-        "description": null,
-        "dependentOn": [
-          {
-            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication"
-          }
-        ],
-        "name": "Do not allow startup PIN with TPM",
-        "optionValue": {
-          "value": "0",
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Do not allow startup PIN with TPM"
-      }
-    ],
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp"
-    ],
-    "riskLevel": "low",
-    "categoryId": "acbc98d1-689b-4f9c-9c5a-e6bbf305e654",
-    "uxBehavior": "default",
-    "defaultOptionId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configurepinusagedropdown_name_2",
-    "accessTypes": "none",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configurepinusagedropdown_name"
-  },
-  {
-    "description": "",
-    "displayName": "Save BitLocker recovery information to AD DS for operating system drives",
-    "rootDefinitionId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions",
-    "baseUri": "./Device/Vendor/MSFT/BitLocker",
-    "referredSettingInformationList": [],
-    "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": null
-    },
-    "keywords": [
-      "OSRecoveryUsage_Name",
-      "Choose how BitLocker-protected operating system drives can be recovered",
-      "\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
-      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
-      "Operating System Drives"
-    ],
-    "helpText": "",
-    "applicability": {
-      "windowsSkus": [],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "1.0",
-      "technologies": "mdm",
-      "description": null,
-      "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
-      "requiredAzureAdTrustType": "none",
-      "platform": "windows10",
-      "minimumSupportedVersion": "10.0.15063"
-    },
-    "version": "639211570152152130",
-    "offsetUri": "/SystemDrivesRecoveryOptions",
-    "name": "OSActiveDirectoryBackup_Name",
-    "visibility": "settingsCatalog,template",
-    "options": [
-      {
-        "itemId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osactivedirectorybackup_name_0",
-        "dependedOnBy": [],
-        "description": null,
-        "dependentOn": [
-          {
-            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions"
-          }
-        ],
-        "name": "False",
-        "optionValue": {
-          "value": 0,
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
-        },
-        "helpText": null,
-        "displayName": "False"
-      },
-      {
-        "itemId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osactivedirectorybackup_name_1",
-        "dependedOnBy": [],
-        "description": null,
-        "dependentOn": [
-          {
-            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions"
-          }
-        ],
-        "name": "True",
-        "optionValue": {
-          "value": 1,
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
-        },
-        "helpText": null,
-        "displayName": "True"
-      }
-    ],
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp"
-    ],
-    "riskLevel": "low",
-    "categoryId": "acbc98d1-689b-4f9c-9c5a-e6bbf305e654",
-    "uxBehavior": "toggle",
-    "defaultOptionId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osactivedirectorybackup_name_1",
-    "accessTypes": "none",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osactivedirectorybackup_name"
-  },
-  {
-    "description": "",
-    "displayName": "Do not enable BitLocker until recovery information is stored to AD DS for operating system drives",
-    "rootDefinitionId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions",
-    "baseUri": "./Device/Vendor/MSFT/BitLocker",
-    "referredSettingInformationList": [],
-    "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": null
-    },
-    "keywords": [
-      "OSRecoveryUsage_Name",
-      "Choose how BitLocker-protected operating system drives can be recovered",
-      "\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
-      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
-      "Operating System Drives"
-    ],
-    "helpText": "",
-    "applicability": {
-      "windowsSkus": [],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "1.0",
-      "technologies": "mdm",
-      "description": null,
-      "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
-      "requiredAzureAdTrustType": "none",
-      "platform": "windows10",
-      "minimumSupportedVersion": "10.0.15063"
-    },
-    "version": "639211570152152130",
-    "offsetUri": "/SystemDrivesRecoveryOptions",
-    "name": "OSRequireActiveDirectoryBackup_Name",
-    "visibility": "settingsCatalog,template",
-    "options": [
-      {
-        "itemId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osrequireactivedirectorybackup_name_0",
-        "dependedOnBy": [],
-        "description": null,
-        "dependentOn": [
-          {
-            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions"
-          }
-        ],
-        "name": "False",
-        "optionValue": {
-          "value": 0,
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
-        },
-        "helpText": null,
-        "displayName": "False"
-      },
-      {
-        "itemId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osrequireactivedirectorybackup_name_1",
-        "dependedOnBy": [],
-        "description": null,
-        "dependentOn": [
-          {
-            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions"
-          }
-        ],
-        "name": "True",
-        "optionValue": {
-          "value": 1,
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
-        },
-        "helpText": null,
-        "displayName": "True"
-      }
-    ],
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp"
-    ],
-    "riskLevel": "low",
-    "categoryId": "acbc98d1-689b-4f9c-9c5a-e6bbf305e654",
-    "uxBehavior": "toggle",
-    "defaultOptionId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osrequireactivedirectorybackup_name_0",
-    "accessTypes": "none",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osrequireactivedirectorybackup_name"
-  },
-  {
-    "description": "",
-    "displayName": "Configure user storage of BitLocker recovery information:",
-    "rootDefinitionId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions",
-    "baseUri": "./Device/Vendor/MSFT/BitLocker",
-    "referredSettingInformationList": [],
-    "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": null
-    },
-    "keywords": [
-      "OSRecoveryUsage_Name",
-      "Choose how BitLocker-protected operating system drives can be recovered",
-      "\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
-      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
-      "Operating System Drives"
-    ],
-    "helpText": "",
-    "applicability": {
-      "windowsSkus": [],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "1.0",
-      "technologies": "mdm",
-      "description": null,
-      "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
-      "requiredAzureAdTrustType": "none",
-      "platform": "windows10",
-      "minimumSupportedVersion": "10.0.15063"
-    },
-    "version": "639211570152152130",
-    "offsetUri": "/SystemDrivesRecoveryOptions",
-    "name": "OSRecoveryPasswordUsageDropDown_Name",
-    "visibility": "settingsCatalog,template",
-    "options": [
-      {
-        "itemId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osrecoverypasswordusagedropdown_name_2",
-        "dependedOnBy": [],
-        "description": null,
-        "dependentOn": [
-          {
-            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions"
-          }
-        ],
-        "name": "Allow 48-digit recovery password",
-        "optionValue": {
-          "value": "2",
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Allow 48-digit recovery password"
-      },
-      {
-        "itemId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osrecoverypasswordusagedropdown_name_1",
-        "dependedOnBy": [],
-        "description": null,
-        "dependentOn": [
-          {
-            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions"
-          }
-        ],
-        "name": "Require 48-digit recovery password",
-        "optionValue": {
-          "value": "1",
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Require 48-digit recovery password"
-      },
-      {
-        "itemId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osrecoverypasswordusagedropdown_name_0",
-        "dependedOnBy": [],
-        "description": null,
-        "dependentOn": [
-          {
-            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions"
-          }
-        ],
-        "name": "Do not allow 48-digit recovery password",
-        "optionValue": {
-          "value": "0",
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Do not allow 48-digit recovery password"
-      }
-    ],
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp"
-    ],
-    "riskLevel": "low",
-    "categoryId": "acbc98d1-689b-4f9c-9c5a-e6bbf305e654",
-    "uxBehavior": "default",
-    "defaultOptionId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osrecoverypasswordusagedropdown_name_2",
-    "accessTypes": "none",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osrecoverypasswordusagedropdown_name"
-  },
-  {
-    "description": "",
-    "displayName": "Allow data recovery agent",
-    "rootDefinitionId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions",
-    "baseUri": "./Device/Vendor/MSFT/BitLocker",
-    "referredSettingInformationList": [],
-    "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": null
-    },
-    "keywords": [
-      "OSRecoveryUsage_Name",
-      "Choose how BitLocker-protected operating system drives can be recovered",
-      "\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
-      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
-      "Operating System Drives"
-    ],
-    "helpText": "",
-    "applicability": {
-      "windowsSkus": [],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "1.0",
-      "technologies": "mdm",
-      "description": null,
-      "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
-      "requiredAzureAdTrustType": "none",
-      "platform": "windows10",
-      "minimumSupportedVersion": "10.0.15063"
-    },
-    "version": "639211570152152130",
-    "offsetUri": "/SystemDrivesRecoveryOptions",
-    "name": "OSAllowDRA_Name",
-    "visibility": "settingsCatalog,template",
-    "options": [
-      {
-        "itemId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osallowdra_name_0",
-        "dependedOnBy": [],
-        "description": null,
-        "dependentOn": [
-          {
-            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions"
-          }
-        ],
-        "name": "False",
-        "optionValue": {
-          "value": 0,
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
-        },
-        "helpText": null,
-        "displayName": "False"
-      },
-      {
-        "itemId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osallowdra_name_1",
-        "dependedOnBy": [],
-        "description": null,
-        "dependentOn": [
-          {
-            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions"
-          }
-        ],
-        "name": "True",
-        "optionValue": {
-          "value": 1,
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
-        },
-        "helpText": null,
-        "displayName": "True"
-      }
-    ],
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp"
-    ],
-    "riskLevel": "low",
-    "categoryId": "acbc98d1-689b-4f9c-9c5a-e6bbf305e654",
-    "uxBehavior": "toggle",
-    "defaultOptionId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osallowdra_name_1",
-    "accessTypes": "none",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osallowdra_name"
-  },
-  {
-    "description": "",
-    "displayName": "Configure storage of BitLocker recovery information to AD DS:",
-    "rootDefinitionId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions",
-    "baseUri": "./Device/Vendor/MSFT/BitLocker",
-    "referredSettingInformationList": [],
-    "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": null
-    },
-    "keywords": [
-      "OSRecoveryUsage_Name",
-      "Choose how BitLocker-protected operating system drives can be recovered",
-      "\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
-      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
-      "Operating System Drives"
-    ],
-    "helpText": "",
-    "applicability": {
-      "windowsSkus": [],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "1.0",
-      "technologies": "mdm",
-      "description": null,
-      "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
-      "requiredAzureAdTrustType": "none",
-      "platform": "windows10",
-      "minimumSupportedVersion": "10.0.15063"
-    },
-    "version": "639211570152152130",
-    "offsetUri": "/SystemDrivesRecoveryOptions",
-    "name": "OSActiveDirectoryBackupDropDown_Name",
-    "visibility": "settingsCatalog,template",
-    "options": [
-      {
-        "itemId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osactivedirectorybackupdropdown_name_1",
-        "dependedOnBy": [],
-        "description": null,
-        "dependentOn": [
-          {
-            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions"
-          }
-        ],
-        "name": "Store recovery passwords and key packages",
-        "optionValue": {
-          "value": "1",
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Store recovery passwords and key packages"
-      },
-      {
-        "itemId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osactivedirectorybackupdropdown_name_2",
-        "dependedOnBy": [],
-        "description": null,
-        "dependentOn": [
-          {
-            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions"
-          }
-        ],
-        "name": "Store recovery passwords only",
-        "optionValue": {
-          "value": "2",
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Store recovery passwords only"
-      }
-    ],
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp"
-    ],
-    "riskLevel": "low",
-    "categoryId": "acbc98d1-689b-4f9c-9c5a-e6bbf305e654",
-    "uxBehavior": "default",
-    "defaultOptionId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osactivedirectorybackupdropdown_name_1",
-    "accessTypes": "none",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osactivedirectorybackupdropdown_name"
-  },
-  {
-    "description": "This policy setting allows you to control how BitLocker-protected operating system drives are recovered in the absence of the required startup key information. This policy setting is applied when you turn on BitLocker.\n\nThe \"Allow certificate-based data recovery agent\" check box is used to specify whether a data recovery agent can be used with BitLocker-protected operating system drives. Before a data recovery agent can be used it must be added from the Public Key Policies item in either the Group Policy Management Console or the Local Group Policy Editor. Consult the BitLocker Drive Encryption Deployment Guide on Microsoft TechNet for more information about adding data recovery agents.\n\nIn \"Configure user storage of BitLocker recovery information\" select whether users are allowed, required, or not allowed to generate a 48-digit recovery password or a 256-bit recovery key.\n\nSelect \"Omit recovery options from the BitLocker setup wizard\" to prevent users from specifying recovery options when they turn on BitLocker on a drive. This means that you will not be able to specify which recovery option to use when you turn on BitLocker, instead BitLocker recovery options for the drive are determined by the policy setting.\n\nIn \"Save BitLocker recovery information to Active Directory Domain Services\", choose which BitLocker recovery information to store in AD DS for operating system drives. If you select \"Backup recovery password and key package\", both the BitLocker recovery password and key package are stored in AD DS. Storing the key package supports recovering data from a drive that has been physically corrupted. If you select \"Backup recovery password only,\" only the recovery password is stored in AD DS.\n\nSelect the \"Do not enable BitLocker until recovery information is stored in AD DS for operating system drives\" check box if you want to prevent users from enabling BitLocker unless the computer is connected to the domain and the backup of BitLocker recovery information to AD DS succeeds.\n\nNote: If the \"Do not enable BitLocker until recovery information is stored in AD DS for operating system drives\" check box is selected, a recovery password is automatically generated.\n\nIf you enable this policy setting, you can control the methods available to users to recover data from BitLocker-protected operating system drives.\n\nIf this policy setting is disabled or not configured, the default recovery options are supported for BitLocker recovery. By default a DRA is allowed, the recovery options can be specified by the user including the recovery password and recovery key, and recovery information is not backed up to AD DS.\n\n",
-    "displayName": "Choose how BitLocker-protected operating system drives can be recovered",
-    "rootDefinitionId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions",
-    "baseUri": "./Device/Vendor/MSFT/BitLocker",
-    "referredSettingInformationList": [],
-    "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": 1
-    },
-    "keywords": [
-      "OSRecoveryUsage_Name",
-      "Choose how BitLocker-protected operating system drives can be recovered",
-      "\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
-      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
-      "Operating System Drives"
-    ],
-    "helpText": "",
-    "applicability": {
-      "windowsSkus": [],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "1.0",
-      "technologies": "mdm",
-      "description": null,
-      "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
-      "requiredAzureAdTrustType": "none",
-      "platform": "windows10",
-      "minimumSupportedVersion": "10.0.15063"
-    },
-    "version": "639211570152152130",
-    "offsetUri": "/SystemDrivesRecoveryOptions",
-    "name": "OSRecoveryUsage_Name",
-    "visibility": "settingsCatalog,template",
-    "options": [
-      {
-        "itemId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_0",
-        "dependedOnBy": [],
-        "description": null,
-        "dependentOn": [],
-        "name": "Disabled",
-        "optionValue": {
-          "value": 0,
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Disabled"
-      },
-      {
-        "itemId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_1",
-        "dependedOnBy": [
-          {
-            "required": true,
-            "dependedOnBy": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osallowdra_name"
-          },
-          {
-            "required": true,
-            "dependedOnBy": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osrecoverypasswordusagedropdown_name"
-          },
-          {
-            "required": true,
-            "dependedOnBy": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osrecoverykeyusagedropdown_name"
-          },
-          {
-            "required": true,
-            "dependedOnBy": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_oshiderecoverypage_name"
-          },
-          {
-            "required": true,
-            "dependedOnBy": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osactivedirectorybackup_name"
-          },
-          {
-            "required": true,
-            "dependedOnBy": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osrequireactivedirectorybackup_name"
-          },
-          {
-            "required": true,
-            "dependedOnBy": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osactivedirectorybackupdropdown_name"
-          }
-        ],
-        "description": null,
-        "dependentOn": [],
-        "name": "Enabled",
-        "optionValue": {
-          "value": 1,
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Enabled"
-      }
-    ],
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp"
-    ],
-    "riskLevel": "low",
-    "categoryId": "acbc98d1-689b-4f9c-9c5a-e6bbf305e654",
-    "uxBehavior": "toggle",
-    "defaultOptionId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_0",
-    "accessTypes": "add,delete,get,replace",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions"
-  },
-  {
-    "description": "",
-    "displayName": "Omit recovery options from the BitLocker setup wizard",
-    "rootDefinitionId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions",
-    "baseUri": "./Device/Vendor/MSFT/BitLocker",
-    "referredSettingInformationList": [],
-    "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": null
-    },
-    "keywords": [
-      "OSRecoveryUsage_Name",
-      "Choose how BitLocker-protected operating system drives can be recovered",
-      "\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
-      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
-      "Operating System Drives"
-    ],
-    "helpText": "",
-    "applicability": {
-      "windowsSkus": [],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "1.0",
-      "technologies": "mdm",
-      "description": null,
-      "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
-      "requiredAzureAdTrustType": "none",
-      "platform": "windows10",
-      "minimumSupportedVersion": "10.0.15063"
-    },
-    "version": "639211570152152130",
-    "offsetUri": "/SystemDrivesRecoveryOptions",
-    "name": "OSHideRecoveryPage_Name",
-    "visibility": "settingsCatalog,template",
-    "options": [
-      {
-        "itemId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_oshiderecoverypage_name_0",
-        "dependedOnBy": [],
-        "description": null,
-        "dependentOn": [
-          {
-            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions"
-          }
-        ],
-        "name": "False",
-        "optionValue": {
-          "value": 0,
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
-        },
-        "helpText": null,
-        "displayName": "False"
-      },
-      {
-        "itemId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_oshiderecoverypage_name_1",
-        "dependedOnBy": [],
-        "description": null,
-        "dependentOn": [
-          {
-            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions"
-          }
-        ],
-        "name": "True",
-        "optionValue": {
-          "value": 1,
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
-        },
-        "helpText": null,
-        "displayName": "True"
-      }
-    ],
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp"
-    ],
-    "riskLevel": "low",
-    "categoryId": "acbc98d1-689b-4f9c-9c5a-e6bbf305e654",
-    "uxBehavior": "toggle",
-    "defaultOptionId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_oshiderecoverypage_name_0",
-    "accessTypes": "none",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_oshiderecoverypage_name"
-  },
-  {
-    "description": "",
-    "displayName": "OSRecoveryKeyUsageDropDown_Name",
-    "rootDefinitionId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions",
-    "baseUri": "./Device/Vendor/MSFT/BitLocker",
-    "referredSettingInformationList": [],
-    "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": null
-    },
-    "keywords": [
-      "OSRecoveryUsage_Name",
-      "Choose how BitLocker-protected operating system drives can be recovered",
-      "\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
-      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
-      "Operating System Drives"
-    ],
-    "helpText": "",
-    "applicability": {
-      "windowsSkus": [],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "1.0",
-      "technologies": "mdm",
-      "description": null,
-      "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
-      "requiredAzureAdTrustType": "none",
-      "platform": "windows10",
-      "minimumSupportedVersion": "10.0.15063"
-    },
-    "version": "639211570152152130",
-    "offsetUri": "/SystemDrivesRecoveryOptions",
-    "name": "OSRecoveryKeyUsageDropDown_Name",
-    "visibility": "settingsCatalog,template",
-    "options": [
-      {
-        "itemId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osrecoverykeyusagedropdown_name_2",
-        "dependedOnBy": [],
-        "description": null,
-        "dependentOn": [
-          {
-            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions"
-          }
-        ],
-        "name": "Allow 256-bit recovery key",
-        "optionValue": {
-          "value": "2",
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Allow 256-bit recovery key"
-      },
-      {
-        "itemId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osrecoverykeyusagedropdown_name_1",
-        "dependedOnBy": [],
-        "description": null,
-        "dependentOn": [
-          {
-            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions"
-          }
-        ],
-        "name": "Require 256-bit recovery key",
-        "optionValue": {
-          "value": "1",
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Require 256-bit recovery key"
-      },
-      {
-        "itemId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osrecoverykeyusagedropdown_name_0",
-        "dependedOnBy": [],
-        "description": null,
-        "dependentOn": [
-          {
-            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions"
-          }
-        ],
-        "name": "Do not allow 256-bit recovery key",
-        "optionValue": {
-          "value": "0",
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Do not allow 256-bit recovery key"
-      }
-    ],
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp"
-    ],
-    "riskLevel": "low",
-    "categoryId": "acbc98d1-689b-4f9c-9c5a-e6bbf305e654",
-    "uxBehavior": "default",
-    "defaultOptionId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osrecoverykeyusagedropdown_name_2",
-    "accessTypes": "none",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osrecoverykeyusagedropdown_name"
-  },
-  {
-    "description": "",
-    "displayName": "Select an option for the pre-boot recovery message:",
-    "rootDefinitionId": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage",
-    "baseUri": "./Device/Vendor/MSFT/BitLocker",
-    "referredSettingInformationList": [],
-    "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": null
-    },
-    "keywords": [
-      "PrebootRecoveryInfo_Name",
-      "Configure pre-boot recovery message and URL",
-      "\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
-      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
-      "Operating System Drives"
-    ],
-    "helpText": "",
-    "applicability": {
-      "windowsSkus": [],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "1.0",
-      "technologies": "mdm",
-      "description": null,
-      "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
-      "requiredAzureAdTrustType": "none",
-      "platform": "windows10",
-      "minimumSupportedVersion": "10.0.15063"
-    },
-    "version": "639211570152152130",
-    "offsetUri": "/SystemDrivesRecoveryMessage",
-    "name": "PrebootRecoveryInfoDropDown_Name",
-    "visibility": "settingsCatalog,template",
-    "options": [
-      {
-        "itemId": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage_prebootrecoveryinfodropdown_name_0",
-        "dependedOnBy": [],
-        "description": null,
-        "dependentOn": [
-          {
-            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage"
-          }
-        ],
-        "name": "",
-        "optionValue": {
-          "value": "0",
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
-        },
-        "helpText": null,
-        "displayName": ""
-      },
-      {
-        "itemId": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage_prebootrecoveryinfodropdown_name_1",
-        "dependedOnBy": [],
-        "description": null,
-        "dependentOn": [
-          {
-            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage"
-          }
-        ],
-        "name": "Use default recovery message and URL",
-        "optionValue": {
-          "value": "1",
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Use default recovery message and URL"
-      },
-      {
-        "itemId": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage_prebootrecoveryinfodropdown_name_2",
-        "dependedOnBy": [],
-        "description": null,
-        "dependentOn": [
-          {
-            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage"
-          }
-        ],
-        "name": "Use custom recovery message",
-        "optionValue": {
-          "value": "2",
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Use custom recovery message"
-      },
-      {
-        "itemId": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage_prebootrecoveryinfodropdown_name_3",
-        "dependedOnBy": [],
-        "description": null,
-        "dependentOn": [
-          {
-            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage"
-          }
-        ],
-        "name": "Use custom recovery URL",
         "optionValue": {
           "value": "3",
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
         },
         "helpText": null,
-        "displayName": "Use custom recovery URL"
-      }
-    ],
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp"
-    ],
-    "riskLevel": "low",
-    "categoryId": "acbc98d1-689b-4f9c-9c5a-e6bbf305e654",
-    "uxBehavior": "default",
-    "defaultOptionId": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage_prebootrecoveryinfodropdown_name_0",
-    "accessTypes": "none",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage_prebootrecoveryinfodropdown_name"
-  },
-  {
-    "description": "",
-    "displayName": "Custom recovery URL option:",
-    "rootDefinitionId": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage",
-    "baseUri": "./Device/Vendor/MSFT/BitLocker",
-    "referredSettingInformationList": [],
-    "defaultValue": {
-      "value": "",
-      "settingValueTemplateReference": null,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
-    },
-    "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": null
-    },
-    "keywords": [
-      "PrebootRecoveryInfo_Name",
-      "Configure pre-boot recovery message and URL",
-      "\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
-      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
-      "Operating System Drives"
-    ],
-    "helpText": "",
-    "applicability": {
-      "windowsSkus": [],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "1.0",
-      "technologies": "mdm",
-      "description": null,
-      "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
-      "requiredAzureAdTrustType": "none",
-      "platform": "windows10",
-      "minimumSupportedVersion": "10.0.15063"
-    },
-    "version": "639211570152152130",
-    "offsetUri": "/SystemDrivesRecoveryMessage",
-    "name": "RecoveryUrl_Input",
-    "visibility": "settingsCatalog,template",
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp"
-    ],
-    "riskLevel": "low",
-    "categoryId": "acbc98d1-689b-4f9c-9c5a-e6bbf305e654",
-    "uxBehavior": "default",
-    "dependedOnBy": [],
-    "accessTypes": "none",
-    "valueDefinition": {
-      "inputValidationSchema": null,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValueDefinition",
-      "maximumLength": 500,
-      "minimumLength": 0,
-      "fileTypes": [],
-      "isSecret": false,
-      "format": "none"
-    },
-    "dependentOn": [
-      {
-        "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage_1",
-        "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage"
-      }
-    ],
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationSimpleSettingDefinition",
-    "id": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage_recoveryurl_input"
-  },
-  {
-    "description": "",
-    "displayName": "Custom recovery message option:",
-    "rootDefinitionId": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage",
-    "baseUri": "./Device/Vendor/MSFT/BitLocker",
-    "referredSettingInformationList": [],
-    "defaultValue": {
-      "value": "",
-      "settingValueTemplateReference": null,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
-    },
-    "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": null
-    },
-    "keywords": [
-      "PrebootRecoveryInfo_Name",
-      "Configure pre-boot recovery message and URL",
-      "\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
-      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
-      "Operating System Drives"
-    ],
-    "helpText": "",
-    "applicability": {
-      "windowsSkus": [],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "1.0",
-      "technologies": "mdm",
-      "description": null,
-      "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
-      "requiredAzureAdTrustType": "none",
-      "platform": "windows10",
-      "minimumSupportedVersion": "10.0.15063"
-    },
-    "version": "639211570152152130",
-    "offsetUri": "/SystemDrivesRecoveryMessage",
-    "name": "RecoveryMessage_Input",
-    "visibility": "settingsCatalog,template",
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp"
-    ],
-    "riskLevel": "low",
-    "categoryId": "acbc98d1-689b-4f9c-9c5a-e6bbf305e654",
-    "uxBehavior": "default",
-    "dependedOnBy": [],
-    "accessTypes": "none",
-    "valueDefinition": {
-      "inputValidationSchema": null,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValueDefinition",
-      "maximumLength": 900,
-      "minimumLength": 0,
-      "fileTypes": [],
-      "isSecret": false,
-      "format": "none"
-    },
-    "dependentOn": [
-      {
-        "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage_1",
-        "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage"
-      }
-    ],
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationSimpleSettingDefinition",
-    "id": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage_recoverymessage_input"
-  },
-  {
-    "description": "This policy setting lets you configure the entire recovery message or replace the existing URL that are displayed on the pre-boot key recovery screen when the OS drive is locked.\n\nIf you select the \"Use default recovery message and URL\" option, the default BitLocker recovery message and URL will be displayed in the pre-boot key recovery screen. If you have previously configured a custom recovery message or URL and want to revert to the default message, you must keep the policy enabled and select the \"Use default recovery message and URL\" option.\n\nIf you select the \"Use custom recovery message\" option, the message you type in the \"Custom recovery message option\" text box will be displayed in the pre-boot key recovery screen. If a recovery URL is available, include it in the message.\n\nIf you select the \"Use custom recovery URL\" option, the URL you type in the \"Custom recovery URL option\" text box will replace the default URL in the default recovery message, which will be displayed in the pre-boot key recovery screen.\n\nNote: Not all characters and languages are supported in pre-boot. It is strongly recommended that you test that the characters you use for the custom message or URL appear correctly on the pre-boot recovery screen.\n      ",
-    "displayName": "Configure pre-boot recovery message and URL",
-    "rootDefinitionId": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage",
-    "baseUri": "./Device/Vendor/MSFT/BitLocker",
-    "referredSettingInformationList": [],
-    "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": 1
-    },
-    "keywords": [
-      "PrebootRecoveryInfo_Name",
-      "Configure pre-boot recovery message and URL",
-      "\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
-      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
-      "Operating System Drives"
-    ],
-    "helpText": "",
-    "applicability": {
-      "windowsSkus": [],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "1.0",
-      "technologies": "mdm",
-      "description": null,
-      "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
-      "requiredAzureAdTrustType": "none",
-      "platform": "windows10",
-      "minimumSupportedVersion": "10.0.15063"
-    },
-    "version": "639211570152152130",
-    "offsetUri": "/SystemDrivesRecoveryMessage",
-    "name": "PrebootRecoveryInfo_Name",
-    "visibility": "settingsCatalog,template",
-    "options": [
-      {
-        "itemId": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage_0",
         "dependedOnBy": [],
-        "description": null,
-        "dependentOn": [],
-        "name": "Disabled",
-        "optionValue": {
-          "value": 0,
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Disabled"
+        "itemId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_encryptionmethodwithxtsrdvdropdown_name_3"
       },
       {
-        "itemId": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage_1",
-        "dependedOnBy": [
+        "displayName": "AES-CBC 256-bit",
+        "description": null,
+        "name": "AES-CBC 256-bit",
+        "dependentOn": [
           {
-            "required": true,
-            "dependedOnBy": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage_prebootrecoveryinfodropdown_name"
-          },
-          {
-            "required": true,
-            "dependedOnBy": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage_recoverymessage_input"
-          },
-          {
-            "required": true,
-            "dependedOnBy": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage_recoveryurl_input"
+            "parentSettingId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype",
+            "dependentOn": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_1"
           }
         ],
-        "description": null,
-        "dependentOn": [],
-        "name": "Enabled",
         "optionValue": {
-          "value": 1,
+          "value": "4",
           "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
         },
         "helpText": null,
-        "displayName": "Enabled"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_encryptionmethodwithxtsrdvdropdown_name_4"
+      },
+      {
+        "displayName": "XTS-AES 128-bit",
+        "description": null,
+        "name": "XTS-AES 128-bit",
+        "dependentOn": [
+          {
+            "parentSettingId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype",
+            "dependentOn": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_1"
+          }
+        ],
+        "optionValue": {
+          "value": "6",
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_encryptionmethodwithxtsrdvdropdown_name_6"
+      },
+      {
+        "displayName": "XTS-AES 256-bit",
+        "description": null,
+        "name": "XTS-AES 256-bit",
+        "dependentOn": [
+          {
+            "parentSettingId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype",
+            "dependentOn": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_1"
+          }
+        ],
+        "optionValue": {
+          "value": "7",
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype_encryptionmethodwithxtsrdvdropdown_name_7"
       }
     ],
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp"
-    ],
-    "riskLevel": "low",
-    "categoryId": "acbc98d1-689b-4f9c-9c5a-e6bbf305e654",
-    "uxBehavior": "toggle",
-    "defaultOptionId": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage_0",
-    "accessTypes": "add,delete,get,replace",
+    "occurrence": {
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
+    },
     "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage"
+    "visibility": "settingsCatalog,template",
+    "keywords": [
+      "EncryptionMethodWithXts_Name",
+      "Choose drive encryption method and cipher strength (Windows 10 [Version 1511] and later)",
+      "\\Windows Components\\BitLocker Drive Encryption",
+      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption",
+      "BitLocker Drive Encryption"
+    ],
+    "infoUrls": [
+      "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp#encryptionmethodbydrivetype"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "0d37dddd-6575-485c-92dd-37a3c23edbf9",
+    "version": "639217359099772352",
+    "accessTypes": "none",
+    "displayName": "Select the encryption method for removable data drives:",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/BitLocker",
+    "helpText": "",
+    "description": "",
+    "rootDefinitionId": "device_vendor_msft_bitlocker_encryptionmethodbydrivetype",
+    "name": "EncryptionMethodWithXtsRdvDropDown_Name"
   },
   {
-    "description": "This policy setting allows you to configure the encryption type used by BitLocker Drive Encryption. This policy setting is applied when you turn on BitLocker. Changing the encryption type has no effect if the drive is already encrypted or if encryption is in progress. Choose full encryption to require that the entire drive be encrypted when BitLocker is turned on. Choose used space only encryption to require that only the portion of the drive used to store data is encrypted when BitLocker is turned on.\r\n\r\nIf you enable this policy setting the encryption type that BitLocker will use to encrypt drives is defined by this policy and the encryption type option will not be presented in the BitLocker setup wizard.\r\n\r\nIf you disable or do not configure this policy setting, the BitLocker setup wizard will ask the user to select the encryption type before turning on BitLocker.\r\n\r\n      \n ",
-    "displayName": "Enforce drive encryption type on fixed data drives",
-    "rootDefinitionId": "device_vendor_msft_bitlocker_fixeddrivesencryptiontype",
-    "baseUri": "./Device/Vendor/MSFT/BitLocker",
-    "referredSettingInformationList": [],
-    "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": 1
-    },
-    "keywords": [
-      "FDVEncryptionType_Name",
-      "Enforce drive encryption type on fixed data drives",
-      "\\Windows Components\\BitLocker Drive Encryption\\Fixed Data Drives",
-      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Fixed Data Drives",
-      "Fixed Data Drives"
-    ],
-    "helpText": "",
     "applicability": {
-      "windowsSkus": [],
+      "minimumSupportedVersion": "10.0.19041.1202",
       "maximumSupportedVersion": null,
       "configurationServiceProviderVersion": "5.0",
       "technologies": "mdm",
-      "description": null,
-      "deviceMode": "none",
-      "requiresAzureAd": false,
       "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
+      "windowsSkus": [],
+      "deviceMode": "none",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.19041.1202"
+      "description": null
     },
-    "version": "639211570152152130",
-    "offsetUri": "/FixedDrivesEncryptionType",
-    "name": "FDVEncryptionType_Name",
+    "defaultValue": {
+      "value": null,
+      "settingValueTemplateReference": null,
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
+    },
+    "uxBehavior": "default",
+    "offsetUri": "/IdentificationField",
+    "dependentOn": [
+      {
+        "parentSettingId": "device_vendor_msft_bitlocker_identificationfield",
+        "dependentOn": "device_vendor_msft_bitlocker_identificationfield_1"
+      }
+    ],
+    "dependedOnBy": [],
+    "id": "device_vendor_msft_bitlocker_identificationfield_identificationfield",
+    "riskLevel": "low",
+    "occurrence": {
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 1
+    },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationSimpleSettingDefinition",
     "visibility": "settingsCatalog,template",
+    "keywords": [
+      "IdentificationField_Name",
+      "Provide the unique identifiers for your organization",
+      "\\Windows Components\\BitLocker Drive Encryption",
+      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption",
+      "BitLocker Drive Encryption"
+    ],
+    "infoUrls": [],
+    "referredSettingInformationList": [],
+    "categoryId": "0d37dddd-6575-485c-92dd-37a3c23edbf9",
+    "version": "639217359099772352",
+    "accessTypes": "none",
+    "displayName": "BitLocker identification field:",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/BitLocker",
+    "valueDefinition": {
+      "fileTypes": [],
+      "isSecret": false,
+      "format": "none",
+      "inputValidationSchema": null,
+      "minimumLength": 0,
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValueDefinition",
+      "maximumLength": 260
+    },
+    "helpText": "",
+    "description": "",
+    "rootDefinitionId": "device_vendor_msft_bitlocker_identificationfield",
+    "name": "IdentificationField"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_bitlocker_identificationfield_0",
+    "applicability": {
+      "minimumSupportedVersion": "10.0.19041.1202",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "5.0",
+      "technologies": "mdm",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
+      "windowsSkus": [],
+      "deviceMode": "none",
+      "requiredAzureAdTrustType": "none",
+      "platform": "windows10",
+      "description": null
+    },
+    "uxBehavior": "toggle",
+    "offsetUri": "/IdentificationField",
+    "id": "device_vendor_msft_bitlocker_identificationfield",
+    "riskLevel": "low",
     "options": [
       {
-        "itemId": "device_vendor_msft_bitlocker_fixeddrivesencryptiontype_0",
-        "dependedOnBy": [],
+        "displayName": "Disabled",
         "description": null,
-        "dependentOn": [],
         "name": "Disabled",
+        "dependentOn": [],
         "optionValue": {
           "value": 0,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Disabled"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_identificationfield_0"
       },
       {
-        "itemId": "device_vendor_msft_bitlocker_fixeddrivesencryptiontype_1",
-        "dependedOnBy": [
-          {
-            "required": true,
-            "dependedOnBy": "device_vendor_msft_bitlocker_fixeddrivesencryptiontype_fdvencryptiontypedropdown_name"
-          }
-        ],
+        "displayName": "Enabled",
         "description": null,
-        "dependentOn": [],
         "name": "Enabled",
+        "dependentOn": [],
         "optionValue": {
           "value": 1,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Enabled"
+        "dependedOnBy": [
+          {
+            "dependedOnBy": "device_vendor_msft_bitlocker_identificationfield_identificationfield",
+            "required": true
+          },
+          {
+            "dependedOnBy": "device_vendor_msft_bitlocker_identificationfield_secidentificationfield",
+            "required": true
+          }
+        ],
+        "itemId": "device_vendor_msft_bitlocker_identificationfield_1"
       }
     ],
-    "settingUsage": "configuration",
+    "occurrence": {
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 1
+    },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
+    "keywords": [
+      "IdentificationField_Name",
+      "Provide the unique identifiers for your organization",
+      "\\Windows Components\\BitLocker Drive Encryption",
+      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption",
+      "BitLocker Drive Encryption"
+    ],
     "infoUrls": [
       "https://docs.microsoft.com/windows/client-management/mdm/BitLocker-csp/"
     ],
-    "riskLevel": "low",
-    "categoryId": "a18508d1-fd74-4955-8032-3bd9219a0944",
-    "uxBehavior": "toggle",
-    "defaultOptionId": "device_vendor_msft_bitlocker_fixeddrivesencryptiontype_0",
+    "referredSettingInformationList": [],
+    "categoryId": "0d37dddd-6575-485c-92dd-37a3c23edbf9",
+    "version": "639217359099772352",
     "accessTypes": "add,delete,get,replace",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_bitlocker_fixeddrivesencryptiontype"
+    "displayName": "Provide the unique identifiers for your organization",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/BitLocker",
+    "helpText": "",
+    "description": "This policy setting allows you to associate unique organizational identifiers to a new drive that is enabled with BitLocker. These identifiers are stored as the identification field and allowed identification field. The identification field allows you to associate a unique organizational identifier to BitLocker-protected drives. This identifier is automatically added to new BitLocker-protected drives and can be updated on existing BitLocker-protected drives using the manage-bde command-line tool. An identification field is required for management of certificate-based data recovery agents on BitLocker-protected drives and for potential updates to the BitLocker To Go Reader. BitLocker will only manage and update data recovery agents when the identification field on the drive matches the value configured in the identification field. In a similar manner, BitLocker will only update the BitLocker To Go Reader when the identification field on the drive matches the value configured for the identification field.\r\n\r\nThe allowed identification field is used in combination with the \"Deny write access to removable drives not protected by BitLocker\" policy setting to help control the use of removable drives in your organization. It is a comma separated list of identification fields from your organization or other external organizations.\r\n\r\nYou can configure the identification fields on existing drives by using manage-bde.exe.\r\n\r\nIf you enable this policy setting, you can configure the identification field on the BitLocker-protected drive and any allowed identification field used by your organization.\r\n\r\nWhen a BitLocker-protected drive is mounted on another BitLocker-enabled computer the identification field and allowed identification field will be used to determine whether the drive is from an outside organization.\r\n\r\nIf you disable or do not configure this policy setting, the identification field is not required.\r\n\r\nNote: Identification fields are required for management of certificate-based data recovery agents on BitLocker-protected drives. BitLocker will only manage and update certificate-based data recovery agents when the identification field is present on a drive and is identical to the value configured on the computer. The identification field can be any value of 260 characters or fewer.\r\n\r\n      \n ",
+    "rootDefinitionId": "device_vendor_msft_bitlocker_identificationfield",
+    "name": "IdentificationField_Name"
   },
   {
-    "description": "",
-    "displayName": "Select the encryption type:",
-    "rootDefinitionId": "device_vendor_msft_bitlocker_fixeddrivesencryptiontype",
-    "baseUri": "./Device/Vendor/MSFT/BitLocker",
-    "referredSettingInformationList": [],
-    "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": null
+    "applicability": {
+      "minimumSupportedVersion": "10.0.19041.1202",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "5.0",
+      "technologies": "mdm",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
+      "windowsSkus": [],
+      "deviceMode": "none",
+      "requiredAzureAdTrustType": "none",
+      "platform": "windows10",
+      "description": null
     },
+    "defaultValue": {
+      "value": null,
+      "settingValueTemplateReference": null,
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
+    },
+    "uxBehavior": "default",
+    "offsetUri": "/IdentificationField",
+    "dependentOn": [
+      {
+        "parentSettingId": "device_vendor_msft_bitlocker_identificationfield",
+        "dependentOn": "device_vendor_msft_bitlocker_identificationfield_1"
+      }
+    ],
+    "dependedOnBy": [],
+    "id": "device_vendor_msft_bitlocker_identificationfield_secidentificationfield",
+    "riskLevel": "low",
+    "occurrence": {
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 1
+    },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationSimpleSettingDefinition",
+    "visibility": "settingsCatalog,template",
+    "keywords": [
+      "IdentificationField_Name",
+      "Provide the unique identifiers for your organization",
+      "\\Windows Components\\BitLocker Drive Encryption",
+      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption",
+      "BitLocker Drive Encryption"
+    ],
+    "infoUrls": [],
+    "referredSettingInformationList": [],
+    "categoryId": "0d37dddd-6575-485c-92dd-37a3c23edbf9",
+    "version": "639217359099772352",
+    "accessTypes": "none",
+    "displayName": "Allowed BitLocker identification field:",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/BitLocker",
+    "valueDefinition": {
+      "fileTypes": [],
+      "isSecret": false,
+      "format": "none",
+      "inputValidationSchema": null,
+      "minimumLength": 0,
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValueDefinition",
+      "maximumLength": 260
+    },
+    "helpText": "",
+    "description": "",
+    "rootDefinitionId": "device_vendor_msft_bitlocker_identificationfield",
+    "name": "SecIdentificationField"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_bitlocker_systemdrivesencryptiontype_osencryptiontypedropdown_name_0",
+    "applicability": {
+      "minimumSupportedVersion": "10.0.19041.1202",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "5.0",
+      "technologies": "mdm",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
+      "windowsSkus": [],
+      "deviceMode": "none",
+      "requiredAzureAdTrustType": "none",
+      "platform": "windows10",
+      "description": null
+    },
+    "uxBehavior": "default",
+    "offsetUri": "/SystemDrivesEncryptionType",
+    "id": "device_vendor_msft_bitlocker_systemdrivesencryptiontype_osencryptiontypedropdown_name",
+    "riskLevel": "low",
+    "options": [
+      {
+        "displayName": "Allow user to choose (default)",
+        "description": null,
+        "name": "Allow user to choose (default)",
+        "dependentOn": [
+          {
+            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesencryptiontype",
+            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesencryptiontype_1"
+          }
+        ],
+        "optionValue": {
+          "value": "0",
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_systemdrivesencryptiontype_osencryptiontypedropdown_name_0"
+      },
+      {
+        "displayName": "Full encryption",
+        "description": null,
+        "name": "Full encryption",
+        "dependentOn": [
+          {
+            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesencryptiontype",
+            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesencryptiontype_1"
+          }
+        ],
+        "optionValue": {
+          "value": "1",
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_systemdrivesencryptiontype_osencryptiontypedropdown_name_1"
+      },
+      {
+        "displayName": "Used Space Only encryption",
+        "description": null,
+        "name": "Used Space Only encryption",
+        "dependentOn": [
+          {
+            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesencryptiontype",
+            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesencryptiontype_1"
+          }
+        ],
+        "optionValue": {
+          "value": "2",
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_systemdrivesencryptiontype_osencryptiontypedropdown_name_2"
+      }
+    ],
+    "occurrence": {
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 1
+    },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
+    "keywords": [
+      "OSEncryptionType_Name",
+      "Enforce drive encryption type on operating system drives",
+      "\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
+      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
+      "Operating System Drives"
+    ],
+    "infoUrls": [],
+    "referredSettingInformationList": [],
+    "categoryId": "acbc98d1-689b-4f9c-9c5a-e6bbf305e654",
+    "version": "639217359099772352",
+    "accessTypes": "none",
+    "displayName": "Select the encryption type:",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/BitLocker",
+    "helpText": "",
+    "description": "",
+    "rootDefinitionId": "device_vendor_msft_bitlocker_systemdrivesencryptiontype",
+    "name": "OSEncryptionTypeDropDown_Name"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_bitlocker_systemdrivesencryptiontype_0",
+    "applicability": {
+      "minimumSupportedVersion": "10.0.19041.1202",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "5.0",
+      "technologies": "mdm",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
+      "windowsSkus": [],
+      "deviceMode": "none",
+      "requiredAzureAdTrustType": "none",
+      "platform": "windows10",
+      "description": null
+    },
+    "uxBehavior": "toggle",
+    "offsetUri": "/SystemDrivesEncryptionType",
+    "id": "device_vendor_msft_bitlocker_systemdrivesencryptiontype",
+    "riskLevel": "low",
+    "options": [
+      {
+        "displayName": "Disabled",
+        "description": null,
+        "name": "Disabled",
+        "dependentOn": [],
+        "optionValue": {
+          "value": 0,
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_systemdrivesencryptiontype_0"
+      },
+      {
+        "displayName": "Enabled",
+        "description": null,
+        "name": "Enabled",
+        "dependentOn": [],
+        "optionValue": {
+          "value": 1,
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [
+          {
+            "dependedOnBy": "device_vendor_msft_bitlocker_systemdrivesencryptiontype_osencryptiontypedropdown_name",
+            "required": true
+          }
+        ],
+        "itemId": "device_vendor_msft_bitlocker_systemdrivesencryptiontype_1"
+      }
+    ],
+    "occurrence": {
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 1
+    },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
+    "keywords": [
+      "OSEncryptionType_Name",
+      "Enforce drive encryption type on operating system drives",
+      "\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
+      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
+      "Operating System Drives"
+    ],
+    "infoUrls": [
+      "https://docs.microsoft.com/windows/client-management/mdm/BitLocker-csp/"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "acbc98d1-689b-4f9c-9c5a-e6bbf305e654",
+    "version": "639217359099772352",
+    "accessTypes": "add,delete,get,replace",
+    "displayName": "Enforce drive encryption type on operating system drives",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/BitLocker",
+    "helpText": "",
+    "description": "This policy setting allows you to configure the encryption type used by BitLocker Drive Encryption. This policy setting is applied when you turn on BitLocker. Changing the encryption type has no effect if the drive is already encrypted or if encryption is in progress. Choose full encryption to require that the entire drive be encrypted when BitLocker is turned on. Choose used space only encryption to require that only the portion of the drive used to store data is encrypted when BitLocker is turned on.\r\n\r\nIf you enable this policy setting the encryption type that BitLocker will use to encrypt drives is defined by this policy and the encryption type option will not be presented in the BitLocker setup wizard.\r\n\r\nIf you disable or do not configure this policy setting, the BitLocker setup wizard will ask the user to select the encryption type before turning on BitLocker.\r\n\r\n      \n ",
+    "rootDefinitionId": "device_vendor_msft_bitlocker_systemdrivesencryptiontype",
+    "name": "OSEncryptionType_Name"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_0",
+    "applicability": {
+      "minimumSupportedVersion": "10.0.15063",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "1.0",
+      "technologies": "mdm",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
+      "windowsSkus": [],
+      "deviceMode": "none",
+      "requiredAzureAdTrustType": "none",
+      "platform": "windows10",
+      "description": null
+    },
+    "uxBehavior": "toggle",
+    "offsetUri": "/SystemDrivesRequireStartupAuthentication",
+    "id": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication",
+    "riskLevel": "low",
+    "options": [
+      {
+        "displayName": "Disabled",
+        "description": null,
+        "name": "Disabled",
+        "dependentOn": [],
+        "optionValue": {
+          "value": 0,
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_0"
+      },
+      {
+        "displayName": "Enabled",
+        "description": null,
+        "name": "Enabled",
+        "dependentOn": [],
+        "optionValue": {
+          "value": 1,
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [
+          {
+            "dependedOnBy": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configurenontpmstartupkeyusage_name",
+            "required": true
+          },
+          {
+            "dependedOnBy": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configuretpmstartupkeyusagedropdown_name",
+            "required": true
+          },
+          {
+            "dependedOnBy": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configurepinusagedropdown_name",
+            "required": true
+          },
+          {
+            "dependedOnBy": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configuretpmpinkeyusagedropdown_name",
+            "required": true
+          },
+          {
+            "dependedOnBy": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configuretpmusagedropdown_name",
+            "required": true
+          }
+        ],
+        "itemId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_1"
+      }
+    ],
+    "occurrence": {
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
+    },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
+    "keywords": [
+      "ConfigureAdvancedStartup_Name",
+      "Require additional authentication at startup",
+      "\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
+      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
+      "Operating System Drives"
+    ],
+    "infoUrls": [
+      "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "acbc98d1-689b-4f9c-9c5a-e6bbf305e654",
+    "version": "639217359099772352",
+    "accessTypes": "add,delete,get,replace",
+    "displayName": "Require additional authentication at startup",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/BitLocker",
+    "helpText": "",
+    "description": "This policy setting allows you to configure whether BitLocker requires additional authentication each time the computer starts and whether you are using BitLocker with or without a Trusted Platform Module (TPM). This policy setting is applied when you turn on BitLocker.\n\nNote: Only one of the additional authentication options can be required at startup, otherwise a policy error occurs.\n\nIf you want to use BitLocker on a computer without a TPM, select the \"Allow BitLocker without a compatible TPM\" check box. In this mode either a password or a USB drive is required for start-up. When using a startup key, the key information used to encrypt the drive is stored on the USB drive, creating a USB key. When the USB key is inserted the access to the drive is authenticated and the drive is accessible. If the USB key is lost or unavailable or if you have forgotten the password then you will need to use one of the BitLocker recovery options to access the drive.\n\nOn a computer with a compatible TPM, four types of authentication methods can be used at startup to provide added protection for encrypted data. When the computer starts, it can use only the TPM for authentication, or it can also require insertion of a USB flash drive containing a startup key, the entry of a 6-digit to 20-digit personal identification number (PIN), or both.\n\nIf you enable this policy setting, users can configure advanced startup options in the BitLocker setup wizard.\n\nIf you disable or do not configure this policy setting, users can configure only basic options on computers with a TPM.\n\nNote: If you want to require the use of a startup PIN and a USB flash drive, you must configure BitLocker settings using the command-line tool manage-bde instead of the BitLocker Drive Encryption setup wizard.\n\n",
+    "rootDefinitionId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication",
+    "name": "ConfigureAdvancedStartup_Name"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configuretpmstartupkeyusagedropdown_name_2",
+    "applicability": {
+      "minimumSupportedVersion": "10.0.15063",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "1.0",
+      "technologies": "mdm",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
+      "windowsSkus": [],
+      "deviceMode": "none",
+      "requiredAzureAdTrustType": "none",
+      "platform": "windows10",
+      "description": null
+    },
+    "uxBehavior": "default",
+    "offsetUri": "/SystemDrivesRequireStartupAuthentication",
+    "id": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configuretpmstartupkeyusagedropdown_name",
+    "riskLevel": "low",
+    "options": [
+      {
+        "displayName": "Allow startup key with TPM",
+        "description": null,
+        "name": "Allow startup key with TPM",
+        "dependentOn": [
+          {
+            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication",
+            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_1"
+          }
+        ],
+        "optionValue": {
+          "value": "2",
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configuretpmstartupkeyusagedropdown_name_2"
+      },
+      {
+        "displayName": "Require startup key with TPM",
+        "description": null,
+        "name": "Require startup key with TPM",
+        "dependentOn": [
+          {
+            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication",
+            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_1"
+          }
+        ],
+        "optionValue": {
+          "value": "1",
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configuretpmstartupkeyusagedropdown_name_1"
+      },
+      {
+        "displayName": "Do not allow startup key with TPM",
+        "description": null,
+        "name": "Do not allow startup key with TPM",
+        "dependentOn": [
+          {
+            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication",
+            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_1"
+          }
+        ],
+        "optionValue": {
+          "value": "0",
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configuretpmstartupkeyusagedropdown_name_0"
+      }
+    ],
+    "occurrence": {
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
+    },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
+    "keywords": [
+      "ConfigureAdvancedStartup_Name",
+      "Require additional authentication at startup",
+      "\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
+      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
+      "Operating System Drives"
+    ],
+    "infoUrls": [
+      "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "acbc98d1-689b-4f9c-9c5a-e6bbf305e654",
+    "version": "639217359099772352",
+    "accessTypes": "none",
+    "displayName": "Configure TPM startup key:",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/BitLocker",
+    "helpText": "",
+    "description": "",
+    "rootDefinitionId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication",
+    "name": "ConfigureTPMStartupKeyUsageDropDown_Name"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configuretpmpinkeyusagedropdown_name_2",
+    "applicability": {
+      "minimumSupportedVersion": "10.0.15063",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "1.0",
+      "technologies": "mdm",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
+      "windowsSkus": [],
+      "deviceMode": "none",
+      "requiredAzureAdTrustType": "none",
+      "platform": "windows10",
+      "description": null
+    },
+    "uxBehavior": "default",
+    "offsetUri": "/SystemDrivesRequireStartupAuthentication",
+    "id": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configuretpmpinkeyusagedropdown_name",
+    "riskLevel": "low",
+    "options": [
+      {
+        "displayName": "Allow startup key and PIN with TPM",
+        "description": null,
+        "name": "Allow startup key and PIN with TPM",
+        "dependentOn": [
+          {
+            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication",
+            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_1"
+          }
+        ],
+        "optionValue": {
+          "value": "2",
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configuretpmpinkeyusagedropdown_name_2"
+      },
+      {
+        "displayName": "Require startup key and PIN with TPM",
+        "description": null,
+        "name": "Require startup key and PIN with TPM",
+        "dependentOn": [
+          {
+            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication",
+            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_1"
+          }
+        ],
+        "optionValue": {
+          "value": "1",
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configuretpmpinkeyusagedropdown_name_1"
+      },
+      {
+        "displayName": "Do not allow startup key and PIN with TPM",
+        "description": null,
+        "name": "Do not allow startup key and PIN with TPM",
+        "dependentOn": [
+          {
+            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication",
+            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_1"
+          }
+        ],
+        "optionValue": {
+          "value": "0",
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configuretpmpinkeyusagedropdown_name_0"
+      }
+    ],
+    "occurrence": {
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
+    },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
+    "keywords": [
+      "ConfigureAdvancedStartup_Name",
+      "Require additional authentication at startup",
+      "\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
+      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
+      "Operating System Drives"
+    ],
+    "infoUrls": [
+      "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "acbc98d1-689b-4f9c-9c5a-e6bbf305e654",
+    "version": "639217359099772352",
+    "accessTypes": "none",
+    "displayName": "Configure TPM startup key and PIN:",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/BitLocker",
+    "helpText": "",
+    "description": "",
+    "rootDefinitionId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication",
+    "name": "ConfigureTPMPINKeyUsageDropDown_Name"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configurenontpmstartupkeyusage_name_1",
+    "applicability": {
+      "minimumSupportedVersion": "10.0.15063",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "1.0",
+      "technologies": "mdm",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
+      "windowsSkus": [],
+      "deviceMode": "none",
+      "requiredAzureAdTrustType": "none",
+      "platform": "windows10",
+      "description": null
+    },
+    "uxBehavior": "toggle",
+    "offsetUri": "/SystemDrivesRequireStartupAuthentication",
+    "id": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configurenontpmstartupkeyusage_name",
+    "riskLevel": "low",
+    "options": [
+      {
+        "displayName": "False",
+        "description": null,
+        "name": "False",
+        "dependentOn": [
+          {
+            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication",
+            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_1"
+          }
+        ],
+        "optionValue": {
+          "value": 0,
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configurenontpmstartupkeyusage_name_0"
+      },
+      {
+        "displayName": "True",
+        "description": null,
+        "name": "True",
+        "dependentOn": [
+          {
+            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication",
+            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_1"
+          }
+        ],
+        "optionValue": {
+          "value": 1,
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configurenontpmstartupkeyusage_name_1"
+      }
+    ],
+    "occurrence": {
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
+    },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
+    "keywords": [
+      "ConfigureAdvancedStartup_Name",
+      "Require additional authentication at startup",
+      "\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
+      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
+      "Operating System Drives"
+    ],
+    "infoUrls": [
+      "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "acbc98d1-689b-4f9c-9c5a-e6bbf305e654",
+    "version": "639217359099772352",
+    "accessTypes": "none",
+    "displayName": "Allow BitLocker without a compatible TPM (requires a password or a startup key on a USB flash drive)",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/BitLocker",
+    "helpText": "",
+    "description": "",
+    "rootDefinitionId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication",
+    "name": "ConfigureNonTPMStartupKeyUsage_Name"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configuretpmusagedropdown_name_2",
+    "applicability": {
+      "minimumSupportedVersion": "10.0.15063",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "1.0",
+      "technologies": "mdm",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
+      "windowsSkus": [],
+      "deviceMode": "none",
+      "requiredAzureAdTrustType": "none",
+      "platform": "windows10",
+      "description": null
+    },
+    "uxBehavior": "default",
+    "offsetUri": "/SystemDrivesRequireStartupAuthentication",
+    "id": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configuretpmusagedropdown_name",
+    "riskLevel": "low",
+    "options": [
+      {
+        "displayName": "Allow TPM",
+        "description": null,
+        "name": "Allow TPM",
+        "dependentOn": [
+          {
+            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication",
+            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_1"
+          }
+        ],
+        "optionValue": {
+          "value": "2",
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configuretpmusagedropdown_name_2"
+      },
+      {
+        "displayName": "Require TPM",
+        "description": null,
+        "name": "Require TPM",
+        "dependentOn": [
+          {
+            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication",
+            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_1"
+          }
+        ],
+        "optionValue": {
+          "value": "1",
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configuretpmusagedropdown_name_1"
+      },
+      {
+        "displayName": "Do not allow TPM",
+        "description": null,
+        "name": "Do not allow TPM",
+        "dependentOn": [
+          {
+            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication",
+            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_1"
+          }
+        ],
+        "optionValue": {
+          "value": "0",
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configuretpmusagedropdown_name_0"
+      }
+    ],
+    "occurrence": {
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
+    },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
+    "keywords": [
+      "ConfigureAdvancedStartup_Name",
+      "Require additional authentication at startup",
+      "\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
+      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
+      "Operating System Drives"
+    ],
+    "infoUrls": [
+      "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "acbc98d1-689b-4f9c-9c5a-e6bbf305e654",
+    "version": "639217359099772352",
+    "accessTypes": "none",
+    "displayName": "Configure TPM startup:",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/BitLocker",
+    "helpText": "",
+    "description": "",
+    "rootDefinitionId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication",
+    "name": "ConfigureTPMUsageDropDown_Name"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configurepinusagedropdown_name_2",
+    "applicability": {
+      "minimumSupportedVersion": "10.0.15063",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "1.0",
+      "technologies": "mdm",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
+      "windowsSkus": [],
+      "deviceMode": "none",
+      "requiredAzureAdTrustType": "none",
+      "platform": "windows10",
+      "description": null
+    },
+    "uxBehavior": "default",
+    "offsetUri": "/SystemDrivesRequireStartupAuthentication",
+    "id": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configurepinusagedropdown_name",
+    "riskLevel": "low",
+    "options": [
+      {
+        "displayName": "Allow startup PIN with TPM",
+        "description": null,
+        "name": "Allow startup PIN with TPM",
+        "dependentOn": [
+          {
+            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication",
+            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_1"
+          }
+        ],
+        "optionValue": {
+          "value": "2",
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configurepinusagedropdown_name_2"
+      },
+      {
+        "displayName": "Require startup PIN with TPM",
+        "description": null,
+        "name": "Require startup PIN with TPM",
+        "dependentOn": [
+          {
+            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication",
+            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_1"
+          }
+        ],
+        "optionValue": {
+          "value": "1",
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configurepinusagedropdown_name_1"
+      },
+      {
+        "displayName": "Do not allow startup PIN with TPM",
+        "description": null,
+        "name": "Do not allow startup PIN with TPM",
+        "dependentOn": [
+          {
+            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication",
+            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_1"
+          }
+        ],
+        "optionValue": {
+          "value": "0",
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication_configurepinusagedropdown_name_0"
+      }
+    ],
+    "occurrence": {
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
+    },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
+    "keywords": [
+      "ConfigureAdvancedStartup_Name",
+      "Require additional authentication at startup",
+      "\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
+      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
+      "Operating System Drives"
+    ],
+    "infoUrls": [
+      "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "acbc98d1-689b-4f9c-9c5a-e6bbf305e654",
+    "version": "639217359099772352",
+    "accessTypes": "none",
+    "displayName": "Configure TPM startup PIN:",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/BitLocker",
+    "helpText": "",
+    "description": "",
+    "rootDefinitionId": "device_vendor_msft_bitlocker_systemdrivesrequirestartupauthentication",
+    "name": "ConfigurePINUsageDropDown_Name"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osactivedirectorybackup_name_1",
+    "applicability": {
+      "minimumSupportedVersion": "10.0.15063",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "1.0",
+      "technologies": "mdm",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
+      "windowsSkus": [],
+      "deviceMode": "none",
+      "requiredAzureAdTrustType": "none",
+      "platform": "windows10",
+      "description": null
+    },
+    "uxBehavior": "toggle",
+    "offsetUri": "/SystemDrivesRecoveryOptions",
+    "id": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osactivedirectorybackup_name",
+    "riskLevel": "low",
+    "options": [
+      {
+        "displayName": "False",
+        "description": null,
+        "name": "False",
+        "dependentOn": [
+          {
+            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions",
+            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_1"
+          }
+        ],
+        "optionValue": {
+          "value": 0,
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osactivedirectorybackup_name_0"
+      },
+      {
+        "displayName": "True",
+        "description": null,
+        "name": "True",
+        "dependentOn": [
+          {
+            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions",
+            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_1"
+          }
+        ],
+        "optionValue": {
+          "value": 1,
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osactivedirectorybackup_name_1"
+      }
+    ],
+    "occurrence": {
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
+    },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
+    "keywords": [
+      "OSRecoveryUsage_Name",
+      "Choose how BitLocker-protected operating system drives can be recovered",
+      "\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
+      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
+      "Operating System Drives"
+    ],
+    "infoUrls": [
+      "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "acbc98d1-689b-4f9c-9c5a-e6bbf305e654",
+    "version": "639217359099772352",
+    "accessTypes": "none",
+    "displayName": "Save BitLocker recovery information to AD DS for operating system drives",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/BitLocker",
+    "helpText": "",
+    "description": "",
+    "rootDefinitionId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions",
+    "name": "OSActiveDirectoryBackup_Name"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osrequireactivedirectorybackup_name_0",
+    "applicability": {
+      "minimumSupportedVersion": "10.0.15063",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "1.0",
+      "technologies": "mdm",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
+      "windowsSkus": [],
+      "deviceMode": "none",
+      "requiredAzureAdTrustType": "none",
+      "platform": "windows10",
+      "description": null
+    },
+    "uxBehavior": "toggle",
+    "offsetUri": "/SystemDrivesRecoveryOptions",
+    "id": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osrequireactivedirectorybackup_name",
+    "riskLevel": "low",
+    "options": [
+      {
+        "displayName": "False",
+        "description": null,
+        "name": "False",
+        "dependentOn": [
+          {
+            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions",
+            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_1"
+          }
+        ],
+        "optionValue": {
+          "value": 0,
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osrequireactivedirectorybackup_name_0"
+      },
+      {
+        "displayName": "True",
+        "description": null,
+        "name": "True",
+        "dependentOn": [
+          {
+            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions",
+            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_1"
+          }
+        ],
+        "optionValue": {
+          "value": 1,
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osrequireactivedirectorybackup_name_1"
+      }
+    ],
+    "occurrence": {
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
+    },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
+    "keywords": [
+      "OSRecoveryUsage_Name",
+      "Choose how BitLocker-protected operating system drives can be recovered",
+      "\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
+      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
+      "Operating System Drives"
+    ],
+    "infoUrls": [
+      "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "acbc98d1-689b-4f9c-9c5a-e6bbf305e654",
+    "version": "639217359099772352",
+    "accessTypes": "none",
+    "displayName": "Do not enable BitLocker until recovery information is stored to AD DS for operating system drives",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/BitLocker",
+    "helpText": "",
+    "description": "",
+    "rootDefinitionId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions",
+    "name": "OSRequireActiveDirectoryBackup_Name"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osrecoverypasswordusagedropdown_name_2",
+    "applicability": {
+      "minimumSupportedVersion": "10.0.15063",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "1.0",
+      "technologies": "mdm",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
+      "windowsSkus": [],
+      "deviceMode": "none",
+      "requiredAzureAdTrustType": "none",
+      "platform": "windows10",
+      "description": null
+    },
+    "uxBehavior": "default",
+    "offsetUri": "/SystemDrivesRecoveryOptions",
+    "id": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osrecoverypasswordusagedropdown_name",
+    "riskLevel": "low",
+    "options": [
+      {
+        "displayName": "Allow 48-digit recovery password",
+        "description": null,
+        "name": "Allow 48-digit recovery password",
+        "dependentOn": [
+          {
+            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions",
+            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_1"
+          }
+        ],
+        "optionValue": {
+          "value": "2",
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osrecoverypasswordusagedropdown_name_2"
+      },
+      {
+        "displayName": "Require 48-digit recovery password",
+        "description": null,
+        "name": "Require 48-digit recovery password",
+        "dependentOn": [
+          {
+            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions",
+            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_1"
+          }
+        ],
+        "optionValue": {
+          "value": "1",
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osrecoverypasswordusagedropdown_name_1"
+      },
+      {
+        "displayName": "Do not allow 48-digit recovery password",
+        "description": null,
+        "name": "Do not allow 48-digit recovery password",
+        "dependentOn": [
+          {
+            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions",
+            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_1"
+          }
+        ],
+        "optionValue": {
+          "value": "0",
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osrecoverypasswordusagedropdown_name_0"
+      }
+    ],
+    "occurrence": {
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
+    },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
+    "keywords": [
+      "OSRecoveryUsage_Name",
+      "Choose how BitLocker-protected operating system drives can be recovered",
+      "\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
+      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
+      "Operating System Drives"
+    ],
+    "infoUrls": [
+      "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "acbc98d1-689b-4f9c-9c5a-e6bbf305e654",
+    "version": "639217359099772352",
+    "accessTypes": "none",
+    "displayName": "Configure user storage of BitLocker recovery information:",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/BitLocker",
+    "helpText": "",
+    "description": "",
+    "rootDefinitionId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions",
+    "name": "OSRecoveryPasswordUsageDropDown_Name"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osallowdra_name_1",
+    "applicability": {
+      "minimumSupportedVersion": "10.0.15063",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "1.0",
+      "technologies": "mdm",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
+      "windowsSkus": [],
+      "deviceMode": "none",
+      "requiredAzureAdTrustType": "none",
+      "platform": "windows10",
+      "description": null
+    },
+    "uxBehavior": "toggle",
+    "offsetUri": "/SystemDrivesRecoveryOptions",
+    "id": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osallowdra_name",
+    "riskLevel": "low",
+    "options": [
+      {
+        "displayName": "False",
+        "description": null,
+        "name": "False",
+        "dependentOn": [
+          {
+            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions",
+            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_1"
+          }
+        ],
+        "optionValue": {
+          "value": 0,
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osallowdra_name_0"
+      },
+      {
+        "displayName": "True",
+        "description": null,
+        "name": "True",
+        "dependentOn": [
+          {
+            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions",
+            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_1"
+          }
+        ],
+        "optionValue": {
+          "value": 1,
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osallowdra_name_1"
+      }
+    ],
+    "occurrence": {
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
+    },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
+    "keywords": [
+      "OSRecoveryUsage_Name",
+      "Choose how BitLocker-protected operating system drives can be recovered",
+      "\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
+      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
+      "Operating System Drives"
+    ],
+    "infoUrls": [
+      "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "acbc98d1-689b-4f9c-9c5a-e6bbf305e654",
+    "version": "639217359099772352",
+    "accessTypes": "none",
+    "displayName": "Allow data recovery agent",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/BitLocker",
+    "helpText": "",
+    "description": "",
+    "rootDefinitionId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions",
+    "name": "OSAllowDRA_Name"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osactivedirectorybackupdropdown_name_1",
+    "applicability": {
+      "minimumSupportedVersion": "10.0.15063",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "1.0",
+      "technologies": "mdm",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
+      "windowsSkus": [],
+      "deviceMode": "none",
+      "requiredAzureAdTrustType": "none",
+      "platform": "windows10",
+      "description": null
+    },
+    "uxBehavior": "default",
+    "offsetUri": "/SystemDrivesRecoveryOptions",
+    "id": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osactivedirectorybackupdropdown_name",
+    "riskLevel": "low",
+    "options": [
+      {
+        "displayName": "Store recovery passwords and key packages",
+        "description": null,
+        "name": "Store recovery passwords and key packages",
+        "dependentOn": [
+          {
+            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions",
+            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_1"
+          }
+        ],
+        "optionValue": {
+          "value": "1",
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osactivedirectorybackupdropdown_name_1"
+      },
+      {
+        "displayName": "Store recovery passwords only",
+        "description": null,
+        "name": "Store recovery passwords only",
+        "dependentOn": [
+          {
+            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions",
+            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_1"
+          }
+        ],
+        "optionValue": {
+          "value": "2",
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osactivedirectorybackupdropdown_name_2"
+      }
+    ],
+    "occurrence": {
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
+    },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
+    "keywords": [
+      "OSRecoveryUsage_Name",
+      "Choose how BitLocker-protected operating system drives can be recovered",
+      "\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
+      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
+      "Operating System Drives"
+    ],
+    "infoUrls": [
+      "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "acbc98d1-689b-4f9c-9c5a-e6bbf305e654",
+    "version": "639217359099772352",
+    "accessTypes": "none",
+    "displayName": "Configure storage of BitLocker recovery information to AD DS:",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/BitLocker",
+    "helpText": "",
+    "description": "",
+    "rootDefinitionId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions",
+    "name": "OSActiveDirectoryBackupDropDown_Name"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_0",
+    "applicability": {
+      "minimumSupportedVersion": "10.0.15063",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "1.0",
+      "technologies": "mdm",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
+      "windowsSkus": [],
+      "deviceMode": "none",
+      "requiredAzureAdTrustType": "none",
+      "platform": "windows10",
+      "description": null
+    },
+    "uxBehavior": "toggle",
+    "offsetUri": "/SystemDrivesRecoveryOptions",
+    "id": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions",
+    "riskLevel": "low",
+    "options": [
+      {
+        "displayName": "Disabled",
+        "description": null,
+        "name": "Disabled",
+        "dependentOn": [],
+        "optionValue": {
+          "value": 0,
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_0"
+      },
+      {
+        "displayName": "Enabled",
+        "description": null,
+        "name": "Enabled",
+        "dependentOn": [],
+        "optionValue": {
+          "value": 1,
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [
+          {
+            "dependedOnBy": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osallowdra_name",
+            "required": true
+          },
+          {
+            "dependedOnBy": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osrecoverypasswordusagedropdown_name",
+            "required": true
+          },
+          {
+            "dependedOnBy": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osrecoverykeyusagedropdown_name",
+            "required": true
+          },
+          {
+            "dependedOnBy": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_oshiderecoverypage_name",
+            "required": true
+          },
+          {
+            "dependedOnBy": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osactivedirectorybackup_name",
+            "required": true
+          },
+          {
+            "dependedOnBy": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osrequireactivedirectorybackup_name",
+            "required": true
+          },
+          {
+            "dependedOnBy": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osactivedirectorybackupdropdown_name",
+            "required": true
+          }
+        ],
+        "itemId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_1"
+      }
+    ],
+    "occurrence": {
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
+    },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
+    "keywords": [
+      "OSRecoveryUsage_Name",
+      "Choose how BitLocker-protected operating system drives can be recovered",
+      "\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
+      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
+      "Operating System Drives"
+    ],
+    "infoUrls": [
+      "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "acbc98d1-689b-4f9c-9c5a-e6bbf305e654",
+    "version": "639217359099772352",
+    "accessTypes": "add,delete,get,replace",
+    "displayName": "Choose how BitLocker-protected operating system drives can be recovered",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/BitLocker",
+    "helpText": "",
+    "description": "This policy setting allows you to control how BitLocker-protected operating system drives are recovered in the absence of the required startup key information. This policy setting is applied when you turn on BitLocker.\n\nThe \"Allow certificate-based data recovery agent\" check box is used to specify whether a data recovery agent can be used with BitLocker-protected operating system drives. Before a data recovery agent can be used it must be added from the Public Key Policies item in either the Group Policy Management Console or the Local Group Policy Editor. Consult the BitLocker Drive Encryption Deployment Guide on Microsoft TechNet for more information about adding data recovery agents.\n\nIn \"Configure user storage of BitLocker recovery information\" select whether users are allowed, required, or not allowed to generate a 48-digit recovery password or a 256-bit recovery key.\n\nSelect \"Omit recovery options from the BitLocker setup wizard\" to prevent users from specifying recovery options when they turn on BitLocker on a drive. This means that you will not be able to specify which recovery option to use when you turn on BitLocker, instead BitLocker recovery options for the drive are determined by the policy setting.\n\nIn \"Save BitLocker recovery information to Active Directory Domain Services\", choose which BitLocker recovery information to store in AD DS for operating system drives. If you select \"Backup recovery password and key package\", both the BitLocker recovery password and key package are stored in AD DS. Storing the key package supports recovering data from a drive that has been physically corrupted. If you select \"Backup recovery password only,\" only the recovery password is stored in AD DS.\n\nSelect the \"Do not enable BitLocker until recovery information is stored in AD DS for operating system drives\" check box if you want to prevent users from enabling BitLocker unless the computer is connected to the domain and the backup of BitLocker recovery information to AD DS succeeds.\n\nNote: If the \"Do not enable BitLocker until recovery information is stored in AD DS for operating system drives\" check box is selected, a recovery password is automatically generated.\n\nIf you enable this policy setting, you can control the methods available to users to recover data from BitLocker-protected operating system drives.\n\nIf this policy setting is disabled or not configured, the default recovery options are supported for BitLocker recovery. By default a DRA is allowed, the recovery options can be specified by the user including the recovery password and recovery key, and recovery information is not backed up to AD DS.\n\n",
+    "rootDefinitionId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions",
+    "name": "OSRecoveryUsage_Name"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_oshiderecoverypage_name_0",
+    "applicability": {
+      "minimumSupportedVersion": "10.0.15063",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "1.0",
+      "technologies": "mdm",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
+      "windowsSkus": [],
+      "deviceMode": "none",
+      "requiredAzureAdTrustType": "none",
+      "platform": "windows10",
+      "description": null
+    },
+    "uxBehavior": "toggle",
+    "offsetUri": "/SystemDrivesRecoveryOptions",
+    "id": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_oshiderecoverypage_name",
+    "riskLevel": "low",
+    "options": [
+      {
+        "displayName": "False",
+        "description": null,
+        "name": "False",
+        "dependentOn": [
+          {
+            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions",
+            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_1"
+          }
+        ],
+        "optionValue": {
+          "value": 0,
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_oshiderecoverypage_name_0"
+      },
+      {
+        "displayName": "True",
+        "description": null,
+        "name": "True",
+        "dependentOn": [
+          {
+            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions",
+            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_1"
+          }
+        ],
+        "optionValue": {
+          "value": 1,
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_oshiderecoverypage_name_1"
+      }
+    ],
+    "occurrence": {
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
+    },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
+    "keywords": [
+      "OSRecoveryUsage_Name",
+      "Choose how BitLocker-protected operating system drives can be recovered",
+      "\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
+      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
+      "Operating System Drives"
+    ],
+    "infoUrls": [
+      "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "acbc98d1-689b-4f9c-9c5a-e6bbf305e654",
+    "version": "639217359099772352",
+    "accessTypes": "none",
+    "displayName": "Omit recovery options from the BitLocker setup wizard",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/BitLocker",
+    "helpText": "",
+    "description": "",
+    "rootDefinitionId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions",
+    "name": "OSHideRecoveryPage_Name"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osrecoverykeyusagedropdown_name_2",
+    "applicability": {
+      "minimumSupportedVersion": "10.0.15063",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "1.0",
+      "technologies": "mdm",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
+      "windowsSkus": [],
+      "deviceMode": "none",
+      "requiredAzureAdTrustType": "none",
+      "platform": "windows10",
+      "description": null
+    },
+    "uxBehavior": "default",
+    "offsetUri": "/SystemDrivesRecoveryOptions",
+    "id": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osrecoverykeyusagedropdown_name",
+    "riskLevel": "low",
+    "options": [
+      {
+        "displayName": "Allow 256-bit recovery key",
+        "description": null,
+        "name": "Allow 256-bit recovery key",
+        "dependentOn": [
+          {
+            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions",
+            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_1"
+          }
+        ],
+        "optionValue": {
+          "value": "2",
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osrecoverykeyusagedropdown_name_2"
+      },
+      {
+        "displayName": "Require 256-bit recovery key",
+        "description": null,
+        "name": "Require 256-bit recovery key",
+        "dependentOn": [
+          {
+            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions",
+            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_1"
+          }
+        ],
+        "optionValue": {
+          "value": "1",
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osrecoverykeyusagedropdown_name_1"
+      },
+      {
+        "displayName": "Do not allow 256-bit recovery key",
+        "description": null,
+        "name": "Do not allow 256-bit recovery key",
+        "dependentOn": [
+          {
+            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions",
+            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_1"
+          }
+        ],
+        "optionValue": {
+          "value": "0",
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions_osrecoverykeyusagedropdown_name_0"
+      }
+    ],
+    "occurrence": {
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
+    },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
+    "keywords": [
+      "OSRecoveryUsage_Name",
+      "Choose how BitLocker-protected operating system drives can be recovered",
+      "\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
+      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
+      "Operating System Drives"
+    ],
+    "infoUrls": [
+      "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "acbc98d1-689b-4f9c-9c5a-e6bbf305e654",
+    "version": "639217359099772352",
+    "accessTypes": "none",
+    "displayName": "OSRecoveryKeyUsageDropDown_Name",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/BitLocker",
+    "helpText": "",
+    "description": "",
+    "rootDefinitionId": "device_vendor_msft_bitlocker_systemdrivesrecoveryoptions",
+    "name": "OSRecoveryKeyUsageDropDown_Name"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage_prebootrecoveryinfodropdown_name_0",
+    "applicability": {
+      "minimumSupportedVersion": "10.0.15063",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "1.0",
+      "technologies": "mdm",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
+      "windowsSkus": [],
+      "deviceMode": "none",
+      "requiredAzureAdTrustType": "none",
+      "platform": "windows10",
+      "description": null
+    },
+    "uxBehavior": "default",
+    "offsetUri": "/SystemDrivesRecoveryMessage",
+    "id": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage_prebootrecoveryinfodropdown_name",
+    "riskLevel": "low",
+    "options": [
+      {
+        "displayName": "",
+        "description": null,
+        "name": "",
+        "dependentOn": [
+          {
+            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage",
+            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage_1"
+          }
+        ],
+        "optionValue": {
+          "value": "0",
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage_prebootrecoveryinfodropdown_name_0"
+      },
+      {
+        "displayName": "Use default recovery message and URL",
+        "description": null,
+        "name": "Use default recovery message and URL",
+        "dependentOn": [
+          {
+            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage",
+            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage_1"
+          }
+        ],
+        "optionValue": {
+          "value": "1",
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage_prebootrecoveryinfodropdown_name_1"
+      },
+      {
+        "displayName": "Use custom recovery message",
+        "description": null,
+        "name": "Use custom recovery message",
+        "dependentOn": [
+          {
+            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage",
+            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage_1"
+          }
+        ],
+        "optionValue": {
+          "value": "2",
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage_prebootrecoveryinfodropdown_name_2"
+      },
+      {
+        "displayName": "Use custom recovery URL",
+        "description": null,
+        "name": "Use custom recovery URL",
+        "dependentOn": [
+          {
+            "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage",
+            "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage_1"
+          }
+        ],
+        "optionValue": {
+          "value": "3",
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage_prebootrecoveryinfodropdown_name_3"
+      }
+    ],
+    "occurrence": {
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
+    },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
+    "keywords": [
+      "PrebootRecoveryInfo_Name",
+      "Configure pre-boot recovery message and URL",
+      "\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
+      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
+      "Operating System Drives"
+    ],
+    "infoUrls": [
+      "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "acbc98d1-689b-4f9c-9c5a-e6bbf305e654",
+    "version": "639217359099772352",
+    "accessTypes": "none",
+    "displayName": "Select an option for the pre-boot recovery message:",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/BitLocker",
+    "helpText": "",
+    "description": "",
+    "rootDefinitionId": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage",
+    "name": "PrebootRecoveryInfoDropDown_Name"
+  },
+  {
+    "applicability": {
+      "minimumSupportedVersion": "10.0.15063",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "1.0",
+      "technologies": "mdm",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
+      "windowsSkus": [],
+      "deviceMode": "none",
+      "requiredAzureAdTrustType": "none",
+      "platform": "windows10",
+      "description": null
+    },
+    "defaultValue": {
+      "value": null,
+      "settingValueTemplateReference": null,
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
+    },
+    "uxBehavior": "default",
+    "offsetUri": "/SystemDrivesRecoveryMessage",
+    "dependentOn": [
+      {
+        "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage",
+        "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage_1"
+      }
+    ],
+    "dependedOnBy": [],
+    "id": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage_recoveryurl_input",
+    "riskLevel": "low",
+    "occurrence": {
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
+    },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationSimpleSettingDefinition",
+    "visibility": "settingsCatalog,template",
+    "keywords": [
+      "PrebootRecoveryInfo_Name",
+      "Configure pre-boot recovery message and URL",
+      "\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
+      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
+      "Operating System Drives"
+    ],
+    "infoUrls": [
+      "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "acbc98d1-689b-4f9c-9c5a-e6bbf305e654",
+    "version": "639217359099772352",
+    "accessTypes": "none",
+    "displayName": "Custom recovery URL option:",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/BitLocker",
+    "valueDefinition": {
+      "fileTypes": [],
+      "isSecret": false,
+      "format": "none",
+      "inputValidationSchema": null,
+      "minimumLength": 0,
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValueDefinition",
+      "maximumLength": 500
+    },
+    "helpText": "",
+    "description": "",
+    "rootDefinitionId": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage",
+    "name": "RecoveryUrl_Input"
+  },
+  {
+    "applicability": {
+      "minimumSupportedVersion": "10.0.15063",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "1.0",
+      "technologies": "mdm",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
+      "windowsSkus": [],
+      "deviceMode": "none",
+      "requiredAzureAdTrustType": "none",
+      "platform": "windows10",
+      "description": null
+    },
+    "defaultValue": {
+      "value": null,
+      "settingValueTemplateReference": null,
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
+    },
+    "uxBehavior": "default",
+    "offsetUri": "/SystemDrivesRecoveryMessage",
+    "dependentOn": [
+      {
+        "parentSettingId": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage",
+        "dependentOn": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage_1"
+      }
+    ],
+    "dependedOnBy": [],
+    "id": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage_recoverymessage_input",
+    "riskLevel": "low",
+    "occurrence": {
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
+    },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationSimpleSettingDefinition",
+    "visibility": "settingsCatalog,template",
+    "keywords": [
+      "PrebootRecoveryInfo_Name",
+      "Configure pre-boot recovery message and URL",
+      "\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
+      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
+      "Operating System Drives"
+    ],
+    "infoUrls": [
+      "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "acbc98d1-689b-4f9c-9c5a-e6bbf305e654",
+    "version": "639217359099772352",
+    "accessTypes": "none",
+    "displayName": "Custom recovery message option:",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/BitLocker",
+    "valueDefinition": {
+      "fileTypes": [],
+      "isSecret": false,
+      "format": "none",
+      "inputValidationSchema": null,
+      "minimumLength": 0,
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValueDefinition",
+      "maximumLength": 900
+    },
+    "helpText": "",
+    "description": "",
+    "rootDefinitionId": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage",
+    "name": "RecoveryMessage_Input"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage_0",
+    "applicability": {
+      "minimumSupportedVersion": "10.0.15063",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "1.0",
+      "technologies": "mdm",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
+      "windowsSkus": [],
+      "deviceMode": "none",
+      "requiredAzureAdTrustType": "none",
+      "platform": "windows10",
+      "description": null
+    },
+    "uxBehavior": "toggle",
+    "offsetUri": "/SystemDrivesRecoveryMessage",
+    "id": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage",
+    "riskLevel": "low",
+    "options": [
+      {
+        "displayName": "Disabled",
+        "description": null,
+        "name": "Disabled",
+        "dependentOn": [],
+        "optionValue": {
+          "value": 0,
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage_0"
+      },
+      {
+        "displayName": "Enabled",
+        "description": null,
+        "name": "Enabled",
+        "dependentOn": [],
+        "optionValue": {
+          "value": 1,
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [
+          {
+            "dependedOnBy": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage_prebootrecoveryinfodropdown_name",
+            "required": true
+          },
+          {
+            "dependedOnBy": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage_recoverymessage_input",
+            "required": true
+          },
+          {
+            "dependedOnBy": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage_recoveryurl_input",
+            "required": true
+          }
+        ],
+        "itemId": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage_1"
+      }
+    ],
+    "occurrence": {
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
+    },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
+    "keywords": [
+      "PrebootRecoveryInfo_Name",
+      "Configure pre-boot recovery message and URL",
+      "\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
+      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Operating System Drives",
+      "Operating System Drives"
+    ],
+    "infoUrls": [
+      "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "acbc98d1-689b-4f9c-9c5a-e6bbf305e654",
+    "version": "639217359099772352",
+    "accessTypes": "add,delete,get,replace",
+    "displayName": "Configure pre-boot recovery message and URL",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/BitLocker",
+    "helpText": "",
+    "description": "This policy setting lets you configure the entire recovery message or replace the existing URL that are displayed on the pre-boot key recovery screen when the OS drive is locked.\n\nIf you select the \"Use default recovery message and URL\" option, the default BitLocker recovery message and URL will be displayed in the pre-boot key recovery screen. If you have previously configured a custom recovery message or URL and want to revert to the default message, you must keep the policy enabled and select the \"Use default recovery message and URL\" option.\n\nIf you select the \"Use custom recovery message\" option, the message you type in the \"Custom recovery message option\" text box will be displayed in the pre-boot key recovery screen. If a recovery URL is available, include it in the message.\n\nIf you select the \"Use custom recovery URL\" option, the URL you type in the \"Custom recovery URL option\" text box will replace the default URL in the default recovery message, which will be displayed in the pre-boot key recovery screen.\n\nNote: Not all characters and languages are supported in pre-boot. It is strongly recommended that you test that the characters you use for the custom message or URL appear correctly on the pre-boot recovery screen.\n      ",
+    "rootDefinitionId": "device_vendor_msft_bitlocker_systemdrivesrecoverymessage",
+    "name": "PrebootRecoveryInfo_Name"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_bitlocker_fixeddrivesencryptiontype_0",
+    "applicability": {
+      "minimumSupportedVersion": "10.0.19041.1202",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "5.0",
+      "technologies": "mdm",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
+      "windowsSkus": [],
+      "deviceMode": "none",
+      "requiredAzureAdTrustType": "none",
+      "platform": "windows10",
+      "description": null
+    },
+    "uxBehavior": "toggle",
+    "offsetUri": "/FixedDrivesEncryptionType",
+    "id": "device_vendor_msft_bitlocker_fixeddrivesencryptiontype",
+    "riskLevel": "low",
+    "options": [
+      {
+        "displayName": "Disabled",
+        "description": null,
+        "name": "Disabled",
+        "dependentOn": [],
+        "optionValue": {
+          "value": 0,
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_fixeddrivesencryptiontype_0"
+      },
+      {
+        "displayName": "Enabled",
+        "description": null,
+        "name": "Enabled",
+        "dependentOn": [],
+        "optionValue": {
+          "value": 1,
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [
+          {
+            "dependedOnBy": "device_vendor_msft_bitlocker_fixeddrivesencryptiontype_fdvencryptiontypedropdown_name",
+            "required": true
+          }
+        ],
+        "itemId": "device_vendor_msft_bitlocker_fixeddrivesencryptiontype_1"
+      }
+    ],
+    "occurrence": {
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 1
+    },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
     "keywords": [
       "FDVEncryptionType_Name",
       "Enforce drive encryption type on fixed data drives",
@@ -3765,277 +3741,190 @@ If you disable or do not configure this policy setting, the BitLocker setup wiza
       "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Fixed Data Drives",
       "Fixed Data Drives"
     ],
+    "infoUrls": [
+      "https://docs.microsoft.com/windows/client-management/mdm/BitLocker-csp/"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "a18508d1-fd74-4955-8032-3bd9219a0944",
+    "version": "639217359099772352",
+    "accessTypes": "add,delete,get,replace",
+    "displayName": "Enforce drive encryption type on fixed data drives",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/BitLocker",
     "helpText": "",
+    "description": "This policy setting allows you to configure the encryption type used by BitLocker Drive Encryption. This policy setting is applied when you turn on BitLocker. Changing the encryption type has no effect if the drive is already encrypted or if encryption is in progress. Choose full encryption to require that the entire drive be encrypted when BitLocker is turned on. Choose used space only encryption to require that only the portion of the drive used to store data is encrypted when BitLocker is turned on.\r\n\r\nIf you enable this policy setting the encryption type that BitLocker will use to encrypt drives is defined by this policy and the encryption type option will not be presented in the BitLocker setup wizard.\r\n\r\nIf you disable or do not configure this policy setting, the BitLocker setup wizard will ask the user to select the encryption type before turning on BitLocker.\r\n\r\n      \n ",
+    "rootDefinitionId": "device_vendor_msft_bitlocker_fixeddrivesencryptiontype",
+    "name": "FDVEncryptionType_Name"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_bitlocker_fixeddrivesencryptiontype_fdvencryptiontypedropdown_name_0",
     "applicability": {
-      "windowsSkus": [],
+      "minimumSupportedVersion": "10.0.19041.1202",
       "maximumSupportedVersion": null,
       "configurationServiceProviderVersion": "5.0",
       "technologies": "mdm",
-      "description": null,
-      "deviceMode": "none",
-      "requiresAzureAd": false,
       "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
+      "windowsSkus": [],
+      "deviceMode": "none",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.19041.1202"
+      "description": null
     },
-    "version": "639211570152152130",
+    "uxBehavior": "default",
     "offsetUri": "/FixedDrivesEncryptionType",
-    "name": "FDVEncryptionTypeDropDown_Name",
-    "visibility": "settingsCatalog,template",
+    "id": "device_vendor_msft_bitlocker_fixeddrivesencryptiontype_fdvencryptiontypedropdown_name",
+    "riskLevel": "low",
     "options": [
       {
-        "itemId": "device_vendor_msft_bitlocker_fixeddrivesencryptiontype_fdvencryptiontypedropdown_name_0",
-        "dependedOnBy": [],
+        "displayName": "Allow user to choose (default)",
         "description": null,
-        "dependentOn": [
-          {
-            "dependentOn": "device_vendor_msft_bitlocker_fixeddrivesencryptiontype_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_fixeddrivesencryptiontype"
-          }
-        ],
         "name": "Allow user to choose (default)",
+        "dependentOn": [
+          {
+            "parentSettingId": "device_vendor_msft_bitlocker_fixeddrivesencryptiontype",
+            "dependentOn": "device_vendor_msft_bitlocker_fixeddrivesencryptiontype_1"
+          }
+        ],
         "optionValue": {
           "value": "0",
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
         },
         "helpText": null,
-        "displayName": "Allow user to choose (default)"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_fixeddrivesencryptiontype_fdvencryptiontypedropdown_name_0"
       },
       {
-        "itemId": "device_vendor_msft_bitlocker_fixeddrivesencryptiontype_fdvencryptiontypedropdown_name_1",
-        "dependedOnBy": [],
+        "displayName": "Full encryption",
         "description": null,
-        "dependentOn": [
-          {
-            "dependentOn": "device_vendor_msft_bitlocker_fixeddrivesencryptiontype_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_fixeddrivesencryptiontype"
-          }
-        ],
         "name": "Full encryption",
+        "dependentOn": [
+          {
+            "parentSettingId": "device_vendor_msft_bitlocker_fixeddrivesencryptiontype",
+            "dependentOn": "device_vendor_msft_bitlocker_fixeddrivesencryptiontype_1"
+          }
+        ],
         "optionValue": {
           "value": "1",
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
         },
         "helpText": null,
-        "displayName": "Full encryption"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_fixeddrivesencryptiontype_fdvencryptiontypedropdown_name_1"
       },
       {
-        "itemId": "device_vendor_msft_bitlocker_fixeddrivesencryptiontype_fdvencryptiontypedropdown_name_2",
-        "dependedOnBy": [],
+        "displayName": "Used Space Only encryption",
         "description": null,
-        "dependentOn": [
-          {
-            "dependentOn": "device_vendor_msft_bitlocker_fixeddrivesencryptiontype_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_fixeddrivesencryptiontype"
-          }
-        ],
         "name": "Used Space Only encryption",
+        "dependentOn": [
+          {
+            "parentSettingId": "device_vendor_msft_bitlocker_fixeddrivesencryptiontype",
+            "dependentOn": "device_vendor_msft_bitlocker_fixeddrivesencryptiontype_1"
+          }
+        ],
         "optionValue": {
           "value": "2",
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
         },
         "helpText": null,
-        "displayName": "Used Space Only encryption"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_fixeddrivesencryptiontype_fdvencryptiontypedropdown_name_2"
       }
     ],
-    "settingUsage": "configuration",
+    "occurrence": {
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 1
+    },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
+    "keywords": [
+      "FDVEncryptionType_Name",
+      "Enforce drive encryption type on fixed data drives",
+      "\\Windows Components\\BitLocker Drive Encryption\\Fixed Data Drives",
+      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Fixed Data Drives",
+      "Fixed Data Drives"
+    ],
     "infoUrls": [],
-    "riskLevel": "low",
+    "referredSettingInformationList": [],
     "categoryId": "a18508d1-fd74-4955-8032-3bd9219a0944",
-    "uxBehavior": "default",
-    "defaultOptionId": "device_vendor_msft_bitlocker_fixeddrivesencryptiontype_fdvencryptiontypedropdown_name_0",
+    "version": "639217359099772352",
     "accessTypes": "none",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_bitlocker_fixeddrivesencryptiontype_fdvencryptiontypedropdown_name"
+    "displayName": "Select the encryption type:",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/BitLocker",
+    "helpText": "",
+    "description": "",
+    "rootDefinitionId": "device_vendor_msft_bitlocker_fixeddrivesencryptiontype",
+    "name": "FDVEncryptionTypeDropDown_Name"
   },
   {
-    "description": "",
-    "displayName": "Omit recovery options from the BitLocker setup wizard",
-    "rootDefinitionId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions",
-    "baseUri": "./Device/Vendor/MSFT/BitLocker",
-    "referredSettingInformationList": [],
-    "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": null
-    },
-    "keywords": [
-      "FDVRecoveryUsage_Name",
-      "Choose how BitLocker-protected fixed drives can be recovered",
-      "\\Windows Components\\BitLocker Drive Encryption\\Fixed Data Drives",
-      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Fixed Data Drives",
-      "Fixed Data Drives"
-    ],
-    "helpText": "",
-    "applicability": {
-      "windowsSkus": [],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "1.0",
-      "technologies": "mdm",
-      "description": null,
-      "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
-      "requiredAzureAdTrustType": "none",
-      "platform": "windows10",
-      "minimumSupportedVersion": "10.0.15063"
-    },
-    "version": "639211570152152130",
-    "offsetUri": "/FixedDrivesRecoveryOptions",
-    "name": "FDVHideRecoveryPage_Name",
-    "visibility": "settingsCatalog,template",
-    "options": [
-      {
-        "itemId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvhiderecoverypage_name_0",
-        "dependedOnBy": [],
-        "description": null,
-        "dependentOn": [
-          {
-            "dependentOn": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions"
-          }
-        ],
-        "name": "False",
-        "optionValue": {
-          "value": 0,
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
-        },
-        "helpText": null,
-        "displayName": "False"
-      },
-      {
-        "itemId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvhiderecoverypage_name_1",
-        "dependedOnBy": [],
-        "description": null,
-        "dependentOn": [
-          {
-            "dependentOn": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions"
-          }
-        ],
-        "name": "True",
-        "optionValue": {
-          "value": 1,
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
-        },
-        "helpText": null,
-        "displayName": "True"
-      }
-    ],
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp"
-    ],
-    "riskLevel": "low",
-    "categoryId": "a18508d1-fd74-4955-8032-3bd9219a0944",
-    "uxBehavior": "toggle",
     "defaultOptionId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvhiderecoverypage_name_0",
-    "accessTypes": "none",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvhiderecoverypage_name"
-  },
-  {
-    "description": "",
-    "displayName": "Save BitLocker recovery information to AD DS for fixed data drives",
-    "rootDefinitionId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions",
-    "baseUri": "./Device/Vendor/MSFT/BitLocker",
-    "referredSettingInformationList": [],
-    "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": null
-    },
-    "keywords": [
-      "FDVRecoveryUsage_Name",
-      "Choose how BitLocker-protected fixed drives can be recovered",
-      "\\Windows Components\\BitLocker Drive Encryption\\Fixed Data Drives",
-      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Fixed Data Drives",
-      "Fixed Data Drives"
-    ],
-    "helpText": "",
     "applicability": {
-      "windowsSkus": [],
+      "minimumSupportedVersion": "10.0.15063",
       "maximumSupportedVersion": null,
       "configurationServiceProviderVersion": "1.0",
       "technologies": "mdm",
-      "description": null,
-      "deviceMode": "none",
-      "requiresAzureAd": false,
       "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
+      "windowsSkus": [],
+      "deviceMode": "none",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.15063"
+      "description": null
     },
-    "version": "639211570152152130",
+    "uxBehavior": "toggle",
     "offsetUri": "/FixedDrivesRecoveryOptions",
-    "name": "FDVActiveDirectoryBackup_Name",
-    "visibility": "settingsCatalog,template",
+    "id": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvhiderecoverypage_name",
+    "riskLevel": "low",
     "options": [
       {
-        "itemId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvactivedirectorybackup_name_0",
-        "dependedOnBy": [],
+        "displayName": "False",
         "description": null,
+        "name": "False",
         "dependentOn": [
           {
-            "dependentOn": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions"
+            "parentSettingId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions",
+            "dependentOn": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_1"
           }
         ],
-        "name": "False",
         "optionValue": {
           "value": 0,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "False"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvhiderecoverypage_name_0"
       },
       {
-        "itemId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvactivedirectorybackup_name_1",
-        "dependedOnBy": [],
+        "displayName": "True",
         "description": null,
+        "name": "True",
         "dependentOn": [
           {
-            "dependentOn": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions"
+            "parentSettingId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions",
+            "dependentOn": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_1"
           }
         ],
-        "name": "True",
         "optionValue": {
           "value": 1,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "True"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvhiderecoverypage_name_1"
       }
     ],
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp"
-    ],
-    "riskLevel": "low",
-    "categoryId": "a18508d1-fd74-4955-8032-3bd9219a0944",
-    "uxBehavior": "toggle",
-    "defaultOptionId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvactivedirectorybackup_name_1",
-    "accessTypes": "none",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvactivedirectorybackup_name"
-  },
-  {
-    "description": "",
-    "displayName": "Configure user storage of BitLocker recovery information:",
-    "rootDefinitionId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions",
-    "baseUri": "./Device/Vendor/MSFT/BitLocker",
-    "referredSettingInformationList": [],
     "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": null
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
     },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
     "keywords": [
       "FDVRecoveryUsage_Name",
       "Choose how BitLocker-protected fixed drives can be recovered",
@@ -4043,105 +3932,192 @@ If you disable or do not configure this policy setting, the BitLocker setup wiza
       "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Fixed Data Drives",
       "Fixed Data Drives"
     ],
+    "infoUrls": [
+      "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "a18508d1-fd74-4955-8032-3bd9219a0944",
+    "version": "639217359099772352",
+    "accessTypes": "none",
+    "displayName": "Omit recovery options from the BitLocker setup wizard",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/BitLocker",
     "helpText": "",
+    "description": "",
+    "rootDefinitionId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions",
+    "name": "FDVHideRecoveryPage_Name"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvactivedirectorybackup_name_1",
     "applicability": {
-      "windowsSkus": [],
+      "minimumSupportedVersion": "10.0.15063",
       "maximumSupportedVersion": null,
       "configurationServiceProviderVersion": "1.0",
       "technologies": "mdm",
-      "description": null,
-      "deviceMode": "none",
-      "requiresAzureAd": false,
       "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
+      "windowsSkus": [],
+      "deviceMode": "none",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.15063"
+      "description": null
     },
-    "version": "639211570152152130",
+    "uxBehavior": "toggle",
     "offsetUri": "/FixedDrivesRecoveryOptions",
-    "name": "FDVRecoveryPasswordUsageDropDown_Name",
-    "visibility": "settingsCatalog,template",
+    "id": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvactivedirectorybackup_name",
+    "riskLevel": "low",
     "options": [
       {
-        "itemId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvrecoverypasswordusagedropdown_name_2",
-        "dependedOnBy": [],
+        "displayName": "False",
         "description": null,
+        "name": "False",
         "dependentOn": [
           {
-            "dependentOn": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions"
+            "parentSettingId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions",
+            "dependentOn": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_1"
           }
         ],
+        "optionValue": {
+          "value": 0,
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvactivedirectorybackup_name_0"
+      },
+      {
+        "displayName": "True",
+        "description": null,
+        "name": "True",
+        "dependentOn": [
+          {
+            "parentSettingId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions",
+            "dependentOn": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_1"
+          }
+        ],
+        "optionValue": {
+          "value": 1,
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvactivedirectorybackup_name_1"
+      }
+    ],
+    "occurrence": {
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
+    },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
+    "keywords": [
+      "FDVRecoveryUsage_Name",
+      "Choose how BitLocker-protected fixed drives can be recovered",
+      "\\Windows Components\\BitLocker Drive Encryption\\Fixed Data Drives",
+      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Fixed Data Drives",
+      "Fixed Data Drives"
+    ],
+    "infoUrls": [
+      "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "a18508d1-fd74-4955-8032-3bd9219a0944",
+    "version": "639217359099772352",
+    "accessTypes": "none",
+    "displayName": "Save BitLocker recovery information to AD DS for fixed data drives",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/BitLocker",
+    "helpText": "",
+    "description": "",
+    "rootDefinitionId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions",
+    "name": "FDVActiveDirectoryBackup_Name"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvrecoverypasswordusagedropdown_name_2",
+    "applicability": {
+      "minimumSupportedVersion": "10.0.15063",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "1.0",
+      "technologies": "mdm",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
+      "windowsSkus": [],
+      "deviceMode": "none",
+      "requiredAzureAdTrustType": "none",
+      "platform": "windows10",
+      "description": null
+    },
+    "uxBehavior": "default",
+    "offsetUri": "/FixedDrivesRecoveryOptions",
+    "id": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvrecoverypasswordusagedropdown_name",
+    "riskLevel": "low",
+    "options": [
+      {
+        "displayName": "Allow 48-digit recovery password",
+        "description": null,
         "name": "Allow 48-digit recovery password",
+        "dependentOn": [
+          {
+            "parentSettingId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions",
+            "dependentOn": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_1"
+          }
+        ],
         "optionValue": {
           "value": "2",
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
         },
         "helpText": null,
-        "displayName": "Allow 48-digit recovery password"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvrecoverypasswordusagedropdown_name_2"
       },
       {
-        "itemId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvrecoverypasswordusagedropdown_name_1",
-        "dependedOnBy": [],
+        "displayName": "Require 48-digit recovery password",
         "description": null,
+        "name": "Require 48-digit recovery password",
         "dependentOn": [
           {
-            "dependentOn": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions"
+            "parentSettingId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions",
+            "dependentOn": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_1"
           }
         ],
-        "name": "Require 48-digit recovery password",
         "optionValue": {
           "value": "1",
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
         },
         "helpText": null,
-        "displayName": "Require 48-digit recovery password"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvrecoverypasswordusagedropdown_name_1"
       },
       {
-        "itemId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvrecoverypasswordusagedropdown_name_0",
-        "dependedOnBy": [],
+        "displayName": "Do not allow 48-digit recovery password",
         "description": null,
+        "name": "Do not allow 48-digit recovery password",
         "dependentOn": [
           {
-            "dependentOn": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions"
+            "parentSettingId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions",
+            "dependentOn": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_1"
           }
         ],
-        "name": "Do not allow 48-digit recovery password",
         "optionValue": {
           "value": "0",
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
         },
         "helpText": null,
-        "displayName": "Do not allow 48-digit recovery password"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvrecoverypasswordusagedropdown_name_0"
       }
     ],
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp"
-    ],
-    "riskLevel": "low",
-    "categoryId": "a18508d1-fd74-4955-8032-3bd9219a0944",
-    "uxBehavior": "default",
-    "defaultOptionId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvrecoverypasswordusagedropdown_name_2",
-    "accessTypes": "none",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvrecoverypasswordusagedropdown_name"
-  },
-  {
-    "description": "This policy setting allows you to control how BitLocker-protected fixed data drives are recovered in the absence of the required credentials. This policy setting is applied when you turn on BitLocker.\n\nThe \"Allow data recovery agent\" check box is used to specify whether a data recovery agent can be used with BitLocker-protected fixed data drives. Before a data recovery agent can be used it must be added from the Public Key Policies item in either the Group Policy Management Console or the Local Group Policy Editor. Consult the BitLocker Drive Encryption Deployment Guide on Microsoft TechNet for more information about adding data recovery agents.\n\nIn \"Configure user storage of BitLocker recovery information\" select whether users are allowed, required, or not allowed to generate a 48-digit recovery password or a 256-bit recovery key.\n\nSelect \"Omit recovery options from the BitLocker setup wizard\" to prevent users from specifying recovery options when they turn on BitLocker on a drive. This means that you will not be able to specify which recovery option to use when you turn on BitLocker, instead BitLocker recovery options for the drive are determined by the policy setting.\n\nIn \"Save BitLocker recovery information to Active Directory Domain Services\" choose which BitLocker recovery information to store in AD DS for fixed data drives. If you select \"Backup recovery password and key package\", both the BitLocker recovery password and key package are stored in AD DS. Storing the key package supports recovering data from a drive that has been physically corrupted. If you select \"Backup recovery password only,\" only the recovery password is stored in AD DS.\n\nSelect the \"Do not enable BitLocker until recovery information is stored in AD DS for fixed data drives\" check box if you want to prevent users from enabling BitLocker unless the computer is connected to the domain and the backup of BitLocker recovery information to AD DS succeeds.\n\nNote: If the \"Do not enable BitLocker until recovery information is stored in AD DS for fixed data drives\" check box is selected, a recovery password is automatically generated.\n\nIf you enable this policy setting, you can control the methods available to users to recover data from BitLocker-protected fixed data drives.\n\nIf this policy setting is not configured or disabled, the default recovery options are supported for BitLocker recovery. By default a DRA is allowed, the recovery options can be specified by the user including the recovery password and recovery key, and recovery information is not backed up to AD DS\n\n",
-    "displayName": "Choose how BitLocker-protected fixed drives can be recovered",
-    "rootDefinitionId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions",
-    "baseUri": "./Device/Vendor/MSFT/BitLocker",
-    "referredSettingInformationList": [],
     "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": 1
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
     },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
     "keywords": [
       "FDVRecoveryUsage_Name",
       "Choose how BitLocker-protected fixed drives can be recovered",
@@ -4149,279 +4125,279 @@ If you disable or do not configure this policy setting, the BitLocker setup wiza
       "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Fixed Data Drives",
       "Fixed Data Drives"
     ],
+    "infoUrls": [
+      "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "a18508d1-fd74-4955-8032-3bd9219a0944",
+    "version": "639217359099772352",
+    "accessTypes": "none",
+    "displayName": "Configure user storage of BitLocker recovery information:",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/BitLocker",
     "helpText": "",
+    "description": "",
+    "rootDefinitionId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions",
+    "name": "FDVRecoveryPasswordUsageDropDown_Name"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_0",
     "applicability": {
-      "windowsSkus": [],
+      "minimumSupportedVersion": "10.0.15063",
       "maximumSupportedVersion": null,
       "configurationServiceProviderVersion": "1.0",
       "technologies": "mdm",
-      "description": null,
-      "deviceMode": "none",
-      "requiresAzureAd": false,
       "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
+      "windowsSkus": [],
+      "deviceMode": "none",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.15063"
+      "description": null
     },
-    "version": "639211570152152130",
+    "uxBehavior": "toggle",
     "offsetUri": "/FixedDrivesRecoveryOptions",
-    "name": "FDVRecoveryUsage_Name",
-    "visibility": "settingsCatalog,template",
+    "id": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions",
+    "riskLevel": "low",
     "options": [
       {
-        "itemId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_0",
-        "dependedOnBy": [],
+        "displayName": "Disabled",
         "description": null,
-        "dependentOn": [],
         "name": "Disabled",
+        "dependentOn": [],
         "optionValue": {
           "value": 0,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Disabled"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_0"
       },
       {
-        "itemId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_1",
+        "displayName": "Enabled",
+        "description": null,
+        "name": "Enabled",
+        "dependentOn": [],
+        "optionValue": {
+          "value": 1,
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
+        },
+        "helpText": null,
         "dependedOnBy": [
           {
-            "required": true,
-            "dependedOnBy": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvrecoverypasswordusagedropdown_name"
+            "dependedOnBy": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvrecoverypasswordusagedropdown_name",
+            "required": true
           },
           {
-            "required": true,
-            "dependedOnBy": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvrecoverykeyusagedropdown_name"
+            "dependedOnBy": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvrecoverykeyusagedropdown_name",
+            "required": true
           },
           {
-            "required": true,
-            "dependedOnBy": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvallowdra_name"
+            "dependedOnBy": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvallowdra_name",
+            "required": true
           },
           {
-            "required": true,
-            "dependedOnBy": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvhiderecoverypage_name"
+            "dependedOnBy": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvhiderecoverypage_name",
+            "required": true
           },
           {
-            "required": true,
-            "dependedOnBy": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvactivedirectorybackup_name"
+            "dependedOnBy": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvactivedirectorybackup_name",
+            "required": true
           },
           {
-            "required": true,
-            "dependedOnBy": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvrequireactivedirectorybackup_name"
+            "dependedOnBy": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvrequireactivedirectorybackup_name",
+            "required": true
           },
           {
-            "required": true,
-            "dependedOnBy": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvactivedirectorybackupdropdown_name"
+            "dependedOnBy": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvactivedirectorybackupdropdown_name",
+            "required": true
           }
         ],
-        "description": null,
-        "dependentOn": [],
-        "name": "Enabled",
-        "optionValue": {
-          "value": 1,
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Enabled"
+        "itemId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_1"
       }
     ],
-    "settingUsage": "configuration",
+    "occurrence": {
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
+    },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
+    "keywords": [
+      "FDVRecoveryUsage_Name",
+      "Choose how BitLocker-protected fixed drives can be recovered",
+      "\\Windows Components\\BitLocker Drive Encryption\\Fixed Data Drives",
+      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Fixed Data Drives",
+      "Fixed Data Drives"
+    ],
     "infoUrls": [
       "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp"
     ],
-    "riskLevel": "low",
+    "referredSettingInformationList": [],
     "categoryId": "a18508d1-fd74-4955-8032-3bd9219a0944",
-    "uxBehavior": "toggle",
-    "defaultOptionId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_0",
+    "version": "639217359099772352",
     "accessTypes": "add,delete,get,replace",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions"
+    "displayName": "Choose how BitLocker-protected fixed drives can be recovered",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/BitLocker",
+    "helpText": "",
+    "description": "This policy setting allows you to control how BitLocker-protected fixed data drives are recovered in the absence of the required credentials. This policy setting is applied when you turn on BitLocker.\n\nThe \"Allow data recovery agent\" check box is used to specify whether a data recovery agent can be used with BitLocker-protected fixed data drives. Before a data recovery agent can be used it must be added from the Public Key Policies item in either the Group Policy Management Console or the Local Group Policy Editor. Consult the BitLocker Drive Encryption Deployment Guide on Microsoft TechNet for more information about adding data recovery agents.\n\nIn \"Configure user storage of BitLocker recovery information\" select whether users are allowed, required, or not allowed to generate a 48-digit recovery password or a 256-bit recovery key.\n\nSelect \"Omit recovery options from the BitLocker setup wizard\" to prevent users from specifying recovery options when they turn on BitLocker on a drive. This means that you will not be able to specify which recovery option to use when you turn on BitLocker, instead BitLocker recovery options for the drive are determined by the policy setting.\n\nIn \"Save BitLocker recovery information to Active Directory Domain Services\" choose which BitLocker recovery information to store in AD DS for fixed data drives. If you select \"Backup recovery password and key package\", both the BitLocker recovery password and key package are stored in AD DS. Storing the key package supports recovering data from a drive that has been physically corrupted. If you select \"Backup recovery password only,\" only the recovery password is stored in AD DS.\n\nSelect the \"Do not enable BitLocker until recovery information is stored in AD DS for fixed data drives\" check box if you want to prevent users from enabling BitLocker unless the computer is connected to the domain and the backup of BitLocker recovery information to AD DS succeeds.\n\nNote: If the \"Do not enable BitLocker until recovery information is stored in AD DS for fixed data drives\" check box is selected, a recovery password is automatically generated.\n\nIf you enable this policy setting, you can control the methods available to users to recover data from BitLocker-protected fixed data drives.\n\nIf this policy setting is not configured or disabled, the default recovery options are supported for BitLocker recovery. By default a DRA is allowed, the recovery options can be specified by the user including the recovery password and recovery key, and recovery information is not backed up to AD DS\n\n",
+    "rootDefinitionId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions",
+    "name": "FDVRecoveryUsage_Name"
   },
   {
-    "description": "",
-    "displayName": "Do not enable BitLocker until recovery information is stored to AD DS for fixed data drives",
-    "rootDefinitionId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions",
-    "baseUri": "./Device/Vendor/MSFT/BitLocker",
-    "referredSettingInformationList": [],
-    "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": null
-    },
-    "keywords": [
-      "FDVRecoveryUsage_Name",
-      "Choose how BitLocker-protected fixed drives can be recovered",
-      "\\Windows Components\\BitLocker Drive Encryption\\Fixed Data Drives",
-      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Fixed Data Drives",
-      "Fixed Data Drives"
-    ],
-    "helpText": "",
-    "applicability": {
-      "windowsSkus": [],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "1.0",
-      "technologies": "mdm",
-      "description": null,
-      "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
-      "requiredAzureAdTrustType": "none",
-      "platform": "windows10",
-      "minimumSupportedVersion": "10.0.15063"
-    },
-    "version": "639211570152152130",
-    "offsetUri": "/FixedDrivesRecoveryOptions",
-    "name": "FDVRequireActiveDirectoryBackup_Name",
-    "visibility": "settingsCatalog,template",
-    "options": [
-      {
-        "itemId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvrequireactivedirectorybackup_name_0",
-        "dependedOnBy": [],
-        "description": null,
-        "dependentOn": [
-          {
-            "dependentOn": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions"
-          }
-        ],
-        "name": "False",
-        "optionValue": {
-          "value": 0,
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
-        },
-        "helpText": null,
-        "displayName": "False"
-      },
-      {
-        "itemId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvrequireactivedirectorybackup_name_1",
-        "dependedOnBy": [],
-        "description": null,
-        "dependentOn": [
-          {
-            "dependentOn": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions"
-          }
-        ],
-        "name": "True",
-        "optionValue": {
-          "value": 1,
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
-        },
-        "helpText": null,
-        "displayName": "True"
-      }
-    ],
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp"
-    ],
-    "riskLevel": "low",
-    "categoryId": "a18508d1-fd74-4955-8032-3bd9219a0944",
-    "uxBehavior": "toggle",
     "defaultOptionId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvrequireactivedirectorybackup_name_0",
-    "accessTypes": "none",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvrequireactivedirectorybackup_name"
-  },
-  {
-    "description": "",
-    "displayName": "Allow data recovery agent",
-    "rootDefinitionId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions",
-    "baseUri": "./Device/Vendor/MSFT/BitLocker",
-    "referredSettingInformationList": [],
-    "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": null
-    },
-    "keywords": [
-      "FDVRecoveryUsage_Name",
-      "Choose how BitLocker-protected fixed drives can be recovered",
-      "\\Windows Components\\BitLocker Drive Encryption\\Fixed Data Drives",
-      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Fixed Data Drives",
-      "Fixed Data Drives"
-    ],
-    "helpText": "",
     "applicability": {
-      "windowsSkus": [],
+      "minimumSupportedVersion": "10.0.15063",
       "maximumSupportedVersion": null,
       "configurationServiceProviderVersion": "1.0",
       "technologies": "mdm",
-      "description": null,
-      "deviceMode": "none",
-      "requiresAzureAd": false,
       "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
+      "windowsSkus": [],
+      "deviceMode": "none",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.15063"
+      "description": null
     },
-    "version": "639211570152152130",
+    "uxBehavior": "toggle",
     "offsetUri": "/FixedDrivesRecoveryOptions",
-    "name": "FDVAllowDRA_Name",
-    "visibility": "settingsCatalog,template",
+    "id": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvrequireactivedirectorybackup_name",
+    "riskLevel": "low",
     "options": [
       {
-        "itemId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvallowdra_name_0",
-        "dependedOnBy": [],
+        "displayName": "False",
         "description": null,
+        "name": "False",
         "dependentOn": [
           {
-            "dependentOn": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions"
+            "parentSettingId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions",
+            "dependentOn": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_1"
           }
         ],
-        "name": "False",
         "optionValue": {
           "value": 0,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "False"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvrequireactivedirectorybackup_name_0"
       },
       {
-        "itemId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvallowdra_name_1",
-        "dependedOnBy": [],
+        "displayName": "True",
         "description": null,
+        "name": "True",
         "dependentOn": [
           {
-            "dependentOn": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions"
+            "parentSettingId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions",
+            "dependentOn": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_1"
           }
         ],
-        "name": "True",
         "optionValue": {
           "value": 1,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "True"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvrequireactivedirectorybackup_name_1"
       }
     ],
-    "settingUsage": "configuration",
+    "occurrence": {
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
+    },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
+    "keywords": [
+      "FDVRecoveryUsage_Name",
+      "Choose how BitLocker-protected fixed drives can be recovered",
+      "\\Windows Components\\BitLocker Drive Encryption\\Fixed Data Drives",
+      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Fixed Data Drives",
+      "Fixed Data Drives"
+    ],
     "infoUrls": [
       "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp"
     ],
-    "riskLevel": "low",
+    "referredSettingInformationList": [],
     "categoryId": "a18508d1-fd74-4955-8032-3bd9219a0944",
-    "uxBehavior": "toggle",
+    "version": "639217359099772352",
+    "accessTypes": "none",
+    "displayName": "Do not enable BitLocker until recovery information is stored to AD DS for fixed data drives",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/BitLocker",
+    "helpText": "",
+    "description": "",
+    "rootDefinitionId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions",
+    "name": "FDVRequireActiveDirectoryBackup_Name"
+  },
+  {
     "defaultOptionId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvallowdra_name_1",
-    "accessTypes": "none",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvallowdra_name"
-  },
-  {
-    "description": "",
-    "displayName": "Configure storage of BitLocker recovery information to AD DS:",
-    "rootDefinitionId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions",
-    "baseUri": "./Device/Vendor/MSFT/BitLocker",
-    "referredSettingInformationList": [],
-    "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": null
+    "applicability": {
+      "minimumSupportedVersion": "10.0.15063",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "1.0",
+      "technologies": "mdm",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
+      "windowsSkus": [],
+      "deviceMode": "none",
+      "requiredAzureAdTrustType": "none",
+      "platform": "windows10",
+      "description": null
     },
+    "uxBehavior": "toggle",
+    "offsetUri": "/FixedDrivesRecoveryOptions",
+    "id": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvallowdra_name",
+    "riskLevel": "low",
+    "options": [
+      {
+        "displayName": "False",
+        "description": null,
+        "name": "False",
+        "dependentOn": [
+          {
+            "parentSettingId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions",
+            "dependentOn": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_1"
+          }
+        ],
+        "optionValue": {
+          "value": 0,
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvallowdra_name_0"
+      },
+      {
+        "displayName": "True",
+        "description": null,
+        "name": "True",
+        "dependentOn": [
+          {
+            "parentSettingId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions",
+            "dependentOn": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_1"
+          }
+        ],
+        "optionValue": {
+          "value": 1,
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvallowdra_name_1"
+      }
+    ],
+    "occurrence": {
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
+    },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
     "keywords": [
       "FDVRecoveryUsage_Name",
       "Choose how BitLocker-protected fixed drives can be recovered",
@@ -4429,86 +4405,86 @@ If you disable or do not configure this policy setting, the BitLocker setup wiza
       "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Fixed Data Drives",
       "Fixed Data Drives"
     ],
-    "helpText": "",
-    "applicability": {
-      "windowsSkus": [],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "1.0",
-      "technologies": "mdm",
-      "description": null,
-      "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
-      "requiredAzureAdTrustType": "none",
-      "platform": "windows10",
-      "minimumSupportedVersion": "10.0.15063"
-    },
-    "version": "639211570152152130",
-    "offsetUri": "/FixedDrivesRecoveryOptions",
-    "name": "FDVActiveDirectoryBackupDropDown_Name",
-    "visibility": "settingsCatalog,template",
-    "options": [
-      {
-        "itemId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvactivedirectorybackupdropdown_name_1",
-        "dependedOnBy": [],
-        "description": null,
-        "dependentOn": [
-          {
-            "dependentOn": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions"
-          }
-        ],
-        "name": "Backup recovery passwords and key packages",
-        "optionValue": {
-          "value": "1",
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Backup recovery passwords and key packages"
-      },
-      {
-        "itemId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvactivedirectorybackupdropdown_name_2",
-        "dependedOnBy": [],
-        "description": null,
-        "dependentOn": [
-          {
-            "dependentOn": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions"
-          }
-        ],
-        "name": "Backup recovery passwords only",
-        "optionValue": {
-          "value": "2",
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Backup recovery passwords only"
-      }
-    ],
-    "settingUsage": "configuration",
     "infoUrls": [
       "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp"
     ],
-    "riskLevel": "low",
+    "referredSettingInformationList": [],
     "categoryId": "a18508d1-fd74-4955-8032-3bd9219a0944",
-    "uxBehavior": "default",
-    "defaultOptionId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvactivedirectorybackupdropdown_name_1",
+    "version": "639217359099772352",
     "accessTypes": "none",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvactivedirectorybackupdropdown_name"
+    "displayName": "Allow data recovery agent",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/BitLocker",
+    "helpText": "",
+    "description": "",
+    "rootDefinitionId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions",
+    "name": "FDVAllowDRA_Name"
   },
   {
-    "description": "",
-    "displayName": "FDVRecoveryKeyUsageDropDown_Name",
-    "rootDefinitionId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions",
-    "baseUri": "./Device/Vendor/MSFT/BitLocker",
-    "referredSettingInformationList": [],
-    "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": null
+    "defaultOptionId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvactivedirectorybackupdropdown_name_1",
+    "applicability": {
+      "minimumSupportedVersion": "10.0.15063",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "1.0",
+      "technologies": "mdm",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
+      "windowsSkus": [],
+      "deviceMode": "none",
+      "requiredAzureAdTrustType": "none",
+      "platform": "windows10",
+      "description": null
     },
+    "uxBehavior": "default",
+    "offsetUri": "/FixedDrivesRecoveryOptions",
+    "id": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvactivedirectorybackupdropdown_name",
+    "riskLevel": "low",
+    "options": [
+      {
+        "displayName": "Backup recovery passwords and key packages",
+        "description": null,
+        "name": "Backup recovery passwords and key packages",
+        "dependentOn": [
+          {
+            "parentSettingId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions",
+            "dependentOn": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_1"
+          }
+        ],
+        "optionValue": {
+          "value": "1",
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvactivedirectorybackupdropdown_name_1"
+      },
+      {
+        "displayName": "Backup recovery passwords only",
+        "description": null,
+        "name": "Backup recovery passwords only",
+        "dependentOn": [
+          {
+            "parentSettingId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions",
+            "dependentOn": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_1"
+          }
+        ],
+        "optionValue": {
+          "value": "2",
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvactivedirectorybackupdropdown_name_2"
+      }
+    ],
+    "occurrence": {
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
+    },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
     "keywords": [
       "FDVRecoveryUsage_Name",
       "Choose how BitLocker-protected fixed drives can be recovered",
@@ -4516,111 +4492,229 @@ If you disable or do not configure this policy setting, the BitLocker setup wiza
       "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Fixed Data Drives",
       "Fixed Data Drives"
     ],
+    "infoUrls": [
+      "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "a18508d1-fd74-4955-8032-3bd9219a0944",
+    "version": "639217359099772352",
+    "accessTypes": "none",
+    "displayName": "Configure storage of BitLocker recovery information to AD DS:",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/BitLocker",
     "helpText": "",
+    "description": "",
+    "rootDefinitionId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions",
+    "name": "FDVActiveDirectoryBackupDropDown_Name"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvrecoverykeyusagedropdown_name_2",
     "applicability": {
-      "windowsSkus": [],
+      "minimumSupportedVersion": "10.0.15063",
       "maximumSupportedVersion": null,
       "configurationServiceProviderVersion": "1.0",
       "technologies": "mdm",
-      "description": null,
-      "deviceMode": "none",
-      "requiresAzureAd": false,
       "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
+      "windowsSkus": [],
+      "deviceMode": "none",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.15063"
+      "description": null
     },
-    "version": "639211570152152130",
+    "uxBehavior": "default",
     "offsetUri": "/FixedDrivesRecoveryOptions",
-    "name": "FDVRecoveryKeyUsageDropDown_Name",
-    "visibility": "settingsCatalog,template",
+    "id": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvrecoverykeyusagedropdown_name",
+    "riskLevel": "low",
     "options": [
       {
-        "itemId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvrecoverykeyusagedropdown_name_2",
-        "dependedOnBy": [],
+        "displayName": "Allow 256-bit recovery key",
         "description": null,
+        "name": "Allow 256-bit recovery key",
         "dependentOn": [
           {
-            "dependentOn": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions"
+            "parentSettingId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions",
+            "dependentOn": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_1"
           }
         ],
-        "name": "Allow 256-bit recovery key",
         "optionValue": {
           "value": "2",
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
         },
         "helpText": null,
-        "displayName": "Allow 256-bit recovery key"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvrecoverykeyusagedropdown_name_2"
       },
       {
-        "itemId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvrecoverykeyusagedropdown_name_1",
-        "dependedOnBy": [],
+        "displayName": "Require 256-bit recovery key",
         "description": null,
+        "name": "Require 256-bit recovery key",
         "dependentOn": [
           {
-            "dependentOn": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions"
+            "parentSettingId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions",
+            "dependentOn": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_1"
           }
         ],
-        "name": "Require 256-bit recovery key",
         "optionValue": {
           "value": "1",
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
         },
         "helpText": null,
-        "displayName": "Require 256-bit recovery key"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvrecoverykeyusagedropdown_name_1"
       },
       {
-        "itemId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvrecoverykeyusagedropdown_name_0",
-        "dependedOnBy": [],
+        "displayName": "Do not allow 256-bit recovery key",
         "description": null,
+        "name": "Do not allow 256-bit recovery key",
         "dependentOn": [
           {
-            "dependentOn": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_1",
-            "parentSettingId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions"
+            "parentSettingId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions",
+            "dependentOn": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_1"
           }
         ],
-        "name": "Do not allow 256-bit recovery key",
         "optionValue": {
           "value": "0",
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
         },
         "helpText": null,
-        "displayName": "Do not allow 256-bit recovery key"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvrecoverykeyusagedropdown_name_0"
       }
     ],
-    "settingUsage": "configuration",
+    "occurrence": {
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
+    },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
+    "keywords": [
+      "FDVRecoveryUsage_Name",
+      "Choose how BitLocker-protected fixed drives can be recovered",
+      "\\Windows Components\\BitLocker Drive Encryption\\Fixed Data Drives",
+      "Administrative Templates\\Windows Components\\BitLocker Drive Encryption\\Fixed Data Drives",
+      "Fixed Data Drives"
+    ],
     "infoUrls": [
       "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp"
     ],
-    "riskLevel": "low",
+    "referredSettingInformationList": [],
     "categoryId": "a18508d1-fd74-4955-8032-3bd9219a0944",
-    "uxBehavior": "default",
-    "defaultOptionId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvrecoverykeyusagedropdown_name_2",
+    "version": "639217359099772352",
     "accessTypes": "none",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions_fdvrecoverykeyusagedropdown_name"
+    "displayName": "FDVRecoveryKeyUsageDropDown_Name",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/BitLocker",
+    "helpText": "",
+    "description": "",
+    "rootDefinitionId": "device_vendor_msft_bitlocker_fixeddrivesrecoveryoptions",
+    "name": "FDVRecoveryKeyUsageDropDown_Name"
   },
   {
-    "description": "Allows Admin to enforce \"RequireDeviceEncryption\" policy for scenarios where policy is pushed while current logged on user is non-admin/standard user.\n                         \"AllowStandardUserEncryption\" policy is tied to \"AllowWarningForOtherDiskEncryption\" policy  being set to \"0\", i.e, Silent encryption is enforced.\n                         If \"AllowWarningForOtherDiskEncryption\" is not set, or is set to \"1\", \"RequireDeviceEncryption\" policy will not try to encrypt drive(s) if a standard user\n                         is the current logged on user in the system.\n\n                         The expected values for this policy are: \n\n                         1 = \"RequireDeviceEncryption\" policy will try to enable encryption on all fixed drives even if a current logged in user is standard user.\n                         0 = This is the default, when the policy is not set. If current logged on user is a standard user, \"RequireDeviceEncryption\" policy\n                             will not try to enable encryption on any drive.\n\n                         If you want to disable this policy use the following SyncML:\n                         111./Device/Vendor/MSFT/BitLocker/AllowStandardUserEncryptionint0",
-    "displayName": "Allow Standard User Encryption",
-    "rootDefinitionId": "device_vendor_msft_bitlocker_allowwarningforotherdiskencryption",
-    "baseUri": "./Device/Vendor/MSFT/BitLocker",
-    "referredSettingInformationList": [],
-    "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": 1
+    "defaultOptionId": "device_vendor_msft_bitlocker_allowstandarduserencryption_0",
+    "applicability": {
+      "minimumSupportedVersion": "10.0.17763",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "3.0",
+      "technologies": "mdm",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
+      "windowsSkus": [
+        "windowsEnterprise",
+        "windowsProfessional",
+        "windowsEducation",
+        "windowsMultiSession",
+        "iotEnterprise",
+        "windowsCloudN",
+        "windows11SE",
+        "iotEnterpriseSEval"
+      ],
+      "deviceMode": "none",
+      "requiredAzureAdTrustType": "none",
+      "platform": "windows10",
+      "description": null
     },
+    "uxBehavior": "toggle",
+    "offsetUri": "/AllowStandardUserEncryption",
+    "id": "device_vendor_msft_bitlocker_allowstandarduserencryption",
+    "riskLevel": "low",
+    "options": [
+      {
+        "displayName": "Disabled",
+        "description": "This is the default, when the policy is not set. If current logged on user is a standard user, \"RequireDeviceEncryption\" policy will not try to enable encryption on any drive.",
+        "name": "This is the default, when the policy is not set. If current logged on user is a standard user, \"RequireDeviceEncryption\" policy will not try to enable encryption on any drive.",
+        "dependentOn": [
+          {
+            "parentSettingId": "device_vendor_msft_bitlocker_allowwarningforotherdiskencryption",
+            "dependentOn": "device_vendor_msft_bitlocker_allowwarningforotherdiskencryption_0"
+          }
+        ],
+        "optionValue": {
+          "value": 0,
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_allowstandarduserencryption_0"
+      },
+      {
+        "displayName": "Enabled",
+        "description": "\"RequireDeviceEncryption\" policy will try to enable encryption on all fixed drives even if a current logged in user is standard user.",
+        "name": "\"RequireDeviceEncryption\" policy will try to enable encryption on all fixed drives even if a current logged in user is standard user.",
+        "dependentOn": [
+          {
+            "parentSettingId": "device_vendor_msft_bitlocker_allowwarningforotherdiskencryption",
+            "dependentOn": "device_vendor_msft_bitlocker_allowwarningforotherdiskencryption_0"
+          }
+        ],
+        "optionValue": {
+          "value": 1,
+          "settingValueTemplateReference": null,
+          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
+        },
+        "helpText": null,
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_allowstandarduserencryption_1"
+      }
+    ],
+    "occurrence": {
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
+    },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
     "keywords": [
       "Allow Standard User Encryption",
       "BitLocker"
     ],
+    "infoUrls": [
+      "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp"
+    ],
+    "referredSettingInformationList": [],
+    "categoryId": "0a1347d2-90c0-407a-baa0-e4859260532a",
+    "version": "639217359099772352",
+    "accessTypes": "add,delete,get,replace",
+    "displayName": "Allow Standard User Encryption",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/BitLocker",
     "helpText": "",
+    "description": "Allows Admin to enforce \"RequireDeviceEncryption\" policy for scenarios where policy is pushed while current logged on user is non-admin/standard user.\n                         \"AllowStandardUserEncryption\" policy is tied to \"AllowWarningForOtherDiskEncryption\" policy  being set to \"0\", i.e, Silent encryption is enforced.\n                         If \"AllowWarningForOtherDiskEncryption\" is not set, or is set to \"1\", \"RequireDeviceEncryption\" policy will not try to encrypt drive(s) if a standard user\n                         is the current logged on user in the system.\n\n                         The expected values for this policy are: \n\n                         1 = \"RequireDeviceEncryption\" policy will try to enable encryption on all fixed drives even if a current logged in user is standard user.\n                         0 = This is the default, when the policy is not set. If current logged on user is a standard user, \"RequireDeviceEncryption\" policy\n                             will not try to enable encryption on any drive.\n\n                         If you want to disable this policy use the following SyncML:\n                         111./Device/Vendor/MSFT/BitLocker/AllowStandardUserEncryptionint0",
+    "rootDefinitionId": "device_vendor_msft_bitlocker_allowwarningforotherdiskencryption",
+    "name": "AllowStandardUserEncryption"
+  },
+  {
+    "defaultOptionId": "device_vendor_msft_bitlocker_allowwarningforotherdiskencryption_1",
     "applicability": {
+      "minimumSupportedVersion": "10.0.15063",
+      "maximumSupportedVersion": null,
+      "configurationServiceProviderVersion": "1.0",
+      "technologies": "mdm",
+      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+      "requiresAzureAd": false,
       "windowsSkus": [
         "windowsEnterprise",
         "windowsProfessional",
@@ -4631,160 +4725,74 @@ If you disable or do not configure this policy setting, the BitLocker setup wiza
         "windows11SE",
         "iotEnterpriseSEval"
       ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "3.0",
-      "technologies": "mdm",
-      "description": null,
       "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
       "requiredAzureAdTrustType": "none",
       "platform": "windows10",
-      "minimumSupportedVersion": "10.0.17763"
+      "description": null
     },
-    "version": "639211570152152130",
-    "offsetUri": "/AllowStandardUserEncryption",
-    "name": "AllowStandardUserEncryption",
-    "visibility": "settingsCatalog,template",
+    "uxBehavior": "toggle",
+    "offsetUri": "/AllowWarningForOtherDiskEncryption",
+    "id": "device_vendor_msft_bitlocker_allowwarningforotherdiskencryption",
+    "riskLevel": "low",
     "options": [
       {
-        "itemId": "device_vendor_msft_bitlocker_allowstandarduserencryption_0",
-        "dependedOnBy": [],
-        "description": "This is the default, when the policy is not set. If current logged on user is a standard user, \"RequireDeviceEncryption\" policy will not try to enable encryption on any drive.",
-        "dependentOn": [
-          {
-            "dependentOn": "device_vendor_msft_bitlocker_allowwarningforotherdiskencryption_0",
-            "parentSettingId": "device_vendor_msft_bitlocker_allowwarningforotherdiskencryption"
-          }
-        ],
-        "name": "This is the default, when the policy is not set. If current logged on user is a standard user, \"RequireDeviceEncryption\" policy will not try to enable encryption on any drive.",
+        "displayName": "Disabled",
+        "description": null,
+        "name": "Disabled",
+        "dependentOn": [],
         "optionValue": {
           "value": 0,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Disabled"
-      },
-      {
-        "itemId": "device_vendor_msft_bitlocker_allowstandarduserencryption_1",
-        "dependedOnBy": [],
-        "description": "\"RequireDeviceEncryption\" policy will try to enable encryption on all fixed drives even if a current logged in user is standard user.",
-        "dependentOn": [
+        "dependedOnBy": [
           {
-            "dependentOn": "device_vendor_msft_bitlocker_allowwarningforotherdiskencryption_0",
-            "parentSettingId": "device_vendor_msft_bitlocker_allowwarningforotherdiskencryption"
+            "dependedOnBy": "device_vendor_msft_bitlocker_allowstandarduserencryption",
+            "required": false
           }
         ],
-        "name": "\"RequireDeviceEncryption\" policy will try to enable encryption on all fixed drives even if a current logged in user is standard user.",
+        "itemId": "device_vendor_msft_bitlocker_allowwarningforotherdiskencryption_0"
+      },
+      {
+        "displayName": "Enabled",
+        "description": null,
+        "name": "Enabled",
+        "dependentOn": [],
         "optionValue": {
           "value": 1,
           "settingValueTemplateReference": null,
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
         },
         "helpText": null,
-        "displayName": "Enabled"
+        "dependedOnBy": [],
+        "itemId": "device_vendor_msft_bitlocker_allowwarningforotherdiskencryption_1"
       }
     ],
-    "settingUsage": "configuration",
-    "infoUrls": [
-      "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp"
-    ],
-    "riskLevel": "low",
-    "categoryId": "0a1347d2-90c0-407a-baa0-e4859260532a",
-    "uxBehavior": "toggle",
-    "defaultOptionId": "device_vendor_msft_bitlocker_allowstandarduserencryption_0",
-    "accessTypes": "add,delete,get,replace",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_bitlocker_allowstandarduserencryption"
-  },
-  {
-    "description": "Allows Admin to disable all UI (notification for encryption and warning prompt for other disk encryption)\n                         and turn on encryption on the user machines silently.\n                         Warning: When you enable BitLocker on a device with third party encryption, it may render the device unusable and will\n                         require reinstallation of Windows.\n                         Note: This policy takes effect only if \"RequireDeviceEncryption\" policy is set to 1.\n                         The format is integer.\n                         The expected values for this policy are: \n\n                         1 = This is the default, when the policy is not set. Warning prompt and encryption notification is allowed.\n                         0 = Disables the warning prompt and encryption notification. Starting in Windows 10, next major update, \n                             the value 0 only takes affect on Entra ID joined devices. \n                             Windows will attempt to silently enable BitLocker for value 0.\n\n                         If you want to disable this policy use the following SyncML:\n                         110./Device/Vendor/MSFT/BitLocker/AllowWarningForOtherDiskEncryptionint0",
-    "displayName": "Allow Warning For Other Disk Encryption",
-    "rootDefinitionId": "device_vendor_msft_bitlocker_allowwarningforotherdiskencryption",
-    "baseUri": "./Device/Vendor/MSFT/BitLocker",
-    "referredSettingInformationList": [],
     "occurrence": {
-      "minDeviceOccurrence": 0,
-      "maxDeviceOccurrence": 1
+      "maxDeviceOccurrence": 1,
+      "minDeviceOccurrence": 0
     },
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "visibility": "settingsCatalog,template",
     "keywords": [
       "Allow Warning For Other Disk Encryption",
       "BitLocker"
     ],
-    "helpText": "",
-    "applicability": {
-      "windowsSkus": [
-        "windowsEnterprise",
-        "windowsProfessional",
-        "windowsEducation",
-        "windowsMultiSession",
-        "iotEnterprise",
-        "windowsCloudN",
-        "windows11SE",
-        "iotEnterpriseSEval"
-      ],
-      "maximumSupportedVersion": null,
-      "configurationServiceProviderVersion": "1.0",
-      "technologies": "mdm",
-      "description": null,
-      "deviceMode": "none",
-      "requiresAzureAd": false,
-      "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
-      "requiredAzureAdTrustType": "none",
-      "platform": "windows10",
-      "minimumSupportedVersion": "10.0.15063"
-    },
-    "version": "639211570152152130",
-    "offsetUri": "/AllowWarningForOtherDiskEncryption",
-    "name": "AllowWarningForOtherDiskEncryption",
-    "visibility": "settingsCatalog,template",
-    "options": [
-      {
-        "itemId": "device_vendor_msft_bitlocker_allowwarningforotherdiskencryption_0",
-        "dependedOnBy": [
-          {
-            "required": false,
-            "dependedOnBy": "device_vendor_msft_bitlocker_allowstandarduserencryption"
-          }
-        ],
-        "description": null,
-        "dependentOn": [],
-        "name": "Disabled",
-        "optionValue": {
-          "value": 0,
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Disabled"
-      },
-      {
-        "itemId": "device_vendor_msft_bitlocker_allowwarningforotherdiskencryption_1",
-        "dependedOnBy": [],
-        "description": null,
-        "dependentOn": [],
-        "name": "Enabled",
-        "optionValue": {
-          "value": 1,
-          "settingValueTemplateReference": null,
-          "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue"
-        },
-        "helpText": null,
-        "displayName": "Enabled"
-      }
-    ],
-    "settingUsage": "configuration",
     "infoUrls": [
       "https://docs.microsoft.com/en-us/windows/client-management/mdm/bitlocker-csp#allowwarningforotherdiskencryption"
     ],
-    "riskLevel": "low",
+    "referredSettingInformationList": [],
     "categoryId": "0a1347d2-90c0-407a-baa0-e4859260532a",
-    "uxBehavior": "toggle",
-    "defaultOptionId": "device_vendor_msft_bitlocker_allowwarningforotherdiskencryption_1",
+    "version": "639217359099772352",
     "accessTypes": "add,delete,get,replace",
-    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
-    "id": "device_vendor_msft_bitlocker_allowwarningforotherdiskencryption"
+    "displayName": "Allow Warning For Other Disk Encryption",
+    "settingUsage": "configuration",
+    "baseUri": "./Device/Vendor/MSFT/BitLocker",
+    "helpText": "",
+    "description": "Allows Admin to disable all UI (notification for encryption and warning prompt for other disk encryption)\n                         and turn on encryption on the user machines silently.\n                         Warning: When you enable BitLocker on a device with third party encryption, it may render the device unusable and will\n                         require reinstallation of Windows.\n                         Note: This policy takes effect only if \"RequireDeviceEncryption\" policy is set to 1.\n                         The format is integer.\n                         The expected values for this policy are: \n\n                         1 = This is the default, when the policy is not set. Warning prompt and encryption notification is allowed.\n                         0 = Disables the warning prompt and encryption notification. Starting in Windows 10, next major update, \n                             the value 0 only takes affect on Entra ID joined devices. \n                             Windows will attempt to silently enable BitLocker for value 0.\n\n                         If you want to disable this policy use the following SyncML:\n                         110./Device/Vendor/MSFT/BitLocker/AllowWarningForOtherDiskEncryptionint0",
+    "rootDefinitionId": "device_vendor_msft_bitlocker_allowwarningforotherdiskencryption",
+    "name": "AllowWarningForOtherDiskEncryption"
   }
 ]
 ```
